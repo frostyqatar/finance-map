@@ -1,0 +1,3360 @@
+[
+ {
+  "id": 0,
+  "name": "Finance",
+  "depth": 0,
+  "parent": null,
+  "children": [
+   1,
+   62,
+   128,
+   187,
+   254,
+   351
+  ]
+ },
+ {
+  "id": 1,
+  "name": "Personal Finance",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   2,
+   13,
+   22,
+   32,
+   40,
+   50
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Income and Budget",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   3,
+   7,
+   10
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Income",
+  "depth": 3,
+  "parent": 2,
+  "children": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Salary and business income",
+  "depth": 4,
+  "parent": 3,
+  "children": []
+ },
+ {
+  "id": 5,
+  "name": "Rent and interest",
+  "depth": 4,
+  "parent": 3,
+  "children": []
+ },
+ {
+  "id": 6,
+  "name": "Dividends",
+  "depth": 4,
+  "parent": 3,
+  "children": []
+ },
+ {
+  "id": 7,
+  "name": "Budgeting",
+  "depth": 3,
+  "parent": 2,
+  "children": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Spending plan",
+  "depth": 4,
+  "parent": 7,
+  "children": []
+ },
+ {
+  "id": 9,
+  "name": "Cash flow",
+  "depth": 4,
+  "parent": 7,
+  "children": []
+ },
+ {
+  "id": 10,
+  "name": "Net worth",
+  "depth": 3,
+  "parent": 2,
+  "children": [
+   11,
+   12
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Assets",
+  "depth": 4,
+  "parent": 10,
+  "children": []
+ },
+ {
+  "id": 12,
+  "name": "Liabilities",
+  "depth": 4,
+  "parent": 10,
+  "children": []
+ },
+ {
+  "id": 13,
+  "name": "Saving",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   14,
+   15,
+   18
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Emergency fund",
+  "depth": 3,
+  "parent": 13,
+  "children": []
+ },
+ {
+  "id": 15,
+  "name": "Goal saving",
+  "depth": 3,
+  "parent": 13,
+  "children": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Short-term",
+  "depth": 4,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 17,
+  "name": "Long-term",
+  "depth": 4,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 18,
+  "name": "Bank deposits",
+  "depth": 3,
+  "parent": 13,
+  "children": [
+   19,
+   20,
+   21
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Savings account",
+  "depth": 4,
+  "parent": 18,
+  "children": []
+ },
+ {
+  "id": 20,
+  "name": "Fixed deposits (FD)",
+  "depth": 4,
+  "parent": 18,
+  "children": []
+ },
+ {
+  "id": 21,
+  "name": "Recurring deposits (RD)",
+  "depth": 4,
+  "parent": 18,
+  "children": []
+ },
+ {
+  "id": 22,
+  "name": "Borrowing",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   23,
+   26,
+   29,
+   30,
+   31
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Secured loans",
+  "depth": 3,
+  "parent": 22,
+  "children": [
+   24,
+   25
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Home and auto loans",
+  "depth": 4,
+  "parent": 23,
+  "children": []
+ },
+ {
+  "id": 25,
+  "name": "Gold and property loans",
+  "depth": 4,
+  "parent": 23,
+  "children": []
+ },
+ {
+  "id": 26,
+  "name": "Unsecured loans",
+  "depth": 3,
+  "parent": 22,
+  "children": [
+   27,
+   28
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Personal loans",
+  "depth": 4,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 28,
+  "name": "Credit cards",
+  "depth": 4,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 29,
+  "name": "Education loans",
+  "depth": 3,
+  "parent": 22,
+  "children": []
+ },
+ {
+  "id": 30,
+  "name": "Credit score",
+  "depth": 3,
+  "parent": 22,
+  "children": []
+ },
+ {
+  "id": 31,
+  "name": "Debt repayment",
+  "depth": 3,
+  "parent": 22,
+  "children": []
+ },
+ {
+  "id": 32,
+  "name": "Protection",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   33,
+   39
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Insurance",
+  "depth": 3,
+  "parent": 32,
+  "children": [
+   34,
+   35,
+   36,
+   37,
+   38
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Life",
+  "depth": 4,
+  "parent": 33,
+  "children": []
+ },
+ {
+  "id": 35,
+  "name": "Health",
+  "depth": 4,
+  "parent": 33,
+  "children": []
+ },
+ {
+  "id": 36,
+  "name": "Disability",
+  "depth": 4,
+  "parent": 33,
+  "children": []
+ },
+ {
+  "id": 37,
+  "name": "Property and motor",
+  "depth": 4,
+  "parent": 33,
+  "children": []
+ },
+ {
+  "id": 38,
+  "name": "Liability",
+  "depth": 4,
+  "parent": 33,
+  "children": []
+ },
+ {
+  "id": 39,
+  "name": "Fraud protection",
+  "depth": 3,
+  "parent": 32,
+  "children": []
+ },
+ {
+  "id": 40,
+  "name": "Personal Investing",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   41,
+   42,
+   43,
+   49
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Risk profile",
+  "depth": 3,
+  "parent": 40,
+  "children": []
+ },
+ {
+  "id": 42,
+  "name": "Asset allocation",
+  "depth": 3,
+  "parent": 40,
+  "children": []
+ },
+ {
+  "id": 43,
+  "name": "Products",
+  "depth": 3,
+  "parent": 40,
+  "children": [
+   44,
+   45,
+   46,
+   47,
+   48
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Stocks and bonds",
+  "depth": 4,
+  "parent": 43,
+  "children": []
+ },
+ {
+  "id": 45,
+  "name": "Mutual funds",
+  "depth": 4,
+  "parent": 43,
+  "children": []
+ },
+ {
+  "id": 46,
+  "name": "ETFs",
+  "depth": 4,
+  "parent": 43,
+  "children": []
+ },
+ {
+  "id": 47,
+  "name": "Gold",
+  "depth": 4,
+  "parent": 43,
+  "children": []
+ },
+ {
+  "id": 48,
+  "name": "Real estate",
+  "depth": 4,
+  "parent": 43,
+  "children": []
+ },
+ {
+  "id": 49,
+  "name": "Portfolio review",
+  "depth": 3,
+  "parent": 40,
+  "children": []
+ },
+ {
+  "id": 50,
+  "name": "Long-Term Planning",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   51,
+   55,
+   58
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Retirement",
+  "depth": 3,
+  "parent": 50,
+  "children": [
+   52,
+   53,
+   54
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Pension",
+  "depth": 4,
+  "parent": 51,
+  "children": []
+ },
+ {
+  "id": 53,
+  "name": "Provident fund",
+  "depth": 4,
+  "parent": 51,
+  "children": []
+ },
+ {
+  "id": 54,
+  "name": "Annuity",
+  "depth": 4,
+  "parent": 51,
+  "children": []
+ },
+ {
+  "id": 55,
+  "name": "Tax planning",
+  "depth": 3,
+  "parent": 50,
+  "children": [
+   56,
+   57
+  ]
+ },
+ {
+  "id": 56,
+  "name": "Deductions",
+  "depth": 4,
+  "parent": 55,
+  "children": []
+ },
+ {
+  "id": 57,
+  "name": "Capital gains",
+  "depth": 4,
+  "parent": 55,
+  "children": []
+ },
+ {
+  "id": 58,
+  "name": "Estate planning",
+  "depth": 3,
+  "parent": 50,
+  "children": [
+   59,
+   60,
+   61
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Will",
+  "depth": 4,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 60,
+  "name": "Trust",
+  "depth": 4,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 61,
+  "name": "Nomination",
+  "depth": 4,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 62,
+  "name": "Corporate Finance",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   63,
+   77,
+   90,
+   96,
+   101,
+   114
+  ]
+ },
+ {
+  "id": 63,
+  "name": "Capital Budgeting",
+  "depth": 2,
+  "parent": 62,
+  "children": [
+   64,
+   70,
+   73
+  ]
+ },
+ {
+  "id": 64,
+  "name": "Methods",
+  "depth": 3,
+  "parent": 63,
+  "children": [
+   65,
+   66,
+   67,
+   68,
+   69
+  ]
+ },
+ {
+  "id": 65,
+  "name": "Net present value (NPV)",
+  "depth": 4,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 66,
+  "name": "Internal rate of return (IRR)",
+  "depth": 4,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 67,
+  "name": "Payback",
+  "depth": 4,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 68,
+  "name": "Profitability index",
+  "depth": 4,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 69,
+  "name": "Real options",
+  "depth": 4,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 70,
+  "name": "Project risk",
+  "depth": 3,
+  "parent": 63,
+  "children": [
+   71,
+   72
+  ]
+ },
+ {
+  "id": 71,
+  "name": "Sensitivity analysis",
+  "depth": 4,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 72,
+  "name": "Scenario analysis",
+  "depth": 4,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 73,
+  "name": "Cost of capital",
+  "depth": 3,
+  "parent": 63,
+  "children": [
+   74,
+   75,
+   76
+  ]
+ },
+ {
+  "id": 74,
+  "name": "WACC",
+  "depth": 4,
+  "parent": 73,
+  "children": []
+ },
+ {
+  "id": 75,
+  "name": "Cost of equity",
+  "depth": 4,
+  "parent": 73,
+  "children": []
+ },
+ {
+  "id": 76,
+  "name": "Cost of debt",
+  "depth": 4,
+  "parent": 73,
+  "children": []
+ },
+ {
+  "id": 77,
+  "name": "Capital Structure",
+  "depth": 2,
+  "parent": 62,
+  "children": [
+   78,
+   82,
+   86,
+   87
+  ]
+ },
+ {
+  "id": 78,
+  "name": "Equity funding",
+  "depth": 3,
+  "parent": 77,
+  "children": [
+   79,
+   80,
+   81
+  ]
+ },
+ {
+  "id": 79,
+  "name": "Angel investors and VC",
+  "depth": 4,
+  "parent": 78,
+  "children": []
+ },
+ {
+  "id": 80,
+  "name": "IPO",
+  "depth": 4,
+  "parent": 78,
+  "children": []
+ },
+ {
+  "id": 81,
+  "name": "Rights issue",
+  "depth": 4,
+  "parent": 78,
+  "children": []
+ },
+ {
+  "id": 82,
+  "name": "Debt funding",
+  "depth": 3,
+  "parent": 77,
+  "children": [
+   83,
+   84,
+   85
+  ]
+ },
+ {
+  "id": 83,
+  "name": "Loans",
+  "depth": 4,
+  "parent": 82,
+  "children": []
+ },
+ {
+  "id": 84,
+  "name": "Bonds",
+  "depth": 4,
+  "parent": 82,
+  "children": []
+ },
+ {
+  "id": 85,
+  "name": "Commercial paper",
+  "depth": 4,
+  "parent": 82,
+  "children": []
+ },
+ {
+  "id": 86,
+  "name": "Hybrid funding",
+  "depth": 3,
+  "parent": 77,
+  "children": []
+ },
+ {
+  "id": 87,
+  "name": "Leverage",
+  "depth": 3,
+  "parent": 77,
+  "children": [
+   88,
+   89
+  ]
+ },
+ {
+  "id": 88,
+  "name": "Operating leverage",
+  "depth": 4,
+  "parent": 87,
+  "children": []
+ },
+ {
+  "id": 89,
+  "name": "Financial leverage",
+  "depth": 4,
+  "parent": 87,
+  "children": []
+ },
+ {
+  "id": 90,
+  "name": "Working Capital",
+  "depth": 2,
+  "parent": 62,
+  "children": [
+   91,
+   92,
+   93,
+   94,
+   95
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Cash",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 92,
+  "name": "Inventory",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 93,
+  "name": "Receivables",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 94,
+  "name": "Payables",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 95,
+  "name": "Short-term funding",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 96,
+  "name": "Payout Policy",
+  "depth": 2,
+  "parent": 62,
+  "children": [
+   97,
+   98,
+   99,
+   100
+  ]
+ },
+ {
+  "id": 97,
+  "name": "Cash dividend",
+  "depth": 3,
+  "parent": 96,
+  "children": []
+ },
+ {
+  "id": 98,
+  "name": "Stock dividend",
+  "depth": 3,
+  "parent": 96,
+  "children": []
+ },
+ {
+  "id": 99,
+  "name": "Share buyback",
+  "depth": 3,
+  "parent": 96,
+  "children": []
+ },
+ {
+  "id": 100,
+  "name": "Retained earnings",
+  "depth": 3,
+  "parent": 96,
+  "children": []
+ },
+ {
+  "id": 101,
+  "name": "Valuation and Deals",
+  "depth": 2,
+  "parent": 62,
+  "children": [
+   102,
+   106,
+   111
+  ]
+ },
+ {
+  "id": 102,
+  "name": "Valuation",
+  "depth": 3,
+  "parent": 101,
+  "children": [
+   103,
+   104,
+   105
+  ]
+ },
+ {
+  "id": 103,
+  "name": "Discounted cash flow (DCF)",
+  "depth": 4,
+  "parent": 102,
+  "children": []
+ },
+ {
+  "id": 104,
+  "name": "Multiples",
+  "depth": 4,
+  "parent": 102,
+  "children": []
+ },
+ {
+  "id": 105,
+  "name": "Asset-based valuation",
+  "depth": 4,
+  "parent": 102,
+  "children": []
+ },
+ {
+  "id": 106,
+  "name": "Deals",
+  "depth": 3,
+  "parent": 101,
+  "children": [
+   107,
+   108,
+   109,
+   110
+  ]
+ },
+ {
+  "id": 107,
+  "name": "Mergers and acquisitions (M&A)",
+  "depth": 4,
+  "parent": 106,
+  "children": []
+ },
+ {
+  "id": 108,
+  "name": "Leveraged buyout (LBO)",
+  "depth": 4,
+  "parent": 106,
+  "children": []
+ },
+ {
+  "id": 109,
+  "name": "Joint ventures",
+  "depth": 4,
+  "parent": 106,
+  "children": []
+ },
+ {
+  "id": 110,
+  "name": "Spin-offs",
+  "depth": 4,
+  "parent": 106,
+  "children": []
+ },
+ {
+  "id": 111,
+  "name": "Restructuring",
+  "depth": 3,
+  "parent": 101,
+  "children": [
+   112,
+   113
+  ]
+ },
+ {
+  "id": 112,
+  "name": "Debt restructuring",
+  "depth": 4,
+  "parent": 111,
+  "children": []
+ },
+ {
+  "id": 113,
+  "name": "Bankruptcy",
+  "depth": 4,
+  "parent": 111,
+  "children": []
+ },
+ {
+  "id": 114,
+  "name": "Control and Treasury",
+  "depth": 2,
+  "parent": 62,
+  "children": [
+   115,
+   118,
+   121,
+   124,
+   127
+  ]
+ },
+ {
+  "id": 115,
+  "name": "Planning (FP&A)",
+  "depth": 3,
+  "parent": 114,
+  "children": [
+   116,
+   117
+  ]
+ },
+ {
+  "id": 116,
+  "name": "Forecast",
+  "depth": 4,
+  "parent": 115,
+  "children": []
+ },
+ {
+  "id": 117,
+  "name": "Budget",
+  "depth": 4,
+  "parent": 115,
+  "children": []
+ },
+ {
+  "id": 118,
+  "name": "Analysis",
+  "depth": 3,
+  "parent": 114,
+  "children": [
+   119,
+   120
+  ]
+ },
+ {
+  "id": 119,
+  "name": "Financial ratios",
+  "depth": 4,
+  "parent": 118,
+  "children": []
+ },
+ {
+  "id": 120,
+  "name": "Cash flow",
+  "depth": 4,
+  "parent": 118,
+  "children": []
+ },
+ {
+  "id": 121,
+  "name": "Treasury",
+  "depth": 3,
+  "parent": 114,
+  "children": [
+   122,
+   123
+  ]
+ },
+ {
+  "id": 122,
+  "name": "Liquidity",
+  "depth": 4,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 123,
+  "name": "Funding",
+  "depth": 4,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 124,
+  "name": "Hedging",
+  "depth": 3,
+  "parent": 114,
+  "children": [
+   125,
+   126
+  ]
+ },
+ {
+  "id": 125,
+  "name": "FX and interest rates",
+  "depth": 4,
+  "parent": 124,
+  "children": []
+ },
+ {
+  "id": 126,
+  "name": "Commodities",
+  "depth": 4,
+  "parent": 124,
+  "children": []
+ },
+ {
+  "id": 127,
+  "name": "Governance",
+  "depth": 3,
+  "parent": 114,
+  "children": []
+ },
+ {
+  "id": 128,
+  "name": "Public Finance",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   129,
+   142,
+   153,
+   163,
+   172,
+   177
+  ]
+ },
+ {
+  "id": 129,
+  "name": "Government Revenue",
+  "depth": 2,
+  "parent": 128,
+  "children": [
+   130,
+   134,
+   138
+  ]
+ },
+ {
+  "id": 130,
+  "name": "Direct tax",
+  "depth": 3,
+  "parent": 129,
+  "children": [
+   131,
+   132,
+   133
+  ]
+ },
+ {
+  "id": 131,
+  "name": "Income tax",
+  "depth": 4,
+  "parent": 130,
+  "children": []
+ },
+ {
+  "id": 132,
+  "name": "Corporate tax",
+  "depth": 4,
+  "parent": 130,
+  "children": []
+ },
+ {
+  "id": 133,
+  "name": "Property tax",
+  "depth": 4,
+  "parent": 130,
+  "children": []
+ },
+ {
+  "id": 134,
+  "name": "Indirect tax",
+  "depth": 3,
+  "parent": 129,
+  "children": [
+   135,
+   136,
+   137
+  ]
+ },
+ {
+  "id": 135,
+  "name": "GST and VAT",
+  "depth": 4,
+  "parent": 134,
+  "children": []
+ },
+ {
+  "id": 136,
+  "name": "Customs duties",
+  "depth": 4,
+  "parent": 134,
+  "children": []
+ },
+ {
+  "id": 137,
+  "name": "Excise tax",
+  "depth": 4,
+  "parent": 134,
+  "children": []
+ },
+ {
+  "id": 138,
+  "name": "Non-tax revenue",
+  "depth": 3,
+  "parent": 129,
+  "children": [
+   139,
+   140,
+   141
+  ]
+ },
+ {
+  "id": 139,
+  "name": "Fees and fines",
+  "depth": 4,
+  "parent": 138,
+  "children": []
+ },
+ {
+  "id": 140,
+  "name": "Public-sector dividends",
+  "depth": 4,
+  "parent": 138,
+  "children": []
+ },
+ {
+  "id": 141,
+  "name": "Asset sales",
+  "depth": 4,
+  "parent": 138,
+  "children": []
+ },
+ {
+  "id": 142,
+  "name": "Government Spending",
+  "depth": 2,
+  "parent": 128,
+  "children": [
+   143,
+   147,
+   150
+  ]
+ },
+ {
+  "id": 143,
+  "name": "Revenue spending",
+  "depth": 3,
+  "parent": 142,
+  "children": [
+   144,
+   145,
+   146
+  ]
+ },
+ {
+  "id": 144,
+  "name": "Salaries",
+  "depth": 4,
+  "parent": 143,
+  "children": []
+ },
+ {
+  "id": 145,
+  "name": "Interest",
+  "depth": 4,
+  "parent": 143,
+  "children": []
+ },
+ {
+  "id": 146,
+  "name": "Subsidies",
+  "depth": 4,
+  "parent": 143,
+  "children": []
+ },
+ {
+  "id": 147,
+  "name": "Capital spending",
+  "depth": 3,
+  "parent": 142,
+  "children": [
+   148,
+   149
+  ]
+ },
+ {
+  "id": 148,
+  "name": "Infrastructure",
+  "depth": 4,
+  "parent": 147,
+  "children": []
+ },
+ {
+  "id": 149,
+  "name": "Defence assets",
+  "depth": 4,
+  "parent": 147,
+  "children": []
+ },
+ {
+  "id": 150,
+  "name": "Transfers",
+  "depth": 3,
+  "parent": 142,
+  "children": [
+   151,
+   152
+  ]
+ },
+ {
+  "id": 151,
+  "name": "Welfare",
+  "depth": 4,
+  "parent": 150,
+  "children": []
+ },
+ {
+  "id": 152,
+  "name": "Grants",
+  "depth": 4,
+  "parent": 150,
+  "children": []
+ },
+ {
+  "id": 153,
+  "name": "Budget",
+  "depth": 2,
+  "parent": 128,
+  "children": [
+   154,
+   158,
+   162
+  ]
+ },
+ {
+  "id": 154,
+  "name": "Balance",
+  "depth": 3,
+  "parent": 153,
+  "children": [
+   155,
+   156,
+   157
+  ]
+ },
+ {
+  "id": 155,
+  "name": "Surplus",
+  "depth": 4,
+  "parent": 154,
+  "children": []
+ },
+ {
+  "id": 156,
+  "name": "Balanced budget",
+  "depth": 4,
+  "parent": 154,
+  "children": []
+ },
+ {
+  "id": 157,
+  "name": "Deficit",
+  "depth": 4,
+  "parent": 154,
+  "children": []
+ },
+ {
+  "id": 158,
+  "name": "Process",
+  "depth": 3,
+  "parent": 153,
+  "children": [
+   159,
+   160,
+   161
+  ]
+ },
+ {
+  "id": 159,
+  "name": "Planning",
+  "depth": 4,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 160,
+  "name": "Approval",
+  "depth": 4,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 161,
+  "name": "Execution",
+  "depth": 4,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 162,
+  "name": "Public audit",
+  "depth": 3,
+  "parent": 153,
+  "children": []
+ },
+ {
+  "id": 163,
+  "name": "Public Debt",
+  "depth": 2,
+  "parent": 128,
+  "children": [
+   164,
+   167,
+   170,
+   171
+  ]
+ },
+ {
+  "id": 164,
+  "name": "Domestic debt",
+  "depth": 3,
+  "parent": 163,
+  "children": [
+   165,
+   166
+  ]
+ },
+ {
+  "id": 165,
+  "name": "Bonds",
+  "depth": 4,
+  "parent": 164,
+  "children": []
+ },
+ {
+  "id": 166,
+  "name": "Treasury bills (T-bills)",
+  "depth": 4,
+  "parent": 164,
+  "children": []
+ },
+ {
+  "id": 167,
+  "name": "External debt",
+  "depth": 3,
+  "parent": 163,
+  "children": [
+   168,
+   169
+  ]
+ },
+ {
+  "id": 168,
+  "name": "Multilateral debt",
+  "depth": 4,
+  "parent": 167,
+  "children": []
+ },
+ {
+  "id": 169,
+  "name": "Foreign bonds",
+  "depth": 4,
+  "parent": 167,
+  "children": []
+ },
+ {
+  "id": 170,
+  "name": "Debt sustainability",
+  "depth": 3,
+  "parent": 163,
+  "children": []
+ },
+ {
+  "id": 171,
+  "name": "Sovereign default",
+  "depth": 3,
+  "parent": 163,
+  "children": []
+ },
+ {
+  "id": 172,
+  "name": "Fiscal Policy",
+  "depth": 2,
+  "parent": 128,
+  "children": [
+   173,
+   174,
+   175,
+   176
+  ]
+ },
+ {
+  "id": 173,
+  "name": "Expansionary",
+  "depth": 3,
+  "parent": 172,
+  "children": []
+ },
+ {
+  "id": 174,
+  "name": "Contractionary",
+  "depth": 3,
+  "parent": 172,
+  "children": []
+ },
+ {
+  "id": 175,
+  "name": "Automatic stabilizers",
+  "depth": 3,
+  "parent": 172,
+  "children": []
+ },
+ {
+  "id": 176,
+  "name": "Fiscal rules",
+  "depth": 3,
+  "parent": 172,
+  "children": []
+ },
+ {
+  "id": 177,
+  "name": "Levels and Funds",
+  "depth": 2,
+  "parent": 128,
+  "children": [
+   178,
+   182,
+   185,
+   186
+  ]
+ },
+ {
+  "id": 178,
+  "name": "Levels of government",
+  "depth": 3,
+  "parent": 177,
+  "children": [
+   179,
+   180,
+   181
+  ]
+ },
+ {
+  "id": 179,
+  "name": "Central",
+  "depth": 4,
+  "parent": 178,
+  "children": []
+ },
+ {
+  "id": 180,
+  "name": "State",
+  "depth": 4,
+  "parent": 178,
+  "children": []
+ },
+ {
+  "id": 181,
+  "name": "Local",
+  "depth": 4,
+  "parent": 178,
+  "children": []
+ },
+ {
+  "id": 182,
+  "name": "Public funds",
+  "depth": 3,
+  "parent": 177,
+  "children": [
+   183,
+   184
+  ]
+ },
+ {
+  "id": 183,
+  "name": "Sovereign wealth",
+  "depth": 4,
+  "parent": 182,
+  "children": []
+ },
+ {
+  "id": 184,
+  "name": "Social security",
+  "depth": 4,
+  "parent": 182,
+  "children": []
+ },
+ {
+  "id": 185,
+  "name": "Public-private partnerships (PPP)",
+  "depth": 3,
+  "parent": 177,
+  "children": []
+ },
+ {
+  "id": 186,
+  "name": "Privatization",
+  "depth": 3,
+  "parent": 177,
+  "children": []
+ },
+ {
+  "id": 187,
+  "name": "Investment and Trading",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   188,
+   201,
+   213,
+   223,
+   232,
+   242
+  ]
+ },
+ {
+  "id": 188,
+  "name": "Asset Classes",
+  "depth": 2,
+  "parent": 187,
+  "children": [
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   200
+  ]
+ },
+ {
+  "id": 189,
+  "name": "Equity",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 190,
+  "name": "Fixed income",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 191,
+  "name": "Cash",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 192,
+  "name": "Currency",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 193,
+  "name": "Commodities",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 194,
+  "name": "Real estate",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 195,
+  "name": "Alternatives",
+  "depth": 3,
+  "parent": 188,
+  "children": [
+   196,
+   197,
+   198,
+   199
+  ]
+ },
+ {
+  "id": 196,
+  "name": "Hedge funds",
+  "depth": 4,
+  "parent": 195,
+  "children": []
+ },
+ {
+  "id": 197,
+  "name": "Private equity",
+  "depth": 4,
+  "parent": 195,
+  "children": []
+ },
+ {
+  "id": 198,
+  "name": "Private credit",
+  "depth": 4,
+  "parent": 195,
+  "children": []
+ },
+ {
+  "id": 199,
+  "name": "Venture capital",
+  "depth": 4,
+  "parent": 195,
+  "children": []
+ },
+ {
+  "id": 200,
+  "name": "Digital assets",
+  "depth": 3,
+  "parent": 188,
+  "children": []
+ },
+ {
+  "id": 201,
+  "name": "Analysis",
+  "depth": 2,
+  "parent": 187,
+  "children": [
+   202,
+   206,
+   209,
+   212
+  ]
+ },
+ {
+  "id": 202,
+  "name": "Fundamental analysis",
+  "depth": 3,
+  "parent": 201,
+  "children": [
+   203,
+   204,
+   205
+  ]
+ },
+ {
+  "id": 203,
+  "name": "Company",
+  "depth": 4,
+  "parent": 202,
+  "children": []
+ },
+ {
+  "id": 204,
+  "name": "Industry",
+  "depth": 4,
+  "parent": 202,
+  "children": []
+ },
+ {
+  "id": 205,
+  "name": "Economy",
+  "depth": 4,
+  "parent": 202,
+  "children": []
+ },
+ {
+  "id": 206,
+  "name": "Technical analysis",
+  "depth": 3,
+  "parent": 201,
+  "children": [
+   207,
+   208
+  ]
+ },
+ {
+  "id": 207,
+  "name": "Price and volume",
+  "depth": 4,
+  "parent": 206,
+  "children": []
+ },
+ {
+  "id": 208,
+  "name": "Indicators",
+  "depth": 4,
+  "parent": 206,
+  "children": []
+ },
+ {
+  "id": 209,
+  "name": "Quantitative analysis",
+  "depth": 3,
+  "parent": 201,
+  "children": [
+   210,
+   211
+  ]
+ },
+ {
+  "id": 210,
+  "name": "Statistics",
+  "depth": 4,
+  "parent": 209,
+  "children": []
+ },
+ {
+  "id": 211,
+  "name": "Backtesting",
+  "depth": 4,
+  "parent": 209,
+  "children": []
+ },
+ {
+  "id": 212,
+  "name": "Alternative data",
+  "depth": 3,
+  "parent": 201,
+  "children": []
+ },
+ {
+  "id": 213,
+  "name": "Portfolio Management",
+  "depth": 2,
+  "parent": 187,
+  "children": [
+   214,
+   215,
+   216,
+   217,
+   218,
+   219
+  ]
+ },
+ {
+  "id": 214,
+  "name": "Diversification",
+  "depth": 3,
+  "parent": 213,
+  "children": []
+ },
+ {
+  "id": 215,
+  "name": "Asset allocation",
+  "depth": 3,
+  "parent": 213,
+  "children": []
+ },
+ {
+  "id": 216,
+  "name": "Active and passive investing",
+  "depth": 3,
+  "parent": 213,
+  "children": []
+ },
+ {
+  "id": 217,
+  "name": "Factor investing",
+  "depth": 3,
+  "parent": 213,
+  "children": []
+ },
+ {
+  "id": 218,
+  "name": "Rebalancing",
+  "depth": 3,
+  "parent": 213,
+  "children": []
+ },
+ {
+  "id": 219,
+  "name": "Performance",
+  "depth": 3,
+  "parent": 213,
+  "children": [
+   220,
+   221,
+   222
+  ]
+ },
+ {
+  "id": 220,
+  "name": "Sharpe and Sortino ratios",
+  "depth": 4,
+  "parent": 219,
+  "children": []
+ },
+ {
+  "id": 221,
+  "name": "Alpha and beta",
+  "depth": 4,
+  "parent": 219,
+  "children": []
+ },
+ {
+  "id": 222,
+  "name": "Drawdown",
+  "depth": 4,
+  "parent": 219,
+  "children": []
+ },
+ {
+  "id": 223,
+  "name": "Trading Styles",
+  "depth": 2,
+  "parent": 187,
+  "children": [
+   224,
+   225,
+   226,
+   227,
+   228,
+   231
+  ]
+ },
+ {
+  "id": 224,
+  "name": "Scalping",
+  "depth": 3,
+  "parent": 223,
+  "children": []
+ },
+ {
+  "id": 225,
+  "name": "Intraday trading",
+  "depth": 3,
+  "parent": 223,
+  "children": []
+ },
+ {
+  "id": 226,
+  "name": "Swing trading",
+  "depth": 3,
+  "parent": 223,
+  "children": []
+ },
+ {
+  "id": 227,
+  "name": "Position trading",
+  "depth": 3,
+  "parent": 223,
+  "children": []
+ },
+ {
+  "id": 228,
+  "name": "Systematic trading",
+  "depth": 3,
+  "parent": 223,
+  "children": [
+   229,
+   230
+  ]
+ },
+ {
+  "id": 229,
+  "name": "Algorithmic trading",
+  "depth": 4,
+  "parent": 228,
+  "children": []
+ },
+ {
+  "id": 230,
+  "name": "High-frequency trading",
+  "depth": 4,
+  "parent": 228,
+  "children": []
+ },
+ {
+  "id": 231,
+  "name": "Discretionary trading",
+  "depth": 3,
+  "parent": 223,
+  "children": []
+ },
+ {
+  "id": 232,
+  "name": "Strategies",
+  "depth": 2,
+  "parent": 187,
+  "children": [
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241
+  ]
+ },
+ {
+  "id": 233,
+  "name": "Long-short",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 234,
+  "name": "Arbitrage",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 235,
+  "name": "Trend following",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 236,
+  "name": "Mean reversion",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 237,
+  "name": "Market making",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 238,
+  "name": "Event-driven",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 239,
+  "name": "Global macro",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 240,
+  "name": "Volatility and options",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 241,
+  "name": "Carry",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 242,
+  "name": "Risk Management",
+  "depth": 2,
+  "parent": 187,
+  "children": [
+   243,
+   249
+  ]
+ },
+ {
+  "id": 243,
+  "name": "Risk types",
+  "depth": 3,
+  "parent": 242,
+  "children": [
+   244,
+   245,
+   246,
+   247,
+   248
+  ]
+ },
+ {
+  "id": 244,
+  "name": "Market risk",
+  "depth": 4,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 245,
+  "name": "Credit risk",
+  "depth": 4,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 246,
+  "name": "Liquidity risk",
+  "depth": 4,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 247,
+  "name": "Operational risk",
+  "depth": 4,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 248,
+  "name": "Model risk",
+  "depth": 4,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 249,
+  "name": "Tools",
+  "depth": 3,
+  "parent": 242,
+  "children": [
+   250,
+   251,
+   252,
+   253
+  ]
+ },
+ {
+  "id": 250,
+  "name": "VaR and CVaR",
+  "depth": 4,
+  "parent": 249,
+  "children": []
+ },
+ {
+  "id": 251,
+  "name": "Stress testing",
+  "depth": 4,
+  "parent": 249,
+  "children": []
+ },
+ {
+  "id": 252,
+  "name": "Position sizing",
+  "depth": 4,
+  "parent": 249,
+  "children": []
+ },
+ {
+  "id": 253,
+  "name": "Hedging",
+  "depth": 4,
+  "parent": 249,
+  "children": []
+ },
+ {
+  "id": 254,
+  "name": "Financial System",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   255,
+   295,
+   306,
+   320,
+   330,
+   341
+  ]
+ },
+ {
+  "id": 255,
+  "name": "Financial Markets",
+  "depth": 2,
+  "parent": 254,
+  "children": [
+   256,
+   261,
+   275,
+   278,
+   283,
+   287,
+   291,
+   292
+  ]
+ },
+ {
+  "id": 256,
+  "name": "Money Market",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   257,
+   258,
+   259,
+   260
+  ]
+ },
+ {
+  "id": 257,
+  "name": "Treasury bills",
+  "depth": 4,
+  "parent": 256,
+  "children": []
+ },
+ {
+  "id": 258,
+  "name": "Commercial paper",
+  "depth": 4,
+  "parent": 256,
+  "children": []
+ },
+ {
+  "id": 259,
+  "name": "Certificates of deposit",
+  "depth": 4,
+  "parent": 256,
+  "children": []
+ },
+ {
+  "id": 260,
+  "name": "Short-term interbank loans",
+  "depth": 4,
+  "parent": 256,
+  "children": []
+ },
+ {
+  "id": 261,
+  "name": "Capital Market",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   262,
+   266
+  ]
+ },
+ {
+  "id": 262,
+  "name": "Debt Market",
+  "depth": 4,
+  "parent": 261,
+  "children": [
+   263,
+   264,
+   265
+  ]
+ },
+ {
+  "id": 263,
+  "name": "Government bonds",
+  "depth": 5,
+  "parent": 262,
+  "children": []
+ },
+ {
+  "id": 264,
+  "name": "Corporate bonds",
+  "depth": 5,
+  "parent": 262,
+  "children": []
+ },
+ {
+  "id": 265,
+  "name": "Municipal bonds",
+  "depth": 5,
+  "parent": 262,
+  "children": []
+ },
+ {
+  "id": 266,
+  "name": "Equity Market (Stock Market)",
+  "depth": 4,
+  "parent": 261,
+  "children": [
+   267,
+   270,
+   273,
+   274
+  ]
+ },
+ {
+  "id": 267,
+  "name": "Primary market",
+  "depth": 5,
+  "parent": 266,
+  "children": [
+   268,
+   269
+  ]
+ },
+ {
+  "id": 268,
+  "name": "IPO",
+  "depth": 6,
+  "parent": 267,
+  "children": []
+ },
+ {
+  "id": 269,
+  "name": "Follow-on offerings",
+  "depth": 6,
+  "parent": 267,
+  "children": []
+ },
+ {
+  "id": 270,
+  "name": "Secondary market",
+  "depth": 5,
+  "parent": 266,
+  "children": [
+   271,
+   272
+  ]
+ },
+ {
+  "id": 271,
+  "name": "Stock exchanges",
+  "depth": 6,
+  "parent": 270,
+  "children": []
+ },
+ {
+  "id": 272,
+  "name": "OTC share trading",
+  "depth": 6,
+  "parent": 270,
+  "children": []
+ },
+ {
+  "id": 273,
+  "name": "Common shares",
+  "depth": 5,
+  "parent": 266,
+  "children": []
+ },
+ {
+  "id": 274,
+  "name": "Preferred shares",
+  "depth": 5,
+  "parent": 266,
+  "children": []
+ },
+ {
+  "id": 275,
+  "name": "Forex Market",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   276,
+   277
+  ]
+ },
+ {
+  "id": 276,
+  "name": "Spot FX",
+  "depth": 4,
+  "parent": 275,
+  "children": []
+ },
+ {
+  "id": 277,
+  "name": "FX forwards",
+  "depth": 4,
+  "parent": 275,
+  "children": []
+ },
+ {
+  "id": 278,
+  "name": "Derivatives Market",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   279,
+   280,
+   281,
+   282
+  ]
+ },
+ {
+  "id": 279,
+  "name": "Futures",
+  "depth": 4,
+  "parent": 278,
+  "children": []
+ },
+ {
+  "id": 280,
+  "name": "Options",
+  "depth": 4,
+  "parent": 278,
+  "children": []
+ },
+ {
+  "id": 281,
+  "name": "Swaps",
+  "depth": 4,
+  "parent": 278,
+  "children": []
+ },
+ {
+  "id": 282,
+  "name": "Forwards",
+  "depth": 4,
+  "parent": 278,
+  "children": []
+ },
+ {
+  "id": 283,
+  "name": "Commodity Market",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   284,
+   285,
+   286
+  ]
+ },
+ {
+  "id": 284,
+  "name": "Gold and metals",
+  "depth": 4,
+  "parent": 283,
+  "children": []
+ },
+ {
+  "id": 285,
+  "name": "Oil and energy",
+  "depth": 4,
+  "parent": 283,
+  "children": []
+ },
+ {
+  "id": 286,
+  "name": "Agricultural commodities",
+  "depth": 4,
+  "parent": 283,
+  "children": []
+ },
+ {
+  "id": 287,
+  "name": "Private Markets",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   288,
+   289,
+   290
+  ]
+ },
+ {
+  "id": 288,
+  "name": "Private equity",
+  "depth": 4,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 289,
+  "name": "Private credit",
+  "depth": 4,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 290,
+  "name": "Venture capital",
+  "depth": 4,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 291,
+  "name": "Insurance Market",
+  "depth": 3,
+  "parent": 255,
+  "children": []
+ },
+ {
+  "id": 292,
+  "name": "Digital Asset Markets",
+  "depth": 3,
+  "parent": 255,
+  "children": [
+   293,
+   294
+  ]
+ },
+ {
+  "id": 293,
+  "name": "Digital tokens",
+  "depth": 4,
+  "parent": 292,
+  "children": []
+ },
+ {
+  "id": 294,
+  "name": "Cryptoassets",
+  "depth": 4,
+  "parent": 292,
+  "children": []
+ },
+ {
+  "id": 295,
+  "name": "Financial Institutions",
+  "depth": 2,
+  "parent": 254,
+  "children": [
+   296,
+   297,
+   298,
+   301,
+   302,
+   303,
+   304,
+   305
+  ]
+ },
+ {
+  "id": 296,
+  "name": "Central banks",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 297,
+  "name": "Multilateral bodies",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 298,
+  "name": "Deposit-taking institutions",
+  "depth": 3,
+  "parent": 295,
+  "children": [
+   299,
+   300
+  ]
+ },
+ {
+  "id": 299,
+  "name": "Commercial banks",
+  "depth": 4,
+  "parent": 298,
+  "children": []
+ },
+ {
+  "id": 300,
+  "name": "Credit unions",
+  "depth": 4,
+  "parent": 298,
+  "children": []
+ },
+ {
+  "id": 301,
+  "name": "Funds",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 302,
+  "name": "Insurance and pension institutions",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 303,
+  "name": "Intermediaries",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 304,
+  "name": "Financial infrastructure",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 305,
+  "name": "Custodians and SPVs",
+  "depth": 3,
+  "parent": 295,
+  "children": []
+ },
+ {
+  "id": 306,
+  "name": "Financial Instruments",
+  "depth": 2,
+  "parent": 254,
+  "children": [
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   319
+  ]
+ },
+ {
+  "id": 307,
+  "name": "Cash and deposits",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 308,
+  "name": "Debt and loans",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 309,
+  "name": "Equity",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 310,
+  "name": "Fund units",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 311,
+  "name": "Hybrid instruments",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 312,
+  "name": "Securitized instruments",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 313,
+  "name": "Structured products",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 314,
+  "name": "Derivatives",
+  "depth": 3,
+  "parent": 306,
+  "children": [
+   315,
+   316,
+   317,
+   318
+  ]
+ },
+ {
+  "id": 315,
+  "name": "Forwards",
+  "depth": 4,
+  "parent": 314,
+  "children": []
+ },
+ {
+  "id": 316,
+  "name": "Futures",
+  "depth": 4,
+  "parent": 314,
+  "children": []
+ },
+ {
+  "id": 317,
+  "name": "Options",
+  "depth": 4,
+  "parent": 314,
+  "children": []
+ },
+ {
+  "id": 318,
+  "name": "Swaps",
+  "depth": 4,
+  "parent": 314,
+  "children": []
+ },
+ {
+  "id": 319,
+  "name": "Insurance claims",
+  "depth": 3,
+  "parent": 306,
+  "children": []
+ },
+ {
+  "id": 320,
+  "name": "Financial Services",
+  "depth": 2,
+  "parent": 254,
+  "children": [
+   321,
+   322,
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329
+  ]
+ },
+ {
+  "id": 321,
+  "name": "Banking",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 322,
+  "name": "Payments",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 323,
+  "name": "Lending",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 324,
+  "name": "Investment banking",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 325,
+  "name": "Trading and broking",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 326,
+  "name": "Asset and wealth management",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 327,
+  "name": "Insurance",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 328,
+  "name": "Clearing and custody",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 329,
+  "name": "Ratings and data",
+  "depth": 3,
+  "parent": 320,
+  "children": []
+ },
+ {
+  "id": 330,
+  "name": "Regulators",
+  "depth": 2,
+  "parent": 254,
+  "children": [
+   331,
+   332,
+   333,
+   337,
+   338,
+   339,
+   340
+  ]
+ },
+ {
+  "id": 331,
+  "name": "Global standards",
+  "depth": 3,
+  "parent": 330,
+  "children": []
+ },
+ {
+  "id": 332,
+  "name": "Banking regulation",
+  "depth": 3,
+  "parent": 330,
+  "children": []
+ },
+ {
+  "id": 333,
+  "name": "Securities regulation",
+  "depth": 3,
+  "parent": 330,
+  "children": [
+   334,
+   335,
+   336
+  ]
+ },
+ {
+  "id": 334,
+  "name": "SEC (United States)",
+  "depth": 4,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 335,
+  "name": "SEBI (India)",
+  "depth": 4,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 336,
+  "name": "QFMA (Qatar)",
+  "depth": 4,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 337,
+  "name": "Derivatives regulation",
+  "depth": 3,
+  "parent": 330,
+  "children": []
+ },
+ {
+  "id": 338,
+  "name": "Insurance regulation",
+  "depth": 3,
+  "parent": 330,
+  "children": []
+ },
+ {
+  "id": 339,
+  "name": "Pension regulation",
+  "depth": 3,
+  "parent": 330,
+  "children": []
+ },
+ {
+  "id": 340,
+  "name": "Self-regulatory organizations",
+  "depth": 3,
+  "parent": 330,
+  "children": []
+ },
+ {
+  "id": 341,
+  "name": "Monetary Policy",
+  "depth": 2,
+  "parent": 254,
+  "children": [
+   342,
+   345,
+   350
+  ]
+ },
+ {
+  "id": 342,
+  "name": "Goals",
+  "depth": 3,
+  "parent": 341,
+  "children": [
+   343,
+   344
+  ]
+ },
+ {
+  "id": 343,
+  "name": "Price stability",
+  "depth": 4,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 344,
+  "name": "Growth and jobs",
+  "depth": 4,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 345,
+  "name": "Tools",
+  "depth": 3,
+  "parent": 341,
+  "children": [
+   346,
+   347,
+   348,
+   349
+  ]
+ },
+ {
+  "id": 346,
+  "name": "Policy rate",
+  "depth": 4,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 347,
+  "name": "Open market operations",
+  "depth": 4,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 348,
+  "name": "Reserve ratios",
+  "depth": 4,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 349,
+  "name": "Quantitative easing (QE) and tightening (QT)",
+  "depth": 4,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 350,
+  "name": "Money supply",
+  "depth": 3,
+  "parent": 341,
+  "children": []
+ },
+ {
+  "id": 351,
+  "name": "Specialized Fields",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   352,
+   362,
+   371,
+   378,
+   385,
+   395
+  ]
+ },
+ {
+  "id": 352,
+  "name": "International Finance",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   353,
+   356,
+   359,
+   360,
+   361
+  ]
+ },
+ {
+  "id": 353,
+  "name": "Exchange rates",
+  "depth": 3,
+  "parent": 352,
+  "children": [
+   354,
+   355
+  ]
+ },
+ {
+  "id": 354,
+  "name": "Fixed and floating rates",
+  "depth": 4,
+  "parent": 353,
+  "children": []
+ },
+ {
+  "id": 355,
+  "name": "Parity theories",
+  "depth": 4,
+  "parent": 353,
+  "children": []
+ },
+ {
+  "id": 356,
+  "name": "Balance of payments",
+  "depth": 3,
+  "parent": 352,
+  "children": [
+   357,
+   358
+  ]
+ },
+ {
+  "id": 357,
+  "name": "Current account",
+  "depth": 4,
+  "parent": 356,
+  "children": []
+ },
+ {
+  "id": 358,
+  "name": "Capital account",
+  "depth": 4,
+  "parent": 356,
+  "children": []
+ },
+ {
+  "id": 359,
+  "name": "Capital flows",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 360,
+  "name": "Trade finance",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 361,
+  "name": "Country risk",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 362,
+  "name": "Quantitative Finance",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   363,
+   367,
+   368,
+   369,
+   370
+  ]
+ },
+ {
+  "id": 363,
+  "name": "Pricing models",
+  "depth": 3,
+  "parent": 362,
+  "children": [
+   364,
+   365,
+   366
+  ]
+ },
+ {
+  "id": 364,
+  "name": "Black-Scholes",
+  "depth": 4,
+  "parent": 363,
+  "children": []
+ },
+ {
+  "id": 365,
+  "name": "Binomial model",
+  "depth": 4,
+  "parent": 363,
+  "children": []
+ },
+ {
+  "id": 366,
+  "name": "Monte Carlo",
+  "depth": 4,
+  "parent": 363,
+  "children": []
+ },
+ {
+  "id": 367,
+  "name": "Stochastic calculus",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 368,
+  "name": "Time series",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 369,
+  "name": "Machine learning",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 370,
+  "name": "Market microstructure",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 371,
+  "name": "Behavioral Finance",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   372,
+   376,
+   377
+  ]
+ },
+ {
+  "id": 372,
+  "name": "Biases",
+  "depth": 3,
+  "parent": 371,
+  "children": [
+   373,
+   374,
+   375
+  ]
+ },
+ {
+  "id": 373,
+  "name": "Loss aversion",
+  "depth": 4,
+  "parent": 372,
+  "children": []
+ },
+ {
+  "id": 374,
+  "name": "Overconfidence",
+  "depth": 4,
+  "parent": 372,
+  "children": []
+ },
+ {
+  "id": 375,
+  "name": "Herding",
+  "depth": 4,
+  "parent": 372,
+  "children": []
+ },
+ {
+  "id": 376,
+  "name": "Market anomalies",
+  "depth": 3,
+  "parent": 371,
+  "children": []
+ },
+ {
+  "id": 377,
+  "name": "Bubbles and crashes",
+  "depth": 3,
+  "parent": 371,
+  "children": []
+ },
+ {
+  "id": 378,
+  "name": "Finance Theory",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   379,
+   380,
+   381,
+   382,
+   383,
+   384
+  ]
+ },
+ {
+  "id": 379,
+  "name": "Time value of money (TVM)",
+  "depth": 3,
+  "parent": 378,
+  "children": []
+ },
+ {
+  "id": 380,
+  "name": "Risk and return",
+  "depth": 3,
+  "parent": 378,
+  "children": []
+ },
+ {
+  "id": 381,
+  "name": "Portfolio theory",
+  "depth": 3,
+  "parent": 378,
+  "children": []
+ },
+ {
+  "id": 382,
+  "name": "CAPM and APT",
+  "depth": 3,
+  "parent": 378,
+  "children": []
+ },
+ {
+  "id": 383,
+  "name": "Market efficiency",
+  "depth": 3,
+  "parent": 378,
+  "children": []
+ },
+ {
+  "id": 384,
+  "name": "Agency theory",
+  "depth": 3,
+  "parent": 378,
+  "children": []
+ },
+ {
+  "id": 385,
+  "name": "Fintech and Digital",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   386,
+   387,
+   388,
+   389,
+   392,
+   393,
+   394
+  ]
+ },
+ {
+  "id": 386,
+  "name": "Digital payments",
+  "depth": 3,
+  "parent": 385,
+  "children": []
+ },
+ {
+  "id": 387,
+  "name": "Digital lending",
+  "depth": 3,
+  "parent": 385,
+  "children": []
+ },
+ {
+  "id": 388,
+  "name": "Robo-advisory",
+  "depth": 3,
+  "parent": 385,
+  "children": []
+ },
+ {
+  "id": 389,
+  "name": "Blockchain",
+  "depth": 3,
+  "parent": 385,
+  "children": [
+   390,
+   391
+  ]
+ },
+ {
+  "id": 390,
+  "name": "DeFi",
+  "depth": 4,
+  "parent": 389,
+  "children": []
+ },
+ {
+  "id": 391,
+  "name": "Tokenization",
+  "depth": 4,
+  "parent": 389,
+  "children": []
+ },
+ {
+  "id": 392,
+  "name": "Central bank digital currencies (CBDC)",
+  "depth": 3,
+  "parent": 385,
+  "children": []
+ },
+ {
+  "id": 393,
+  "name": "Insurtech",
+  "depth": 3,
+  "parent": 385,
+  "children": []
+ },
+ {
+  "id": 394,
+  "name": "Regtech",
+  "depth": 3,
+  "parent": 385,
+  "children": []
+ },
+ {
+  "id": 395,
+  "name": "Ethical and Social Finance",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   396,
+   399,
+   403,
+   404,
+   405
+  ]
+ },
+ {
+  "id": 396,
+  "name": "Islamic finance",
+  "depth": 3,
+  "parent": 395,
+  "children": [
+   397,
+   398
+  ]
+ },
+ {
+  "id": 397,
+  "name": "Sukuk",
+  "depth": 4,
+  "parent": 396,
+  "children": []
+ },
+ {
+  "id": 398,
+  "name": "Takaful",
+  "depth": 4,
+  "parent": 396,
+  "children": []
+ },
+ {
+  "id": 399,
+  "name": "Sustainable finance",
+  "depth": 3,
+  "parent": 395,
+  "children": [
+   400,
+   401,
+   402
+  ]
+ },
+ {
+  "id": 400,
+  "name": "ESG",
+  "depth": 4,
+  "parent": 399,
+  "children": []
+ },
+ {
+  "id": 401,
+  "name": "Green bonds",
+  "depth": 4,
+  "parent": 399,
+  "children": []
+ },
+ {
+  "id": 402,
+  "name": "Carbon finance",
+  "depth": 4,
+  "parent": 399,
+  "children": []
+ },
+ {
+  "id": 403,
+  "name": "Microfinance",
+  "depth": 3,
+  "parent": 395,
+  "children": []
+ },
+ {
+  "id": 404,
+  "name": "Impact investing",
+  "depth": 3,
+  "parent": 395,
+  "children": []
+ },
+ {
+  "id": 405,
+  "name": "Development aid",
+  "depth": 3,
+  "parent": 395,
+  "children": []
+ }
+]

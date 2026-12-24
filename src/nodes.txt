@@ -1,0 +1,406 @@
+0 | Finance | children:6 | old: The study and management of money, funding, investment, and financial risk across individuals, businesses, governments, and markets.
+1 | Finance > Personal Finance | children:6 | old: How individuals and households earn, spend, save, borrow, protect, invest, and plan for the future.
+2 | Finance > Personal Finance > Income and Budget | children:3 | old: Track sources of income, plan spending and understand your net worth.
+3 | Finance > Personal Finance > Income and Budget > Income | children:3
+4 | Finance > Personal Finance > Income and Budget > Income > Salary and business income | children:0
+5 | Finance > Personal Finance > Income and Budget > Income > Rent and interest | children:0
+6 | Finance > Personal Finance > Income and Budget > Income > Dividends | children:0
+7 | Finance > Personal Finance > Income and Budget > Budgeting | children:2
+8 | Finance > Personal Finance > Income and Budget > Budgeting > Spending plan | children:0
+9 | Finance > Personal Finance > Income and Budget > Budgeting > Cash flow | children:0 | old: The movement of cash into and out of an individual, organization, or investment.
+10 | Finance > Personal Finance > Income and Budget > Net worth | children:2 | old: The value of assets less liabilities.
+11 | Finance > Personal Finance > Income and Budget > Net worth > Assets | children:0
+12 | Finance > Personal Finance > Income and Budget > Net worth > Liabilities | children:0
+13 | Finance > Personal Finance > Saving | children:3 | old: Set aside money for future needs, emergencies, and goals.
+14 | Finance > Personal Finance > Saving > Emergency fund | children:0
+15 | Finance > Personal Finance > Saving > Goal saving | children:2
+16 | Finance > Personal Finance > Saving > Goal saving > Short-term | children:0
+17 | Finance > Personal Finance > Saving > Goal saving > Long-term | children:0
+18 | Finance > Personal Finance > Saving > Bank deposits | children:3
+19 | Finance > Personal Finance > Saving > Bank deposits > Savings account | children:0
+20 | Finance > Personal Finance > Saving > Bank deposits > Fixed deposits (FD) | children:0
+21 | Finance > Personal Finance > Saving > Bank deposits > Recurring deposits (RD) | children:0
+22 | Finance > Personal Finance > Borrowing | children:5 | old: Access money now and repay it over time, typically with interest.
+23 | Finance > Personal Finance > Borrowing > Secured loans | children:2
+24 | Finance > Personal Finance > Borrowing > Secured loans > Home and auto loans | children:0
+25 | Finance > Personal Finance > Borrowing > Secured loans > Gold and property loans | children:0
+26 | Finance > Personal Finance > Borrowing > Unsecured loans | children:2
+27 | Finance > Personal Finance > Borrowing > Unsecured loans > Personal loans | children:0
+28 | Finance > Personal Finance > Borrowing > Unsecured loans > Credit cards | children:0
+29 | Finance > Personal Finance > Borrowing > Education loans | children:0
+30 | Finance > Personal Finance > Borrowing > Credit score | children:0
+31 | Finance > Personal Finance > Borrowing > Debt repayment | children:0
+32 | Finance > Personal Finance > Protection | children:2 | old: Protect against financial loss through insurance and fraud prevention.
+33 | Finance > Personal Finance > Protection > Insurance | children:5
+34 | Finance > Personal Finance > Protection > Insurance > Life | children:0
+35 | Finance > Personal Finance > Protection > Insurance > Health | children:0
+36 | Finance > Personal Finance > Protection > Insurance > Disability | children:0
+37 | Finance > Personal Finance > Protection > Insurance > Property and motor | children:0
+38 | Finance > Personal Finance > Protection > Insurance > Liability | children:0
+39 | Finance > Personal Finance > Protection > Fraud protection | children:0
+40 | Finance > Personal Finance > Personal Investing | children:4 | old: Choose assets and manage a portfolio to pursue financial goals.
+41 | Finance > Personal Finance > Personal Investing > Risk profile | children:0
+42 | Finance > Personal Finance > Personal Investing > Asset allocation | children:0 | old: Choosing the mix of asset classes in a portfolio.
+43 | Finance > Personal Finance > Personal Investing > Products | children:5
+44 | Finance > Personal Finance > Personal Investing > Products > Stocks and bonds | children:0
+45 | Finance > Personal Finance > Personal Investing > Products > Mutual funds | children:0
+46 | Finance > Personal Finance > Personal Investing > Products > ETFs | children:0 | old: Exchange-traded funds: investment funds whose shares trade on exchanges.
+47 | Finance > Personal Finance > Personal Investing > Products > Gold | children:0
+48 | Finance > Personal Finance > Personal Investing > Products > Real estate | children:0
+49 | Finance > Personal Finance > Personal Investing > Portfolio review | children:0
+50 | Finance > Personal Finance > Long-Term Planning | children:3 | old: Prepare for retirement, taxes, and the eventual transfer of wealth.
+51 | Finance > Personal Finance > Long-Term Planning > Retirement | children:3
+52 | Finance > Personal Finance > Long-Term Planning > Retirement > Pension | children:0
+53 | Finance > Personal Finance > Long-Term Planning > Retirement > Provident fund | children:0
+54 | Finance > Personal Finance > Long-Term Planning > Retirement > Annuity | children:0
+55 | Finance > Personal Finance > Long-Term Planning > Tax planning | children:2
+56 | Finance > Personal Finance > Long-Term Planning > Tax planning > Deductions | children:0
+57 | Finance > Personal Finance > Long-Term Planning > Tax planning > Capital gains | children:0
+58 | Finance > Personal Finance > Long-Term Planning > Estate planning | children:3
+59 | Finance > Personal Finance > Long-Term Planning > Estate planning > Will | children:0
+60 | Finance > Personal Finance > Long-Term Planning > Estate planning > Trust | children:0
+61 | Finance > Personal Finance > Long-Term Planning > Estate planning > Nomination | children:0
+62 | Finance > Corporate Finance | children:6 | old: How a company raises money, allocates capital, manages its finances and creates long-term value.
+63 | Finance > Corporate Finance > Capital Budgeting | children:3 | old: Evaluate whether long-term projects and investments are worth their cost.
+64 | Finance > Corporate Finance > Capital Budgeting > Methods | children:5
+65 | Finance > Corporate Finance > Capital Budgeting > Methods > Net present value (NPV) | children:0 | old: The present value of future cash flows minus the initial investment or cost.
+66 | Finance > Corporate Finance > Capital Budgeting > Methods > Internal rate of return (IRR) | children:0 | old: The discount rate at which the net present value of a set of cash flows equals zero.
+67 | Finance > Corporate Finance > Capital Budgeting > Methods > Payback | children:0
+68 | Finance > Corporate Finance > Capital Budgeting > Methods > Profitability index | children:0
+69 | Finance > Corporate Finance > Capital Budgeting > Methods > Real options | children:0
+70 | Finance > Corporate Finance > Capital Budgeting > Project risk | children:2
+71 | Finance > Corporate Finance > Capital Budgeting > Project risk > Sensitivity analysis | children:0
+72 | Finance > Corporate Finance > Capital Budgeting > Project risk > Scenario analysis | children:0
+73 | Finance > Corporate Finance > Capital Budgeting > Cost of capital | children:3
+74 | Finance > Corporate Finance > Capital Budgeting > Cost of capital > WACC | children:0 | old: Weighted average cost of capital, the blended cost of a company's debt and equity financing.
+75 | Finance > Corporate Finance > Capital Budgeting > Cost of capital > Cost of equity | children:0
+76 | Finance > Corporate Finance > Capital Budgeting > Cost of capital > Cost of debt | children:0
+77 | Finance > Corporate Finance > Capital Structure | children:4 | old: The mix of equity, debt, and other funding a company uses.
+78 | Finance > Corporate Finance > Capital Structure > Equity funding | children:3
+79 | Finance > Corporate Finance > Capital Structure > Equity funding > Angel investors and VC | children:0
+80 | Finance > Corporate Finance > Capital Structure > Equity funding > IPO | children:0 | old: An initial public offering: the first public sale of a company's shares.
+81 | Finance > Corporate Finance > Capital Structure > Equity funding > Rights issue | children:0
+82 | Finance > Corporate Finance > Capital Structure > Debt funding | children:3
+83 | Finance > Corporate Finance > Capital Structure > Debt funding > Loans | children:0
+84 | Finance > Corporate Finance > Capital Structure > Debt funding > Bonds | children:0
+85 | Finance > Corporate Finance > Capital Structure > Debt funding > Commercial paper | children:0
+86 | Finance > Corporate Finance > Capital Structure > Hybrid funding | children:0
+87 | Finance > Corporate Finance > Capital Structure > Leverage | children:2
+88 | Finance > Corporate Finance > Capital Structure > Leverage > Operating leverage | children:0
+89 | Finance > Corporate Finance > Capital Structure > Leverage > Financial leverage | children:0
+90 | Finance > Corporate Finance > Working Capital | children:5 | old: The management of short-term assets and liabilities needed for day-to-day operations.
+91 | Finance > Corporate Finance > Working Capital > Cash | children:0
+92 | Finance > Corporate Finance > Working Capital > Inventory | children:0
+93 | Finance > Corporate Finance > Working Capital > Receivables | children:0
+94 | Finance > Corporate Finance > Working Capital > Payables | children:0
+95 | Finance > Corporate Finance > Working Capital > Short-term funding | children:0
+96 | Finance > Corporate Finance > Payout Policy | children:4 | old: How a company decides between returning cash to shareholders and retaining earnings.
+97 | Finance > Corporate Finance > Payout Policy > Cash dividend | children:0
+98 | Finance > Corporate Finance > Payout Policy > Stock dividend | children:0
+99 | Finance > Corporate Finance > Payout Policy > Share buyback | children:0
+100 | Finance > Corporate Finance > Payout Policy > Retained earnings | children:0
+101 | Finance > Corporate Finance > Valuation and Deals | children:3 | old: Estimate company value and evaluate transactions and restructuring.
+102 | Finance > Corporate Finance > Valuation and Deals > Valuation | children:3
+103 | Finance > Corporate Finance > Valuation and Deals > Valuation > Discounted cash flow (DCF) | children:0 | old: A valuation method that discounts estimated future cash flows to their present value.
+104 | Finance > Corporate Finance > Valuation and Deals > Valuation > Multiples | children:0
+105 | Finance > Corporate Finance > Valuation and Deals > Valuation > Asset-based valuation | children:0
+106 | Finance > Corporate Finance > Valuation and Deals > Deals | children:4
+107 | Finance > Corporate Finance > Valuation and Deals > Deals > Mergers and acquisitions (M&A) | children:0
+108 | Finance > Corporate Finance > Valuation and Deals > Deals > Leveraged buyout (LBO) | children:0
+109 | Finance > Corporate Finance > Valuation and Deals > Deals > Joint ventures | children:0
+110 | Finance > Corporate Finance > Valuation and Deals > Deals > Spin-offs | children:0
+111 | Finance > Corporate Finance > Valuation and Deals > Restructuring | children:2
+112 | Finance > Corporate Finance > Valuation and Deals > Restructuring > Debt restructuring | children:0
+113 | Finance > Corporate Finance > Valuation and Deals > Restructuring > Bankruptcy | children:0
+114 | Finance > Corporate Finance > Control and Treasury | children:5 | old: Plan and monitor financial performance, cash, liquidity, funding, and financial exposures.
+115 | Finance > Corporate Finance > Control and Treasury > Planning (FP&A) | children:2
+116 | Finance > Corporate Finance > Control and Treasury > Planning (FP&A) > Forecast | children:0
+117 | Finance > Corporate Finance > Control and Treasury > Planning (FP&A) > Budget | children:0 | old: A plan for public revenue and spending, including the resulting surplus or deficit.
+118 | Finance > Corporate Finance > Control and Treasury > Analysis | children:2 | old: Methods for studying markets, investments, and trading opportunities using information and data.
+119 | Finance > Corporate Finance > Control and Treasury > Analysis > Financial ratios | children:0
+120 | Finance > Corporate Finance > Control and Treasury > Analysis > Cash flow | children:0 | old: The movement of cash into and out of an individual, organization, or investment.
+121 | Finance > Corporate Finance > Control and Treasury > Treasury | children:2
+122 | Finance > Corporate Finance > Control and Treasury > Treasury > Liquidity | children:0 | old: The ability to access cash or convert an asset into cash without excessive loss.
+123 | Finance > Corporate Finance > Control and Treasury > Treasury > Funding | children:0
+124 | Finance > Corporate Finance > Control and Treasury > Hedging | children:2 | old: Taking an offsetting exposure to reduce a specific financial risk.
+125 | Finance > Corporate Finance > Control and Treasury > Hedging > FX and interest rates | children:0
+126 | Finance > Corporate Finance > Control and Treasury > Hedging > Commodities | children:0
+127 | Finance > Corporate Finance > Control and Treasury > Governance | children:0
+128 | Finance > Public Finance | children:6 | old: How governments collect revenue, spend public funds, manage budgets, and borrow.
+129 | Finance > Public Finance > Government Revenue | children:3 | old: Taxes and other income collected by the public sector.
+130 | Finance > Public Finance > Government Revenue > Direct tax | children:3
+131 | Finance > Public Finance > Government Revenue > Direct tax > Income tax | children:0
+132 | Finance > Public Finance > Government Revenue > Direct tax > Corporate tax | children:0
+133 | Finance > Public Finance > Government Revenue > Direct tax > Property tax | children:0
+134 | Finance > Public Finance > Government Revenue > Indirect tax | children:3
+135 | Finance > Public Finance > Government Revenue > Indirect tax > GST and VAT | children:0
+136 | Finance > Public Finance > Government Revenue > Indirect tax > Customs duties | children:0
+137 | Finance > Public Finance > Government Revenue > Indirect tax > Excise tax | children:0
+138 | Finance > Public Finance > Government Revenue > Non-tax revenue | children:3
+139 | Finance > Public Finance > Government Revenue > Non-tax revenue > Fees and fines | children:0
+140 | Finance > Public Finance > Government Revenue > Non-tax revenue > Public-sector dividends | children:0
+141 | Finance > Public Finance > Government Revenue > Non-tax revenue > Asset sales | children:0
+142 | Finance > Public Finance > Government Spending | children:3 | old: Government expenditure on day-to-day operations, investment and transfers.
+143 | Finance > Public Finance > Government Spending > Revenue spending | children:3
+144 | Finance > Public Finance > Government Spending > Revenue spending > Salaries | children:0
+145 | Finance > Public Finance > Government Spending > Revenue spending > Interest | children:0
+146 | Finance > Public Finance > Government Spending > Revenue spending > Subsidies | children:0
+147 | Finance > Public Finance > Government Spending > Capital spending | children:2
+148 | Finance > Public Finance > Government Spending > Capital spending > Infrastructure | children:0
+149 | Finance > Public Finance > Government Spending > Capital spending > Defence assets | children:0
+150 | Finance > Public Finance > Government Spending > Transfers | children:2
+151 | Finance > Public Finance > Government Spending > Transfers > Welfare | children:0
+152 | Finance > Public Finance > Government Spending > Transfers > Grants | children:0
+153 | Finance > Public Finance > Budget | children:3 | old: A plan for public revenue and spending, including the resulting surplus or deficit.
+154 | Finance > Public Finance > Budget > Balance | children:3
+155 | Finance > Public Finance > Budget > Balance > Surplus | children:0
+156 | Finance > Public Finance > Budget > Balance > Balanced budget | children:0
+157 | Finance > Public Finance > Budget > Balance > Deficit | children:0
+158 | Finance > Public Finance > Budget > Process | children:3
+159 | Finance > Public Finance > Budget > Process > Planning | children:0
+160 | Finance > Public Finance > Budget > Process > Approval | children:0
+161 | Finance > Public Finance > Budget > Process > Execution | children:0
+162 | Finance > Public Finance > Budget > Public audit | children:0
+163 | Finance > Public Finance > Public Debt | children:4 | old: Borrowing by the government to finance deficits, projects, or refinancing needs.
+164 | Finance > Public Finance > Public Debt > Domestic debt | children:2
+165 | Finance > Public Finance > Public Debt > Domestic debt > Bonds | children:0
+166 | Finance > Public Finance > Public Debt > Domestic debt > Treasury bills (T-bills) | children:0
+167 | Finance > Public Finance > Public Debt > External debt | children:2
+168 | Finance > Public Finance > Public Debt > External debt > Multilateral debt | children:0
+169 | Finance > Public Finance > Public Debt > External debt > Foreign bonds | children:0
+170 | Finance > Public Finance > Public Debt > Debt sustainability | children:0
+171 | Finance > Public Finance > Public Debt > Sovereign default | children:0
+172 | Finance > Public Finance > Fiscal Policy | children:4 | old: The use of government spending and taxation to influence the economy.
+173 | Finance > Public Finance > Fiscal Policy > Expansionary | children:0
+174 | Finance > Public Finance > Fiscal Policy > Contractionary | children:0
+175 | Finance > Public Finance > Fiscal Policy > Automatic stabilizers | children:0
+176 | Finance > Public Finance > Fiscal Policy > Fiscal rules | children:0
+177 | Finance > Public Finance > Levels and Funds | children:4 | old: How public finance is organized across levels of government and public investment funds.
+178 | Finance > Public Finance > Levels and Funds > Levels of government | children:3
+179 | Finance > Public Finance > Levels and Funds > Levels of government > Central | children:0
+180 | Finance > Public Finance > Levels and Funds > Levels of government > State | children:0
+181 | Finance > Public Finance > Levels and Funds > Levels of government > Local | children:0
+182 | Finance > Public Finance > Levels and Funds > Public funds | children:2
+183 | Finance > Public Finance > Levels and Funds > Public funds > Sovereign wealth | children:0
+184 | Finance > Public Finance > Levels and Funds > Public funds > Social security | children:0
+185 | Finance > Public Finance > Levels and Funds > Public-private partnerships (PPP) | children:0
+186 | Finance > Public Finance > Levels and Funds > Privatization | children:0
+187 | Finance > Investment and Trading | children:6 | old: How investors and traders analyze assets, manage portfolios, select strategies, and manage risk.
+188 | Finance > Investment and Trading > Asset Classes | children:8 | old: Groups of investments that share common characteristics and sources of return and risk.
+189 | Finance > Investment and Trading > Asset Classes > Equity | children:0
+190 | Finance > Investment and Trading > Asset Classes > Fixed income | children:0
+191 | Finance > Investment and Trading > Asset Classes > Cash | children:0
+192 | Finance > Investment and Trading > Asset Classes > Currency | children:0
+193 | Finance > Investment and Trading > Asset Classes > Commodities | children:0
+194 | Finance > Investment and Trading > Asset Classes > Real estate | children:0
+195 | Finance > Investment and Trading > Asset Classes > Alternatives | children:4
+196 | Finance > Investment and Trading > Asset Classes > Alternatives > Hedge funds | children:0
+197 | Finance > Investment and Trading > Asset Classes > Alternatives > Private equity | children:0
+198 | Finance > Investment and Trading > Asset Classes > Alternatives > Private credit | children:0
+199 | Finance > Investment and Trading > Asset Classes > Alternatives > Venture capital | children:0
+200 | Finance > Investment and Trading > Asset Classes > Digital assets | children:0
+201 | Finance > Investment and Trading > Analysis | children:4 | old: Methods for studying markets, investments, and trading opportunities using information and data.
+202 | Finance > Investment and Trading > Analysis > Fundamental analysis | children:3
+203 | Finance > Investment and Trading > Analysis > Fundamental analysis > Company | children:0
+204 | Finance > Investment and Trading > Analysis > Fundamental analysis > Industry | children:0
+205 | Finance > Investment and Trading > Analysis > Fundamental analysis > Economy | children:0
+206 | Finance > Investment and Trading > Analysis > Technical analysis | children:2
+207 | Finance > Investment and Trading > Analysis > Technical analysis > Price and volume | children:0
+208 | Finance > Investment and Trading > Analysis > Technical analysis > Indicators | children:0
+209 | Finance > Investment and Trading > Analysis > Quantitative analysis | children:2
+210 | Finance > Investment and Trading > Analysis > Quantitative analysis > Statistics | children:0
+211 | Finance > Investment and Trading > Analysis > Quantitative analysis > Backtesting | children:0
+212 | Finance > Investment and Trading > Analysis > Alternative data | children:0
+213 | Finance > Investment and Trading > Portfolio Management | children:6 | old: Combining, monitoring and adjusting investments to meet objectives with an acceptable level of risk.
+214 | Finance > Investment and Trading > Portfolio Management > Diversification | children:0 | old: Spreading exposures across investments to reduce concentration risk.
+215 | Finance > Investment and Trading > Portfolio Management > Asset allocation | children:0 | old: Choosing the mix of asset classes in a portfolio.
+216 | Finance > Investment and Trading > Portfolio Management > Active and passive investing | children:0
+217 | Finance > Investment and Trading > Portfolio Management > Factor investing | children:0
+218 | Finance > Investment and Trading > Portfolio Management > Rebalancing | children:0 | old: Adjusting portfolio weights back toward target allocations.
+219 | Finance > Investment and Trading > Portfolio Management > Performance | children:3
+220 | Finance > Investment and Trading > Portfolio Management > Performance > Sharpe and Sortino ratios | children:0
+221 | Finance > Investment and Trading > Portfolio Management > Performance > Alpha and beta | children:0
+222 | Finance > Investment and Trading > Portfolio Management > Performance > Drawdown | children:0
+223 | Finance > Investment and Trading > Trading Styles | children:6 | old: Different approaches to when and how a trader enters and exits positions.
+224 | Finance > Investment and Trading > Trading Styles > Scalping | children:0
+225 | Finance > Investment and Trading > Trading Styles > Intraday trading | children:0
+226 | Finance > Investment and Trading > Trading Styles > Swing trading | children:0
+227 | Finance > Investment and Trading > Trading Styles > Position trading | children:0
+228 | Finance > Investment and Trading > Trading Styles > Systematic trading | children:2
+229 | Finance > Investment and Trading > Trading Styles > Systematic trading > Algorithmic trading | children:0
+230 | Finance > Investment and Trading > Trading Styles > Systematic trading > High-frequency trading | children:0
+231 | Finance > Investment and Trading > Trading Styles > Discretionary trading | children:0
+232 | Finance > Investment and Trading > Strategies | children:9 | old: Rules or approaches for taking positions based on a particular market opportunity.
+233 | Finance > Investment and Trading > Strategies > Long-short | children:0
+234 | Finance > Investment and Trading > Strategies > Arbitrage | children:0
+235 | Finance > Investment and Trading > Strategies > Trend following | children:0
+236 | Finance > Investment and Trading > Strategies > Mean reversion | children:0
+237 | Finance > Investment and Trading > Strategies > Market making | children:0
+238 | Finance > Investment and Trading > Strategies > Event-driven | children:0
+239 | Finance > Investment and Trading > Strategies > Global macro | children:0
+240 | Finance > Investment and Trading > Strategies > Volatility and options | children:0
+241 | Finance > Investment and Trading > Strategies > Carry | children:0
+242 | Finance > Investment and Trading > Risk Management | children:2 | old: Identify, measure and manage the risks associated with financial decisions.
+243 | Finance > Investment and Trading > Risk Management > Risk types | children:5
+244 | Finance > Investment and Trading > Risk Management > Risk types > Market risk | children:0 | old: The risk of losses caused by changes in market prices, rates, or other market factors.
+245 | Finance > Investment and Trading > Risk Management > Risk types > Credit risk | children:0 | old: The risk that a borrower or counterparty fails to meet financial obligations.
+246 | Finance > Investment and Trading > Risk Management > Risk types > Liquidity risk | children:0
+247 | Finance > Investment and Trading > Risk Management > Risk types > Operational risk | children:0
+248 | Finance > Investment and Trading > Risk Management > Risk types > Model risk | children:0
+249 | Finance > Investment and Trading > Risk Management > Tools | children:4
+250 | Finance > Investment and Trading > Risk Management > Tools > VaR and CVaR | children:0
+251 | Finance > Investment and Trading > Risk Management > Tools > Stress testing | children:0
+252 | Finance > Investment and Trading > Risk Management > Tools > Position sizing | children:0
+253 | Finance > Investment and Trading > Risk Management > Tools > Hedging | children:0 | old: Taking an offsetting exposure to reduce a specific financial risk.
+254 | Finance > Financial System | children:6 | old: The network of markets, institutions, instruments, services, and oversight that connects savers, borrowers, and investors. Monetary policy is included as the related system-wide function shown in the reference.
+255 | Finance > Financial System > Financial Markets | children:8 | old: Places and networks where financial claims, currencies, commodities and other assets are issued or traded.
+256 | Finance > Financial System > Financial Markets > Money Market | children:4 | old: The market for short-term borrowing and lending, typically with maturities of one year or less.
+257 | Finance > Financial System > Financial Markets > Money Market > Treasury bills | children:0
+258 | Finance > Financial System > Financial Markets > Money Market > Commercial paper | children:0
+259 | Finance > Financial System > Financial Markets > Money Market > Certificates of deposit | children:0
+260 | Finance > Financial System > Financial Markets > Money Market > Short-term interbank loans | children:0
+261 | Finance > Financial System > Financial Markets > Capital Market | children:2 | old: The market for long-term funding. It includes the debt market for bonds and the equity market for ownership shares.
+262 | Finance > Financial System > Financial Markets > Capital Market > Debt Market | children:3 | old: A market for debt securities, especially bonds. Borrowers issue debt and investors receive promised payments subject to credit risk and other terms.
+263 | Finance > Financial System > Financial Markets > Capital Market > Debt Market > Government bonds | children:0
+264 | Finance > Financial System > Financial Markets > Capital Market > Debt Market > Corporate bonds | children:0
+265 | Finance > Financial System > Financial Markets > Capital Market > Debt Market > Municipal bonds | children:0
+266 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) | children:4 | old: The stock market is the equity market. Companies raise ownership capital by issuing shares, and investors can trade existing shares. It is one part of the capital market, not the entirety of finance.
+267 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Primary market | children:2 | old: The market where newly issued securities are sold and the issuer raises funds.
+268 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Primary market > IPO | children:0 | old: An initial public offering: the first public sale of a company's shares.
+269 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Primary market > Follow-on offerings | children:0
+270 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Secondary market | children:2 | old: The market where investors trade securities that have already been issued.
+271 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Secondary market > Stock exchanges | children:0 | old: Organized venues that facilitate the listing and trading of securities.
+272 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Secondary market > OTC share trading | children:0 | old: Trading shares outside a formal exchange, subject to the relevant market structure and rules.
+273 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Common shares | children:0 | old: Ownership shares that usually carry voting rights and a residual claim on company assets and earnings.
+274 | Finance > Financial System > Financial Markets > Capital Market > Equity Market (Stock Market) > Preferred shares | children:0 | old: Shares with specified preferential rights, often regarding dividends or liquidation, whose exact terms vary.
+275 | Finance > Financial System > Financial Markets > Forex Market | children:2 | old: The market where currencies are exchanged and currency exposures are managed.
+276 | Finance > Financial System > Financial Markets > Forex Market > Spot FX | children:0
+277 | Finance > Financial System > Financial Markets > Forex Market > FX forwards | children:0
+278 | Finance > Financial System > Financial Markets > Derivatives Market | children:4 | old: The market for contracts whose value depends on an underlying asset, rate, index or other reference, such as futures and options.
+279 | Finance > Financial System > Financial Markets > Derivatives Market > Futures | children:0 | old: Standardized contracts to buy or sell an underlying asset at agreed terms for a future date.
+280 | Finance > Financial System > Financial Markets > Derivatives Market > Options | children:0 | old: Contracts giving the holder certain rights, but not obligations, to buy or sell an underlying asset under specified terms.
+281 | Finance > Financial System > Financial Markets > Derivatives Market > Swaps | children:0 | old: Contracts through which parties exchange specified cash flows or exposures.
+282 | Finance > Financial System > Financial Markets > Derivatives Market > Forwards | children:0 | old: Customized agreements to transact at agreed terms on a future date.
+283 | Finance > Financial System > Financial Markets > Commodity Market | children:3 | old: The market for commodities such as gold, oil, agricultural products and contracts tied to them.
+284 | Finance > Financial System > Financial Markets > Commodity Market > Gold and metals | children:0
+285 | Finance > Financial System > Financial Markets > Commodity Market > Oil and energy | children:0
+286 | Finance > Financial System > Financial Markets > Commodity Market > Agricultural commodities | children:0
+287 | Finance > Financial System > Financial Markets > Private Markets | children:3 | old: Markets for investments not regularly traded on public exchanges, such as private equity and private credit.
+288 | Finance > Financial System > Financial Markets > Private Markets > Private equity | children:0
+289 | Finance > Financial System > Financial Markets > Private Markets > Private credit | children:0
+290 | Finance > Financial System > Financial Markets > Private Markets > Venture capital | children:0
+291 | Finance > Financial System > Financial Markets > Insurance Market | children:0 | old: The market for transferring and pooling risks through insurance contracts.
+292 | Finance > Financial System > Financial Markets > Digital Asset Markets | children:2 | old: Markets for digitally represented assets, including tokens and cryptoassets.
+293 | Finance > Financial System > Financial Markets > Digital Asset Markets > Digital tokens | children:0
+294 | Finance > Financial System > Financial Markets > Digital Asset Markets > Cryptoassets | children:0
+295 | Finance > Financial System > Financial Institutions | children:8 | old: Organizations that facilitate financial activity, including banks, funds, insurers and intermediaries.
+296 | Finance > Financial System > Financial Institutions > Central banks | children:0
+297 | Finance > Financial System > Financial Institutions > Multilateral bodies | children:0
+298 | Finance > Financial System > Financial Institutions > Deposit-taking institutions | children:2
+299 | Finance > Financial System > Financial Institutions > Deposit-taking institutions > Commercial banks | children:0
+300 | Finance > Financial System > Financial Institutions > Deposit-taking institutions > Credit unions | children:0
+301 | Finance > Financial System > Financial Institutions > Funds | children:0
+302 | Finance > Financial System > Financial Institutions > Insurance and pension institutions | children:0
+303 | Finance > Financial System > Financial Institutions > Intermediaries | children:0
+304 | Finance > Financial System > Financial Institutions > Financial infrastructure | children:0
+305 | Finance > Financial System > Financial Institutions > Custodians and SPVs | children:0
+306 | Finance > Financial System > Financial Instruments | children:9 | old: Contracts or claims that represent money, ownership, debt or exposure to financial risk.
+307 | Finance > Financial System > Financial Instruments > Cash and deposits | children:0
+308 | Finance > Financial System > Financial Instruments > Debt and loans | children:0
+309 | Finance > Financial System > Financial Instruments > Equity | children:0
+310 | Finance > Financial System > Financial Instruments > Fund units | children:0
+311 | Finance > Financial System > Financial Instruments > Hybrid instruments | children:0
+312 | Finance > Financial System > Financial Instruments > Securitized instruments | children:0
+313 | Finance > Financial System > Financial Instruments > Structured products | children:0
+314 | Finance > Financial System > Financial Instruments > Derivatives | children:4
+315 | Finance > Financial System > Financial Instruments > Derivatives > Forwards | children:0 | old: Customized agreements to transact at agreed terms on a future date.
+316 | Finance > Financial System > Financial Instruments > Derivatives > Futures | children:0 | old: Standardized contracts to buy or sell an underlying asset at agreed terms for a future date.
+317 | Finance > Financial System > Financial Instruments > Derivatives > Options | children:0 | old: Contracts giving the holder certain rights, but not obligations, to buy or sell an underlying asset under specified terms.
+318 | Finance > Financial System > Financial Instruments > Derivatives > Swaps | children:0 | old: Contracts through which parties exchange specified cash flows or exposures.
+319 | Finance > Financial System > Financial Instruments > Insurance claims | children:0
+320 | Finance > Financial System > Financial Services | children:9 | old: Activities such as payments, borrowing, investing, broking, insurance and custody.
+321 | Finance > Financial System > Financial Services > Banking | children:0
+322 | Finance > Financial System > Financial Services > Payments | children:0
+323 | Finance > Financial System > Financial Services > Lending | children:0
+324 | Finance > Financial System > Financial Services > Investment banking | children:0
+325 | Finance > Financial System > Financial Services > Trading and broking | children:0
+326 | Finance > Financial System > Financial Services > Asset and wealth management | children:0
+327 | Finance > Financial System > Financial Services > Insurance | children:0
+328 | Finance > Financial System > Financial Services > Clearing and custody | children:0
+329 | Finance > Financial System > Financial Services > Ratings and data | children:0
+330 | Finance > Financial System > Regulators | children:7 | old: Authorities and standard-setting bodies responsible for rules and oversight of financial activity.
+331 | Finance > Financial System > Regulators > Global standards | children:0
+332 | Finance > Financial System > Regulators > Banking regulation | children:0
+333 | Finance > Financial System > Regulators > Securities regulation | children:3
+334 | Finance > Financial System > Regulators > Securities regulation > SEC (United States) | children:0 | old: The U.S. Securities and Exchange Commission.
+335 | Finance > Financial System > Regulators > Securities regulation > SEBI (India) | children:0 | old: The Securities and Exchange Board of India.
+336 | Finance > Financial System > Regulators > Securities regulation > QFMA (Qatar) | children:0 | old: Qatar Financial Markets Authority.
+337 | Finance > Financial System > Regulators > Derivatives regulation | children:0
+338 | Finance > Financial System > Regulators > Insurance regulation | children:0
+339 | Finance > Financial System > Regulators > Pension regulation | children:0
+340 | Finance > Financial System > Regulators > Self-regulatory organizations | children:0
+341 | Finance > Financial System > Monetary Policy | children:3 | old: Central bank actions that influence interest rates, money, credit, inflation and economic conditions.
+342 | Finance > Financial System > Monetary Policy > Goals | children:2
+343 | Finance > Financial System > Monetary Policy > Goals > Price stability | children:0
+344 | Finance > Financial System > Monetary Policy > Goals > Growth and jobs | children:0
+345 | Finance > Financial System > Monetary Policy > Tools | children:4
+346 | Finance > Financial System > Monetary Policy > Tools > Policy rate | children:0
+347 | Finance > Financial System > Monetary Policy > Tools > Open market operations | children:0
+348 | Finance > Financial System > Monetary Policy > Tools > Reserve ratios | children:0
+349 | Finance > Financial System > Monetary Policy > Tools > Quantitative easing (QE) and tightening (QT) | children:0
+350 | Finance > Financial System > Monetary Policy > Money supply | children:0
+351 | Finance > Specialized Fields | children:6 | old: Specialist disciplines that apply finance to international markets, mathematics, psychology, technology and social goals.
+352 | Finance > Specialized Fields > International Finance | children:5 | old: Finance across national borders, including exchange rates, capital flows and international trade.
+353 | Finance > Specialized Fields > International Finance > Exchange rates | children:2
+354 | Finance > Specialized Fields > International Finance > Exchange rates > Fixed and floating rates | children:0
+355 | Finance > Specialized Fields > International Finance > Exchange rates > Parity theories | children:0
+356 | Finance > Specialized Fields > International Finance > Balance of payments | children:2
+357 | Finance > Specialized Fields > International Finance > Balance of payments > Current account | children:0
+358 | Finance > Specialized Fields > International Finance > Balance of payments > Capital account | children:0
+359 | Finance > Specialized Fields > International Finance > Capital flows | children:0
+360 | Finance > Specialized Fields > International Finance > Trade finance | children:0
+361 | Finance > Specialized Fields > International Finance > Country risk | children:0
+362 | Finance > Specialized Fields > Quantitative Finance | children:5 | old: Use of mathematics, statistics, computing and models to analyze financial problems.
+363 | Finance > Specialized Fields > Quantitative Finance > Pricing models | children:3
+364 | Finance > Specialized Fields > Quantitative Finance > Pricing models > Black-Scholes | children:0
+365 | Finance > Specialized Fields > Quantitative Finance > Pricing models > Binomial model | children:0
+366 | Finance > Specialized Fields > Quantitative Finance > Pricing models > Monte Carlo | children:0
+367 | Finance > Specialized Fields > Quantitative Finance > Stochastic calculus | children:0
+368 | Finance > Specialized Fields > Quantitative Finance > Time series | children:0
+369 | Finance > Specialized Fields > Quantitative Finance > Machine learning | children:0
+370 | Finance > Specialized Fields > Quantitative Finance > Market microstructure | children:0
+371 | Finance > Specialized Fields > Behavioral Finance | children:3 | old: Study of how psychology and biases influence financial decisions and market outcomes.
+372 | Finance > Specialized Fields > Behavioral Finance > Biases | children:3
+373 | Finance > Specialized Fields > Behavioral Finance > Biases > Loss aversion | children:0
+374 | Finance > Specialized Fields > Behavioral Finance > Biases > Overconfidence | children:0
+375 | Finance > Specialized Fields > Behavioral Finance > Biases > Herding | children:0
+376 | Finance > Specialized Fields > Behavioral Finance > Market anomalies | children:0
+377 | Finance > Specialized Fields > Behavioral Finance > Bubbles and crashes | children:0
+378 | Finance > Specialized Fields > Finance Theory | children:6 | old: Foundations of financial decision-making, including the time value of money, risk, returns, and markets.
+379 | Finance > Specialized Fields > Finance Theory > Time value of money (TVM) | children:0 | old: The principle that a sum available today and the same sum available later have different economic values.
+380 | Finance > Specialized Fields > Finance Theory > Risk and return | children:0
+381 | Finance > Specialized Fields > Finance Theory > Portfolio theory | children:0
+382 | Finance > Specialized Fields > Finance Theory > CAPM and APT | children:0
+383 | Finance > Specialized Fields > Finance Theory > Market efficiency | children:0
+384 | Finance > Specialized Fields > Finance Theory > Agency theory | children:0
+385 | Finance > Specialized Fields > Fintech and Digital | children:7 | old: Technology-enabled financial products, platforms, infrastructure and services.
+386 | Finance > Specialized Fields > Fintech and Digital > Digital payments | children:0
+387 | Finance > Specialized Fields > Fintech and Digital > Digital lending | children:0
+388 | Finance > Specialized Fields > Fintech and Digital > Robo-advisory | children:0
+389 | Finance > Specialized Fields > Fintech and Digital > Blockchain | children:2
+390 | Finance > Specialized Fields > Fintech and Digital > Blockchain > DeFi | children:0
+391 | Finance > Specialized Fields > Fintech and Digital > Blockchain > Tokenization | children:0
+392 | Finance > Specialized Fields > Fintech and Digital > Central bank digital currencies (CBDC) | children:0
+393 | Finance > Specialized Fields > Fintech and Digital > Insurtech | children:0
+394 | Finance > Specialized Fields > Fintech and Digital > Regtech | children:0
+395 | Finance > Specialized Fields > Ethical and Social Finance | children:5 | old: Financial approaches that incorporate religious, ethical, environmental or social considerations.
+396 | Finance > Specialized Fields > Ethical and Social Finance > Islamic finance | children:2
+397 | Finance > Specialized Fields > Ethical and Social Finance > Islamic finance > Sukuk | children:0 | old: Sharia-compliant investment certificates structured around interests in underlying assets or activities.
+398 | Finance > Specialized Fields > Ethical and Social Finance > Islamic finance > Takaful | children:0 | old: A cooperative insurance arrangement designed to comply with Islamic principles.
+399 | Finance > Specialized Fields > Ethical and Social Finance > Sustainable finance | children:3
+400 | Finance > Specialized Fields > Ethical and Social Finance > Sustainable finance > ESG | children:0
+401 | Finance > Specialized Fields > Ethical and Social Finance > Sustainable finance > Green bonds | children:0
+402 | Finance > Specialized Fields > Ethical and Social Finance > Sustainable finance > Carbon finance | children:0
+403 | Finance > Specialized Fields > Ethical and Social Finance > Microfinance | children:0
+404 | Finance > Specialized Fields > Ethical and Social Finance > Impact investing | children:0
+405 | Finance > Specialized Fields > Ethical and Social Finance > Development aid | children:0

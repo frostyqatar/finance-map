@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Finance Map — 406 concepts, each with a plain-English example</title>
+<meta name="description" content="An interactive map of finance: six divisions, every sub-section and concept in its place. Select any concept for a plain-English explainer and a worked example.">
+<meta name="color-scheme" content="light">
+<style>
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400 600;font-display:swap;src:url(data:font/woff2;base64,__FONT_B64__) format("woff2")}
+
+:root{
+  --font:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --ground:#edf1f3;
+  --surface:#ffffff;
+  --raised:#f4f6f8;
+  --raised-hover:#edf1f3;
+  --border:#e2e7ea;
+  --rule:#eef1f2;
+  --control:#d1d9dc;
+  --text:#131416;
+  --ink-soft:#25292b;
+  --muted:#5d5f60;
+  --faint:#696e70;
+  --accent:#1b6c80;
+  --accent-ink:#0e4c5b;
+  --accent-tint:#e3eef1;
+  --accent-tint-hover:#d7e7eb;
+  --radius-sheet:16px;
+  --radius-pop:10px;
+  --radius-card:8px;
+  --radius-control:6px;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --pop-edge:#d6dee1;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  min-height:100svh;
+  background:var(--ground);
+  color:var(--text);
+  font-family:var(--font);
+  font-size:14px;
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul,li,figure{margin:0;padding:0}
+ul{list-style:none}
+button{font:inherit;color:inherit;margin:0;padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation}
+svg{display:block}
+::selection{background:#cfe3e8}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+
+.skip-link{
+  position:fixed;left:12px;top:-56px;z-index:100;
+  padding:9px 13px;border-radius:6px;
+  background:var(--text);color:#fff;font-size:13px;font-weight:500;
+  text-decoration:none;transition:top .15s ease;
+}
+.skip-link:focus{top:8px}
+
+.app{display:flex;flex-direction:column;min-height:100svh}
+
+/* ---------- shell: blue-grey frame + white sheet (framed-sheet) ---------- */
+.topbar{
+  height:48px;flex:none;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:0 18px;
+  background:var(--ground);
+}
+.brand{display:flex;align-items:center;gap:8px;min-width:0;font-size:14px;font-weight:600;letter-spacing:-.005em;color:var(--text);white-space:nowrap}
+.brand .mark{width:20px;height:20px;flex:none;color:var(--accent)}
+.scope{font-size:12px;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.sheet{
+  flex:1;min-width:0;
+  margin:0 8px 8px;
+  padding:14px 24px 24px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sheet);
+}
+.intro{display:flex;align-items:baseline;justify-content:space-between;gap:10px 24px;margin-bottom:10px}
+.intro h1{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.018em;white-space:nowrap}
+.dek{font-size:13px;line-height:1.45;color:var(--muted);text-align:right}
+.noscript{margin:0 0 14px;padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius-control);color:var(--muted);font-size:13px}
+
+/* ---------- the map: six lanes, every division, group and concept ---------- */
+.map{
+  position:relative;
+  --gutter:20px;
+  --colgap:10px;
+  --groupgap:12px;
+  --map-fs:13px;
+  --map-row:24px;
+  --map-sub:21px;
+  --sub-indent:11px;
+}
+.root-row{display:flex;justify-content:center;position:relative;z-index:4}
+.root-node{
+  height:34px;display:inline-flex;align-items:center;justify-content:center;
+  padding:0 20px;border-radius:999px;
+  background:var(--accent);color:#fff;
+  font-size:14px;font-weight:500;letter-spacing:.002em;line-height:1;
+  transition:background-color .15s ease,transform .12s ease;
+}
+.root-node:hover{background:#176176}
+.root-node:active{transform:translateY(1px);background:#125566}
+.root-node.is-active{background:#125566}
+.root-node:focus-visible{outline-color:var(--accent);outline-offset:3px}
+
+.map-lines{position:absolute;inset:0;width:100%;height:100%;z-index:3;overflow:visible;pointer-events:none}
+.map[data-layout="two"] .map-lines,.map[data-layout="one"] .map-lines{display:none}
+
+.lanes{position:relative;z-index:2}
+.map[data-layout="wide"] .lanes{
+  display:grid;
+  grid-template-columns:1.45fr 1.52fr 1.40fr 1.86fr 2.57fr 1.55fr;
+  gap:16px;align-items:start;margin-top:30px;
+}
+.map[data-layout="two"] .lanes{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px 24px;align-items:start;margin-top:22px;
+}
+.map[data-layout="one"] .lanes{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:24px;align-items:start;margin-top:20px;
+}
+.lane{min-width:0}
+
+.lane-head{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  width:100%;height:36px;margin-bottom:8px;
+  padding:0 8px 0 19px;border-radius:var(--radius-control);
+  background:var(--raised);text-align:left;
+  transition:background-color .15s ease,color .15s ease;
+}
+.map[data-layout="wide"] .lane-name{font-size:14.5px;letter-spacing:-.006em}
+.lane-name{font-size:15px;line-height:1.2;font-weight:600;letter-spacing:-.008em;color:var(--text);min-width:0}
+.lane-count{flex:none;font-size:12px;line-height:1;font-weight:500;color:var(--faint);font-variant-numeric:tabular-nums}
+.lane-head:hover{background:var(--raised-hover)}
+.lane-head.is-on-path{background:#f1f6f7}
+.lane-head.is-on-path:hover{background:#ebf2f4}
+.lane-head.is-active,.lane-head.is-active:hover{background:var(--accent-tint)}
+.lane-head.is-active .lane-name{color:var(--accent-ink)}
+.lane-head.is-active .lane-count{color:var(--accent)}
+.lane-head:focus-visible{outline-offset:-1px}
+
+.lane-body{padding-left:var(--gutter)}
+.lane-cols{display:grid;grid-template-columns:repeat(var(--ncols,1),minmax(0,1fr));column-gap:var(--colgap);align-items:start}
+.lane-col{display:flex;flex-direction:column;gap:var(--groupgap);min-width:0}
+
+.group{min-width:0}
+.group-title{
+  display:flex;align-items:center;width:100%;min-height:22px;margin:0 0 3px;padding:0 8px;border-radius:4px;
+  text-align:left;
+  font-size:12px;line-height:1.35;font-weight:600;letter-spacing:.002em;
+  color:#42484b;
+  transition:color .15s ease;
+}
+.group-title:hover{color:var(--accent)}
+.group-title.is-on-path{color:var(--accent-ink)}
+.group-title:focus-visible{outline-offset:0}
+
+.concepts{display:flex;flex-direction:column;gap:0}
+.node{min-width:0}
+.concept{
+  display:flex;align-items:center;
+  width:100%;min-height:var(--map-row);
+  padding:3px 8px;border-radius:5px;
+  text-align:left;
+  font-size:var(--map-fs);line-height:1.32;letter-spacing:0;
+  color:var(--ink-soft);
+  transition:background-color .12s ease,color .12s ease;
+}
+.concept[data-d="4"],.concept[data-d="5"],.concept[data-d="6"]{
+  min-height:var(--map-sub);padding:2px 8px;
+  font-size:calc(var(--map-fs) - .5px);color:#2b3234;
+}
+.cname{min-width:0;overflow-wrap:break-word}
+.concept.has-kids .cname{font-weight:500}
+.concept:hover{background:var(--raised);color:var(--text)}
+.concept:active{background:#e9eef0}
+.concept.is-on-path{color:var(--accent-ink)}
+.concept.is-on-path .cname{font-weight:500}
+.concept.is-active{background:var(--accent-tint);color:var(--accent-ink)}
+.concept.is-active .cname{font-weight:500}
+.concept.is-active:hover{background:var(--accent-tint-hover)}
+.concept:focus-visible{outline-offset:-1px}
+
+/* nested sub-sections: a quiet guide line per level, tinted along the open path */
+.subs{margin:0 0 0 var(--sub-indent);padding:0;border-left:1px solid #e4ebed;transition:border-color .15s ease}
+.subs>.node>.concept{padding-left:8px}
+.concept.is-on-path + .subs{border-left-color:#8bb6c0}
+
+/* intermediate widths: two lanes per row, roomier rows */
+.map[data-layout="two"]{--gutter:20px;--colgap:16px;--groupgap:14px;--map-fs:13.5px;--map-row:30px;--map-sub:26px;--sub-indent:12px}
+.map[data-layout="two"] .lane-head{height:38px;margin-bottom:8px}
+.map[data-layout="two"] .lane-head .lane-name{font-size:15.5px}
+.map[data-layout="two"] .group-title{font-size:12.5px;min-height:30px;margin-bottom:2px}
+.map[data-layout="two"] .concept{padding:4px 8px}
+.map[data-layout="two"] .concept[data-d="4"],.map[data-layout="two"] .concept[data-d="5"],.map[data-layout="two"] .concept[data-d="6"]{padding:3px 8px}
+
+/* phone: one lane at a time down the page; 38px touch rows at every depth */
+.map[data-layout="one"]{--gutter:22px;--colgap:16px;--groupgap:16px;--map-fs:14px;--map-row:38px;--map-sub:38px;--sub-indent:12px}
+.map[data-layout="one"] .root-node{height:40px;padding:0 22px;font-size:15px}
+.map[data-layout="one"] .lane-head{height:42px;padding-left:24px;margin-bottom:6px}
+.map[data-layout="one"] .lane-head .lane-name{font-size:16px}
+.map[data-layout="one"] .lane-count{font-size:12.5px}
+.map[data-layout="one"] .group-title{font-size:13px;min-height:38px;margin-bottom:2px}
+.map[data-layout="one"] .concept{padding:7px 8px;line-height:1.28}
+.map[data-layout="one"] .concept[data-d="4"],.map[data-layout="one"] .concept[data-d="5"],.map[data-layout="one"] .concept[data-d="6"]{min-height:var(--map-sub);padding:6px 8px;font-size:13.5px}
+.map[data-layout="one"] .group-title:focus-visible{outline-offset:0}
+
+/* ---------- the explainer popover ---------- */
+.pop-scrim{position:fixed;inset:0;z-index:50;background:rgba(19,20,22,.24)}
+.popover{
+  position:fixed;z-index:60;
+  width:392px;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);
+  background:var(--surface);
+  border:1px solid var(--pop-edge);
+  border-radius:var(--radius-pop);
+  box-shadow:0 16px 40px rgba(19,20,22,.14),0 2px 6px rgba(19,20,22,.06); /* taste-skill-ignore */
+  opacity:0;transform:translateY(3px);
+  transition:opacity .16s ease,transform .18s var(--ease-out);
+}
+.popover.is-open{opacity:1;transform:none}
+.pop-body{
+  position:relative;z-index:1;
+  max-height:inherit;overflow-y:auto;overscroll-behavior:contain;
+  padding:18px 18px 18px;border-radius:inherit;
+}
+.pop-arrow{position:absolute;z-index:0;width:10px;height:10px;background:var(--surface);display:none;pointer-events:none}
+.popover[data-side="right"] .pop-arrow{display:block;left:-6px;top:var(--arrow-top,32px);border-left:1px solid var(--pop-edge);border-bottom:1px solid var(--pop-edge);transform:translateY(-50%) rotate(45deg)}
+.popover[data-side="left"] .pop-arrow{display:block;right:-6px;top:var(--arrow-top,32px);border-right:1px solid var(--pop-edge);border-top:1px solid var(--pop-edge);transform:translateY(-50%) rotate(45deg)}
+.popover[data-side="below"] .pop-arrow{display:block;top:-6px;left:var(--arrow-left,28px);border-top:1px solid var(--pop-edge);border-left:1px solid var(--pop-edge);transform:translateX(-50%) rotate(45deg)}
+.popover[data-side="above"] .pop-arrow{display:block;bottom:-6px;left:var(--arrow-left,28px);border-right:1px solid var(--pop-edge);border-bottom:1px solid var(--pop-edge);transform:translateX(-50%) rotate(45deg)}
+.popover[data-side="sheet"] .pop-arrow{display:none}
+
+.pop-close{
+  position:absolute;top:8px;right:8px;z-index:3;
+  width:32px;height:32px;border-radius:var(--radius-control);
+  display:grid;place-items:center;color:var(--muted);
+  transition:background-color .12s ease,color .12s ease;
+}
+.pop-close:hover{background:var(--raised);color:var(--text)}
+.pop-close:active{background:#e9eef0}
+.pop-close:focus-visible{outline-offset:1px}
+.pop-close svg{width:15px;height:15px}
+
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:1px;padding-right:38px;margin:0 0 5px;font-size:12px;line-height:1.5;color:var(--muted)}
+.crumb{
+  padding:1px 2px;border-radius:3px;
+  font-size:12px;line-height:1.5;color:var(--faint);text-align:left;
+  transition:color .12s ease;
+}
+.crumb:hover{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.crumb:focus-visible{outline-offset:1px}
+.crumb-sep{color:#7d888c;padding:0 1px;user-select:none}
+
+.pop-title{font-size:20px;line-height:1.24;font-weight:600;letter-spacing:-.012em;margin:2px 0 8px;padding-right:34px;text-wrap:balance}
+.definition{font-size:14px;line-height:1.56;color:var(--text)}
+.example{margin-top:14px;padding:11px 13px 12px;border-radius:var(--radius-card);background:#f1f5f6}
+.example-label{margin:0 0 3px;font-size:12px;line-height:1.3;font-weight:600;color:var(--accent);letter-spacing:.005em}
+.example-text{font-size:14px;line-height:1.56;color:var(--text)}
+
+/* ---------- responsive shell ---------- */
+@media (max-width:900px){
+  .intro{flex-direction:column;align-items:flex-start;gap:4px}
+  .dek{text-align:left}
+}
+@media (max-width:719px){
+  html.sheet-open,html.sheet-open body{overflow:hidden}
+  .topbar{padding:0 16px}
+  .sheet{margin:0;border-left:0;border-right:0;border-bottom:0;border-radius:0;padding:14px 16px 30px}
+  .intro h1{font-size:21px}
+  .dek{font-size:13px}
+  .popover[data-side="sheet"]{
+    left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));top:auto;
+    width:auto;max-width:none;max-height:min(74svh,640px);
+    border-radius:14px;
+    transform:translateY(10px);
+  }
+  .popover[data-side="sheet"].is-open{transform:none}
+  .pop-body{padding:18px 18px 20px}
+  .pop-close{top:8px;right:8px;width:40px;height:40px}
+  .pop-close svg{width:16px;height:16px}
+  .crumbs{padding-right:44px;margin-bottom:7px;gap:0 1px}
+  .pop-title{padding-right:38px;font-size:21px}
+  .crumb{padding:6px 4px;font-size:12.5px}
+}
+@media (max-width:374px){
+  .scope{font-size:11.5px}
+  .brand{font-size:13.5px}
+  .intro h1{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#map">Skip to the map</a>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 4.2v5.6M5.2 14.6v4M12 14.6v4M18.8 14.6v4M5.2 14.6h13.6"/>
+        <circle cx="12" cy="3.4" r="1.5" fill="currentColor" stroke="none"/>
+        <circle cx="5.2" cy="19.4" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="12" cy="19.4" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="18.8" cy="19.4" r="1.6" fill="currentColor" stroke="none"/>
+      </svg>
+      <span>Finance Map</span>
+    </div>
+    <span class="scope" id="scope">406 concepts · 6 divisions</span>
+  </header>
+
+  <main class="sheet">
+    <div class="intro">
+      <h1>Finance, mapped</h1>
+      <p class="dek">Click any concept for a plain-English explainer and a worked example.</p>
+    </div>
+    <noscript><p class="noscript">The map needs JavaScript to open explainers and examples.</p></noscript>
+    <section class="map" id="map" data-layout="wide" aria-label="Finance concept map" tabindex="-1">
+      <div class="root-row">
+        <button type="button" class="root-node" data-id="0" aria-haspopup="dialog" aria-expanded="false">Finance</button>
+      </div>
+      <svg class="map-lines" id="mapLines" aria-hidden="true" focusable="false"></svg>
+      <div class="lanes" id="lanes"></div>
+    </section>
+  </main>
+</div>
+
+<div class="pop-scrim" id="popScrim" hidden></div>
+<aside class="popover" id="popover" role="dialog" aria-modal="false" aria-labelledby="popTitle" hidden>
+  <div class="pop-body" id="popBody" tabindex="-1"></div>
+  <div class="pop-arrow" aria-hidden="true"></div>
+</aside>
+
+<script>
+'use strict';
+const TREE = /*__TREE_JSON__*/;
+const EXPLAINERS = /*__CONTENT_JSON__*/;
+
+const byId = new Map(TREE.map(n => [n.id, n]));
+const pathOf = id => { const p = []; let n = byId.get(id); while (n) { p.unshift(n); n = n.p == null ? null : byId.get(n.p); } return p; };
+TREE.forEach(n => { n.depth = pathOf(n.id).length - 1; });
+const divisions = byId.get(0).c.map(id => byId.get(id));
+const totalConcepts = TREE.length;
+
+const descendantsMemo = new Map();
+function descendants(id) {
+  if (descendantsMemo.has(id)) return descendantsMemo.get(id);
+  const total = byId.get(id).c.reduce((sum, k) => sum + 1 + descendants(k), 0);
+  descendantsMemo.set(id, total);
+  return total;
+}
+
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
+const f = n => (Math.round(n * 10) / 10).toString();
+
+const mapEl = document.getElementById('map');
+const lanesEl = document.getElementById('lanes');
+const svg = document.getElementById('mapLines');
+const popover = document.getElementById('popover');
+const popBody = document.getElementById('popBody');
+const scrim = document.getElementById('popScrim');
+const rootEl = mapEl.querySelector('.root-node');
+
+let config = null, configKey = '', currentId = null;
+let posRaf = 0;
+
+/* ---------- layout: every node of the tree is rendered in its lane ---------- */
+function layoutFor(w) {
+  if (w >= 1280) return { layout: 'wide', cols: { 254: 2 } };
+  if (w >= 700) return { layout: 'two', cols: { 1: 2, 62: 2, 128: 2, 187: 2, 254: 2, 351: 2 } };
+  if (w >= 520) return { layout: 'one', cols: { 1: 2, 62: 2, 128: 2, 187: 2, 254: 2, 351: 2 } };
+  return { layout: 'one', cols: {} };
+}
+
+/* Split a branch's groups across k columns, keeping each group whole and minimising the tallest column. */
+function balanceGroups(groups, k) {
+  if (k <= 1 || groups.length <= 1) return [groups.slice()];
+  const weights = groups.map(g => 1 + descendants(g.id) + 0.7);
+  const kk = Math.min(k, groups.length);
+  let best = null, bestCost = Infinity;
+  const assign = new Array(groups.length).fill(0);
+  const walk = i => {
+    if (i === groups.length) {
+      const loads = new Array(kk).fill(0);
+      let order = 0;
+      for (let j = 0; j < groups.length; j++) { loads[assign[j]] += weights[j]; order = order * kk + assign[j]; }
+      const max = Math.max(...loads), min = Math.min(...loads);
+      const emptyPenalty = loads.some(l => l === 0) ? 1e6 : 0;
+      const cost = max * 1000 + (max - min) * 10 + emptyPenalty;
+      if (cost < bestCost - 1e-9 || (Math.abs(cost - bestCost) < 1e-9 && order < best.order)) {
+        bestCost = cost; best = { assign: assign.slice(), order };
+      }
+      return;
+    }
+    for (let c = 0; c < kk; c++) { assign[i] = c; walk(i + 1); }
+  };
+  walk(0);
+  const buckets = Array.from({ length: kk }, () => []);
+  best.assign.forEach((c, i) => buckets[c].push(groups[i]));
+  return buckets.filter(b => b.length);
+}
+
+function nodeHtml(id, depth) {
+  const n = byId.get(id);
+  const hasKids = n.c.length > 0;
+  const subs = hasKids ? `<ul class="subs" role="list">${n.c.map(k => nodeHtml(k, depth + 1)).join('')}</ul>` : '';
+  return `<li class="node"><button type="button" class="concept${hasKids ? ' has-kids' : ''}" data-id="${id}" data-d="${depth}" aria-haspopup="dialog" aria-expanded="false"><span class="cname">${esc(n.n)}</span></button>${subs}</li>`;
+}
+
+function groupHtml(g) {
+  const rows = g.c.map(id => nodeHtml(id, 3)).join('');
+  return `<div class="group"><button type="button" class="group-title" data-id="${g.id}" aria-haspopup="dialog" aria-expanded="false">${esc(g.n)}</button><ul class="concepts" role="list">${rows}</ul></div>`;
+}
+
+function renderLanes(cfg) {
+  lanesEl.innerHTML = divisions.map(div => {
+    const k = cfg.cols[div.id] || 1;
+    const buckets = balanceGroups(div.c.map(id => byId.get(id)), k);
+    const cols = buckets.map(bucket => `<div class="lane-col">${bucket.map(groupHtml).join('')}</div>`).join('');
+    const count = descendants(div.id);
+    return `<section class="lane" data-lane="${div.id}" aria-label="${esc(div.n)}"><button type="button" class="lane-head" data-id="${div.id}" aria-haspopup="dialog" aria-expanded="false"><span class="lane-name">${esc(div.n)}</span><span class="lane-count" aria-label="${count} concepts inside ${esc(div.n)}">${count}</span></button><div class="lane-body"><div class="lane-cols" style="--ncols:${buckets.length}">${cols}</div></div></section>`;
+  }).join('');
+}
+
+function ensureLayout(force) {
+  const w = mapEl.clientWidth;
+  if (!w) return;
+  const cfg = layoutFor(w);
+  const key = cfg.layout + JSON.stringify(cfg.cols);
+  if (force || key !== configKey) {
+    config = cfg; configKey = key;
+    mapEl.dataset.layout = cfg.layout;
+    renderLanes(cfg);
+    applySelection();
+  }
+  scheduleLines();
+}
+
+/* ---------- path drawing on the wide map ---------- */
+function roundedPath(pts, radius) {
+  if (pts.length < 2) return '';
+  let d = `M${f(pts[0][0])} ${f(pts[0][1])}`;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1], p1 = pts[i], p2 = pts[i + 1];
+    const v1x = p1[0] - p0[0], v1y = p1[1] - p0[1];
+    const v2x = p2[0] - p1[0], v2y = p2[1] - p1[1];
+    const l1 = Math.hypot(v1x, v1y), l2 = Math.hypot(v2x, v2y);
+    const rr = Math.min(radius, l1 / 2, l2 / 2);
+    if (rr < 0.6) { d += `L${f(p1[0])} ${f(p1[1])}`; continue; }
+    const ax = p1[0] - (v1x / l1) * rr, ay = p1[1] - (v1y / l1) * rr;
+    const bx = p1[0] + (v2x / l2) * rr, by = p1[1] + (v2y / l2) * rr;
+    d += `L${f(ax)} ${f(ay)}Q${f(p1[0])} ${f(p1[1])} ${f(bx)} ${f(by)}`;
+  }
+  const last = pts[pts.length - 1];
+  return d + `L${f(last[0])} ${f(last[1])}`;
+}
+
+let linesRaf = 0;
+function scheduleLines() {
+  if (linesRaf) return;
+  linesRaf = requestAnimationFrame(() => { linesRaf = 0; drawLines(); });
+}
+
+function drawLines() {
+  if (!config || config.layout !== 'wide') { svg.innerHTML = ''; return; }
+  const mr = mapEl.getBoundingClientRect();
+  const W = mapEl.clientWidth, H = mapEl.clientHeight;
+  if (W < 10 || H < 10) return;
+  svg.setAttribute('width', W); svg.setAttribute('height', H);
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+
+  const rr = rootEl.getBoundingClientRect();
+  const rootX = rr.left - mr.left + rr.width / 2;
+  const rootBottom = rr.bottom - mr.top;
+  const busY = rootBottom + 16;
+  const lanes = Array.from(mapEl.querySelectorAll('.lane'));
+  const heads = lanes.map(l => l.querySelector('.lane-head'));
+  const anchors = lanes.map((l, i) => {
+    const lr = l.getBoundingClientRect(), hr = heads[i].getBoundingClientRect();
+    return { x: lr.left - mr.left + 11, headY: hr.top - mr.top + hr.height / 2 };
+  });
+  if (!anchors.length) return;
+
+  let out = '<g fill="none" stroke="#7ba6b2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">';
+  out += `<path d="M${f(rootX)} ${f(rootBottom)}V${f(busY)}"/>`;
+  out += `<path d="M${f(anchors[0].x)} ${f(busY)}H${f(anchors[anchors.length - 1].x)}"/>`;
+  for (const a of anchors) out += `<path d="M${f(a.x)} ${f(busY)}V${f(a.headY)}"/>`;
+  out += '</g>';
+  for (const a of anchors) out += `<circle cx="${f(a.x)}" cy="${f(a.headY)}" r="4" fill="#ffffff" stroke="#1b6c80" stroke-width="1.8"/>`;
+
+  if (currentId !== null) {
+    const el = mapEl.querySelector(`button[data-id="${currentId}"]`);
+    const laneIdx = el ? lanes.findIndex(l => l.contains(el)) : -1;
+    if (el && laneIdx >= 0) {
+      const a = anchors[laneIdx];
+      const er = el.getBoundingClientRect();
+      let targetX = er.left - mr.left + 1, targetY = er.top - mr.top + er.height / 2;
+      if (el.classList.contains('lane-head')) { targetX = a.x; targetY = a.headY; }
+      const pts = [[rootX, rootBottom], [rootX, busY], [a.x, busY], [a.x, targetY]];
+      if (Math.abs(targetX - a.x) > 0.5) pts.push([targetX, targetY]);
+      out += `<path d="${roundedPath(pts, 6)}" fill="none" stroke="#1b6c80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+      out += `<circle cx="${f(a.x)}" cy="${f(a.headY)}" r="4.3" fill="#1b6c80"/>`;
+      if (Math.abs(targetX - a.x) > 0.5 || Math.abs(targetY - a.headY) > 0.5) out += `<circle cx="${f(targetX)}" cy="${f(targetY)}" r="3.4" fill="#1b6c80" stroke="#ffffff" stroke-width="1.8"/>`;
+    }
+  }
+  svg.innerHTML = out;
+}
+
+/* ---------- selection bookkeeping ---------- */
+function applySelection() {
+  mapEl.querySelectorAll('button[data-id]').forEach(b => {
+    b.classList.remove('is-on-path', 'is-active');
+    b.setAttribute('aria-expanded', 'false');
+  });
+  if (currentId === null) return;
+  for (const id of pathOf(currentId).map(n => n.id)) {
+    const b = mapEl.querySelector(`button[data-id="${id}"]`);
+    if (!b) continue;
+    b.setAttribute('aria-expanded', 'true');
+    b.classList.add(id === currentId ? 'is-active' : 'is-on-path');
+  }
+}
+
+/* ---------- explainer popover ---------- */
+function renderPopover(node) {
+  const exp = EXPLAINERS[node.id] || { d: '', e: '' };
+  const ancestors = pathOf(node.id).slice(0, -1);
+  const crumbs = ancestors.length
+    ? `<nav class="crumbs" aria-label="Where this concept sits">${ancestors.map((a, i) => `${i ? '<span class="crumb-sep" aria-hidden="true">›</span>' : ''}<button type="button" class="crumb" data-crumb="${a.id}">${esc(a.n)}</button>`).join('')}</nav>`
+    : '';
+  popBody.innerHTML = `<button type="button" class="pop-close" data-close aria-label="Close explainer"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button>${crumbs}<h2 class="pop-title" id="popTitle">${esc(node.n)}</h2><p class="definition">${esc(exp.d)}</p><div class="example"><p class="example-label">Example</p><p class="example-text">${esc(exp.e)}</p></div>`;
+  popBody.scrollTop = 0;
+}
+
+function schedulePosition() {
+  if (posRaf) return;
+  posRaf = requestAnimationFrame(() => { posRaf = 0; positionPopover(); });
+}
+
+function positionPopover() {
+  if (currentId === null || popover.hidden) return;
+  const anchor = mapEl.querySelector(`button[data-id="${currentId}"]`);
+  if (!anchor) return;
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const sheetMode = vw < 720;
+
+  scrim.hidden = !sheetMode;
+  document.documentElement.classList.toggle('sheet-open', sheetMode);
+
+  if (sheetMode) {
+    popover.dataset.side = 'sheet';
+    popover.style.left = popover.style.top = popover.style.maxHeight = '';
+    popover.style.removeProperty('--arrow-top');
+    popover.style.removeProperty('--arrow-left');
+    return;
+  }
+
+  popover.style.maxHeight = Math.max(220, vh - 24) + 'px';
+  const a = anchor.getBoundingClientRect();
+  const gap = 12, margin = 12;
+  popover.dataset.side = 'right';
+  const pw = popover.offsetWidth, ph = popover.offsetHeight;
+  let side = 'right', left, top;
+
+  const rightSpace = vw - a.right - margin;
+  const leftSpace = a.left - margin;
+  if (rightSpace >= pw + gap) {
+    side = 'right'; left = a.right + gap;
+  } else if (leftSpace >= pw + gap) {
+    side = 'left'; left = a.left - gap - pw;
+  } else {
+    const belowSpace = vh - a.bottom - margin;
+    const aboveSpace = a.top - margin;
+    if (belowSpace >= ph + gap || belowSpace >= aboveSpace) {
+      side = 'below'; top = a.bottom + gap;
+      if (top + ph > vh - margin) top = Math.max(margin, vh - margin - ph);
+    } else {
+      side = 'above'; top = a.top - gap - ph;
+      if (top < margin) top = margin;
+    }
+    left = clamp(a.left + a.width / 2 - pw / 2, margin, vw - margin - pw);
+    popover.dataset.side = side;
+    popover.style.setProperty('--arrow-left', Math.round(clamp(a.left + a.width / 2 - left, 16, pw - 16)) + 'px');
+    popover.style.left = Math.round(left) + 'px';
+    popover.style.top = Math.round(top) + 'px';
+    popover.style.removeProperty('--arrow-top');
+    return;
+  }
+
+  top = clamp(a.top + a.height / 2 - 34, margin, vh - margin - ph);
+  popover.dataset.side = side;
+  popover.style.setProperty('--arrow-top', Math.round(clamp(a.top + a.height / 2 - top, 16, ph - 16)) + 'px');
+  popover.style.left = Math.round(left) + 'px';
+  popover.style.top = Math.round(top) + 'px';
+  popover.style.removeProperty('--arrow-left');
+}
+
+function openNode(id) {
+  const node = byId.get(id);
+  if (!node) return;
+  const alreadyOpen = currentId !== null;
+  currentId = id;
+  renderPopover(node);
+  applySelection();
+  scheduleLines();
+  popover.hidden = false;
+  positionPopover();
+  if (!alreadyOpen) {
+    popover.classList.remove('is-open');
+    requestAnimationFrame(() => {
+      popover.classList.add('is-open');
+      popBody.focus({ preventScroll: true });
+    });
+  } else {
+    popover.classList.add('is-open');
+    popBody.focus({ preventScroll: true });
+  }
+}
+
+function closePopover(returnFocus) {
+  if (currentId === null) return;
+  const triggerId = currentId;
+  currentId = null;
+  popover.classList.remove('is-open');
+  popover.hidden = true;
+  popover.dataset.side = '';
+  popover.style.left = popover.style.top = popover.style.maxHeight = '';
+  scrim.hidden = true;
+  document.documentElement.classList.remove('sheet-open');
+  applySelection();
+  scheduleLines();
+  if (returnFocus && triggerId !== null) {
+    const t = mapEl.querySelector(`button[data-id="${triggerId}"]`);
+    if (t) t.focus();
+  }
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const closer = e.target.closest('[data-close]');
+  if (closer) { closePopover(true); return; }
+  const crumb = e.target.closest('[data-crumb]');
+  if (crumb) { openNode(Number(crumb.dataset.crumb)); return; }
+  const btn = e.target.closest('#map button[data-id], .popover button[data-id]');
+  if (btn) { openNode(Number(btn.dataset.id)); }
+});
+
+document.addEventListener('pointerdown', e => {
+  if (currentId === null) return;
+  if (popover.contains(e.target)) return;
+  if (e.target.closest('#map button[data-id]')) return;
+  if (e.target === scrim) return;
+  closePopover(false);
+});
+
+scrim.addEventListener('click', () => closePopover(false));
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && currentId !== null) { e.preventDefault(); closePopover(true); }
+});
+
+window.addEventListener('scroll', () => { if (currentId !== null) schedulePosition(); }, { passive: true });
+window.addEventListener('resize', () => { ensureLayout(false); if (currentId !== null) schedulePosition(); });
+
+if ('ResizeObserver' in window) {
+  let lastW = 0, lastH = 0;
+  new ResizeObserver(() => {
+    const w = mapEl.clientWidth, h = mapEl.clientHeight;
+    if (w === lastW && h === lastH) return;
+    lastW = w; lastH = h;
+    ensureLayout(false);
+    if (currentId !== null) schedulePosition();
+  }).observe(mapEl);
+}
+
+/* ---------- start ---------- */
+document.getElementById('scope').textContent = `${totalConcepts} concepts · ${divisions.length} divisions`;
+ensureLayout(true);
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(() => {
+    ensureLayout(false);
+    if (currentId !== null) schedulePosition();
+  });
+}
+window.addEventListener('load', () => { ensureLayout(false); });
+</script>
+</body>
+</html>

@@ -1,0 +1,810 @@
+{
+  "204": {
+    "d": "A group of companies making similar products or serving the same market, analyzed together to compare growth, margins, and competitive pressures.",
+    "e": "An analyst compares operating margins across 5 automakers before buying shares, noting that all face rising battery costs and price competition."
+  },
+  "205": {
+    "d": "The overall production, employment, inflation, and spending of a country or region, assessed to judge how conditions affect companies and markets.",
+    "e": "When inflation climbs to 6% and unemployment rises, an investor expects consumer spending to slow and trims holdings in retailers."
+  },
+  "206": {
+    "d": "Studying past price and trading-volume charts to judge supply and demand and estimate where prices may move next.",
+    "e": "A trader draws a support line at $50 on a stock chart and buys when the price bounces off it on heavy volume."
+  },
+  "207": {
+    "d": "The core chart data of a security: how much it traded for and how many shares changed hands, used to confirm price moves.",
+    "e": "A stock rises from $20 to $24 while daily volume doubles to 3 million shares, suggesting buyers are strongly committed."
+  },
+  "208": {
+    "d": "Calculated signals such as moving averages or relative strength that summarize price and volume data to support trading decisions.",
+    "e": "When a stock's 50-day moving average crosses above its 200-day average, a trader treats it as a bullish signal."
+  },
+  "209": {
+    "d": "Applying mathematical and statistical methods to market data to measure relationships, test ideas, and build systematic trading models.",
+    "e": "A fund tests whether stocks with high earnings growth outperform by ranking 1,000 companies each month and tracking returns."
+  },
+  "210": {
+    "d": "The collection and analysis of numerical data, such as means, variances, and correlations, used to describe markets and estimate the probability of outcomes.",
+    "e": "An analyst calculates that two stocks have a correlation of 0.8, so holding both adds less diversification than expected."
+  },
+  "211": {
+    "d": "Replaying a trading rule on historical data to see how it would have performed before risking real money.",
+    "e": "A trader tests a buy-when-the-50-day-average-crosses-the-200-day rule on 10 years of S&P 500 data, including fees."
+  },
+  "212": {
+    "d": "Non-traditional information such as satellite images, card transactions, or social media posts used to gain an investing edge.",
+    "e": "A hedge fund counts cars in satellite photos of 200 retail parking lots to estimate quarterly sales before earnings are reported."
+  },
+  "213": {
+    "d": "Building, monitoring, and adjusting a collection of investments so it meets an investor's goals within an acceptable level of risk.",
+    "e": "A manager overseeing $500 million shifts money from technology stocks into bonds after the client's retirement date moves closer."
+  },
+  "214": {
+    "d": "Spreading money across different investments, sectors, and asset classes so one loss does not sink the whole portfolio.",
+    "e": "Instead of putting ₹10 lakh into one bank, Priya spreads it across 5 banks and a bond fund to limit any single failure."
+  },
+  "215": {
+    "d": "Deciding what percentage of a portfolio goes into each asset class, such as stocks, bonds, and cash, based on goals and risk tolerance.",
+    "e": "A conservative retiree holds 30% stocks, 60% bonds, and 10% cash, a mix chosen to protect capital while beating inflation."
+  },
+  "216": {
+    "d": "The contrast between trying to beat the market through research and stock picking versus holding a broad index at low cost.",
+    "e": "An active fund charges 1.2% and tries to beat the S&P 500, while an index fund charges 0.03% and simply matches it."
+  },
+  "217": {
+    "d": "Targeting measurable stock traits such as value, momentum, size, or quality that have historically delivered different returns from the broad market.",
+    "e": "A factor fund buys the cheapest 20% of stocks by price-to-earnings ratio, betting value will beat the market over time."
+  },
+  "218": {
+    "d": "Buying and selling to bring portfolio weights back to their target percentages after market moves have shifted them.",
+    "e": "After stocks rally, a 60/40 portfolio becomes 70/30, so the investor sells stocks and buys bonds to restore the original mix."
+  },
+  "219": {
+    "d": "How well a portfolio or strategy has done, measured through total return, risk taken, and comparison with a benchmark.",
+    "e": "A fund returns 12% in a year while its benchmark gains 10%, a 2-point outperformance investors examine alongside the extra risk taken."
+  },
+  "220": {
+    "d": "Risk-adjusted return measures that divide excess return by volatility; the Sortino version counts only downside volatility.",
+    "e": "A fund earns 8% above cash with 10% volatility, giving a Sharpe ratio of 0.8; the Sortino ratio looks only at losses."
+  },
+  "221": {
+    "d": "Alpha is a manager's return beyond what market exposure explains; beta measures how much a stock moves relative to the market.",
+    "e": "A stock with beta 1.5 tends to rise 15% when the market gains 10%, while the manager's alpha is the extra return from skill."
+  },
+  "222": {
+    "d": "The decline from a portfolio's peak value to its lowest point before recovering, showing how much pain an investor would endure.",
+    "e": "A fund grows from $100,000 to $150,000, then falls to $105,000, a 30% drawdown that may test an investor's patience."
+  },
+  "223": {
+    "d": "Different approaches to how often and how long a trader holds positions, ranging from seconds to months.",
+    "e": "One trader closes all positions within minutes, while another holds a stock for 6 months and ignores daily noise."
+  },
+  "224": {
+    "d": "Making many very short trades that capture tiny price moves over seconds to minutes, holding no position overnight.",
+    "e": "A scalper buys 1,000 shares of Apple and sells them 20 seconds later for a 3-cent gain, repeating the trade dozens of times."
+  },
+  "225": {
+    "d": "Opening and closing positions within the same trading day, aiming to profit from price swings while avoiding overnight risk.",
+    "e": "A trader buys shares of Reliance at 9:30 a.m. and sells them by 2:00 p.m. the same day, ending the session with no position."
+  },
+  "226": {
+    "d": "Holding positions for several days to a few weeks to capture short-term trends, using charts to time entries and exits.",
+    "e": "Karan buys a stock at $80 after a breakout and sells it 3 weeks later at $92, keeping the trade open through overnight moves."
+  },
+  "227": {
+    "d": "Holding investments for months or years, following longer-term trends and largely ignoring short-term price fluctuations.",
+    "e": "A position trader buys gold in January and holds it for 12 months, accepting temporary dips because the trend remains upward."
+  },
+  "228": {
+    "d": "Following a fixed, rules-based process and backtested model to decide trades, rather than relying on discretion.",
+    "e": "A program buys any stock whose 20-day average rises above its 100-day average and sells when it falls below."
+  },
+  "229": {
+    "d": "Using computer programs to place and manage orders automatically, often following pre-set rules for price, timing, and size.",
+    "e": "An algorithm slices a 500,000-share order into 200 smaller trades over an hour to avoid pushing the market price up."
+  },
+  "230": {
+    "d": "Ultra-fast computer trading that executes thousands of orders per second, competing on speed to capture tiny price differences.",
+    "e": "A firm co-locates its servers next to the exchange and trades in 10 microseconds, profiting from fractions of a cent per share."
+  },
+  "231": {
+    "d": "A human trader decides each buy and sell using judgment, experience, and analysis, without a rigid automated rulebook.",
+    "e": "A trader reads the morning news, decides oil will fall, and shorts 1 crude futures contract, adjusting the plan as headlines change."
+  },
+  "232": {
+    "d": "Specific rules or approaches for taking positions based on a market opportunity, often centered on a repeatable pattern or edge.",
+    "e": "A fund buys cheap companies and shorts expensive ones, a strategy chosen because value tends to beat growth over 5 years."
+  },
+  "233": {
+    "d": "Buying assets expected to rise while simultaneously shorting others expected to fall, aiming for gains from both sides.",
+    "e": "A fund buys $100 of value stocks and shorts $60 of overpriced peers, aiming to profit whether the overall market rises or falls."
+  },
+  "234": {
+    "d": "Profiting from price differences for the same or linked assets in different markets, capturing the gap as prices converge.",
+    "e": "A trader buys a stock on the New York exchange at $99 and sells the same share in London at $100, keeping the $1 gap."
+  },
+  "235": {
+    "d": "Buying assets that are already rising and selling those that fall, betting prices persist in their direction for a while.",
+    "e": "A trend follower buys a stock up 30% in a year and sells it once it drops 10% from its peak, riding momentum up and down."
+  },
+  "236": {
+    "d": "Betting prices that have moved far from their average will snap back toward it, buying after sharp drops or selling after surges.",
+    "e": "A trader buys a company after it falls 15% in a week on no news, expecting the share price to snap back toward its average."
+  },
+  "237": {
+    "d": "Quoting both a buy and a sell price continuously, earning a small spread while providing liquidity to other traders.",
+    "e": "A market maker offers to buy 1,000 shares at $49.99 and sell at $50.01, earning 2 cents per share when both orders fill."
+  },
+  "238": {
+    "d": "Trading around corporate events such as mergers, earnings releases, or restructurings, where a scheduled change may create a price move.",
+    "e": "After a company announces it is being acquired at $45 a share, a trader buys at $43 and holds until the deal closes."
+  },
+  "239": {
+    "d": "Trading currencies, bonds, commodities, or indexes based on forecasts of inflation, interest rates, and geopolitical shifts across countries.",
+    "e": "A fund shorts £100 million of the British pound after concluding the economy is slowing, and buys currencies offering higher interest rates."
+  },
+  "240": {
+    "d": "Strategies that trade implied volatility or option prices themselves, instead of the direction of the underlying stock or index.",
+    "e": "A trader buys a call and a put at the same $100 strike before earnings, betting the stock will swing sharply in either direction."
+  },
+  "241": {
+    "d": "Earning a steady return from holding a higher-yielding asset funded by borrowing in a lower-yielding one, or from futures curves.",
+    "e": "An investor borrows yen at 0.1% and buys U.S. bonds paying 4%, earning the 3.9-point interest-rate gap until exchange rates move."
+  },
+  "242": {
+    "d": "Identifying, measuring, and controlling the chances of loss from investments and operations, then placing limits and hedges to keep them acceptable.",
+    "e": "A firm sets a rule that no trader may lose more than 2% of capital on a position, then monitors daily profit and loss."
+  },
+  "243": {
+    "d": "The main categories of financial risk, namely market, credit, liquidity, operational, and model risk, each with different causes and controls.",
+    "e": "A bank reports exposure to 5 categories, including market risk from rate moves and credit risk from borrowers who may default."
+  },
+  "244": {
+    "d": "The danger that losses arise from changes in prices, interest rates, exchange rates, or volatility across markets, even when a company performs fine.",
+    "e": "A bond portfolio loses 5% of its value when interest rates rise by one percentage point, a loss driven purely by market movements."
+  },
+  "245": {
+    "d": "The chance that a borrower or trading counterparty fails to meet interest, repayment, or settlement obligations as agreed.",
+    "e": "A lender lends $50,000 to a small business that later misses 6 payments and cannot repay, forcing the lender to write off the loan."
+  },
+  "246": {
+    "d": "The risk of being unable to sell an asset quickly without a large price cut, or of being unable to raise cash when needed.",
+    "e": "An investor owns $1 million of an office building fund that takes months to sell and cannot raise cash when the mortgage payment falls due."
+  },
+  "247": {
+    "d": "The risk of losses from failed processes, human error, fraud, cyberattacks, or system outages in day-to-day operations.",
+    "e": "A bank clerk's typing error sends $10 million to the wrong account, and the cost of recovering it is an operational loss."
+  },
+  "248": {
+    "d": "The risk that a financial model's assumptions or mathematics are wrong, producing losses when its outputs guide real decisions.",
+    "e": "A bank's pricing model assumes house prices never fall nationwide, and when they do in 2008 its loan losses exceed its estimates."
+  },
+  "249": {
+    "d": "Methods used to measure and control risk, including statistical loss estimates, stress tests, position limits, and hedging.",
+    "e": "A trading desk measures its worst expected daily loss, tests a crisis scenario, and then caps each position at 1% of capital."
+  },
+  "250": {
+    "d": "Statistical estimates of the worst loss a portfolio might suffer over a set period and confidence level; CVaR averages losses beyond that.",
+    "e": "A bank's 1-day 99% VaR is $5 million, meaning losses should exceed that on 1 day in 100; CVaR estimates the average when they do."
+  },
+  "251": {
+    "d": "Simulating severe but plausible scenarios, such as a recession or rate spike, to see how a portfolio or bank would hold up.",
+    "e": "Regulators test a bank against a 10% unemployment rate and a 40% housing crash to see whether its capital survives."
+  },
+  "252": {
+    "d": "Deciding how much money to put on each trade so any single loss stays small relative to total capital.",
+    "e": "A trader risks 1% of a $50,000 account per trade, buying only as many shares as a $6 stop-loss would allow."
+  },
+  "253": {
+    "d": "Taking an offsetting position that reduces a specific risk, accepting a cost or giving up some upside in exchange for protection.",
+    "e": "An airline that expects to buy fuel next year locks in prices by buying 10,000 barrels of jet fuel futures today."
+  },
+  "254": {
+    "d": "The network of markets, institutions, instruments, and rules that channels money from savers to borrowers and investors.",
+    "e": "A household deposits $10,000 at a bank, which lends it to a factory, while regulators and the central bank oversee the chain."
+  },
+  "255": {
+    "d": "Places and networks where buyers and sellers trade financial claims, currencies, commodities, and other assets, setting prices through supply and demand.",
+    "e": "A pension fund sells $10 million of bonds to a dealer while a retailer buys oil futures, both trades occurring in financial markets."
+  },
+  "256": {
+    "d": "The market for short-term borrowing and lending, generally under one year, used to manage cash and temporary funding.",
+    "e": "A company with $5 million idle for two months parks it in Treasury bills and commercial paper rather than a long-term bond."
+  },
+  "257": {
+    "d": "Short-term government securities, usually maturing in a year or less, sold at a discount and repaid at face value.",
+    "e": "An investor buys a 91-day T-bill at $98.75 and receives $100 at maturity, earning a small, low-risk return."
+  },
+  "258": {
+    "d": "Unsecured short-term debt issued by large, creditworthy companies, usually maturing within 270 days, to fund day-to-day needs.",
+    "e": "A large retailer issues 30-day commercial paper paying 5% interest to cover inventory purchases before holiday sales arrive."
+  },
+  "259": {
+    "d": "Bank deposits with a fixed term and fixed interest rate, often sold in large blocks in the money market and redeemable at maturity.",
+    "e": "A corporation buys a $2 million 6-month certificate of deposit at 4.5% to earn more than a checking account while keeping savings safe."
+  },
+  "260": {
+    "d": "Loans between banks, often overnight, that let them adjust reserves and meet short-term funding or liquidity needs.",
+    "e": "At day's end one bank has surplus reserves and lends $20 million overnight to another at 4.3%, with repayment the next morning."
+  },
+  "261": {
+    "d": "The market for long-term funding, where companies and governments raise money by issuing bonds and shares to investors.",
+    "e": "A railway funds a new line by selling 10-year bonds and new shares to pension funds and individual investors."
+  },
+  "262": {
+    "d": "The market for bonds and other debt securities, where borrowers receive money now and promise investors repayments plus interest.",
+    "e": "A telecom company raises $500 million by selling 10-year bonds paying 6%, bought by insurers and bond funds seeking regular income."
+  },
+  "263": {
+    "d": "Debt sold by a national government, generally considered low-risk because the state can tax and borrow to repay.",
+    "e": "An investor buys a 10-year government bond paying 4%, lending money to the treasury in exchange for fixed interest."
+  },
+  "264": {
+    "d": "Debt issued by companies to raise money, paying fixed or floating interest and ranking ahead of shareholders if the firm fails.",
+    "e": "A utility sells $300 million of 5-year bonds at 6.5% interest, promising to repay the principal after five years."
+  },
+  "265": {
+    "d": "Debt issued by states, cities, or local authorities, often exempt from income tax, to fund schools, roads, and other projects.",
+    "e": "A city sells $50 million of municipal bonds to build a new water plant, and residents who buy them receive interest free of federal tax."
+  },
+  "266": {
+    "d": "The market where companies raise ownership capital by issuing shares and investors trade existing shares, also called the stock market.",
+    "e": "A retailer sells 2 million shares to the public at $15 each, and afterward its ownership changes hands between investors every trading day."
+  },
+  "267": {
+    "d": "Where newly issued securities are sold to investors for the first time, and the proceeds go to the issuer raising money.",
+    "e": "A company sells 5 million new shares to institutional buyers at $20 each, receiving $100 million to fund expansion."
+  },
+  "268": {
+    "d": "A company's first sale of shares to the public, moving from private ownership to listing on a stock exchange.",
+    "e": "A coffee chain sells 2 million shares at $15 on its first day of trading, raising $30 million and giving investors ownership stakes."
+  },
+  "269": {
+    "d": "Additional share sales by a company that is already public, raising more money from investors after its initial listing.",
+    "e": "Two years after listing, a software firm sells 1 million new shares at $40 to fund an acquisition, with proceeds going to the company."
+  },
+  "270": {
+    "d": "Where investors buy and sell securities that have already been issued, with money changing hands between owners rather than going to the issuer.",
+    "e": "A pension fund sells 1,000 shares of a listed bank to a retail investor on an exchange; the bank receives no money from the trade."
+  },
+  "271": {
+    "d": "Organized venues where companies list shares and buyers and sellers meet through brokers to trade them under rules.",
+    "e": "The New York Stock Exchange opens trading at 9:30 a.m. and matches buy and sell orders for listed companies until 4 p.m."
+  },
+  "272": {
+    "d": "Trading shares outside a formal exchange, often through dealers and networks, used for unlisted or thinly traded companies.",
+    "e": "An investor buys 2,000 shares of a small unlisted family company through a dealer, since the stock does not trade on any exchange."
+  },
+  "273": {
+    "d": "Ownership stakes that usually carry voting rights and a claim on company profits through dividends, paid after debt holders.",
+    "e": "A shareholder owning 100 common shares of a bakery votes at the annual meeting and receives any dividend the board declares."
+  },
+  "274": {
+    "d": "Shares that usually pay a fixed dividend before common shareholders and rank ahead in liquidation, often with limited voting rights.",
+    "e": "An investor buys preferred shares paying a 5% dividend; when profits fall, that dividend is paid before anything goes to common shareholders."
+  },
+  "275": {
+    "d": "The global market where national currencies are bought and sold, setting exchange rates and letting people hedge currency risk.",
+    "e": "A U.S. importer selling $1 million for euros to pay a German supplier participates in the forex market."
+  },
+  "276": {
+    "d": "The purchase or sale of one currency for another at today's exchange rate, with settlement usually within two days.",
+    "e": "A traveler exchanges $500 for euros at the airport at 1.10, receiving €454.55, a spot transaction settled immediately."
+  },
+  "277": {
+    "d": "Agreements to exchange a specific amount of currency at a fixed rate on a future date, used by companies to lock in prices.",
+    "e": "A British importer agrees to buy $1 million for delivery in 90 days at 1.27, protecting itself if the dollar rises before payment."
+  },
+  "278": {
+    "d": "The market where contracts whose value derives from an underlying asset, rate, or index, such as futures and options, are traded.",
+    "e": "Oil consumers, airlines, and speculators trade crude futures on exchanges, each contract covering 1,000 barrels of oil worth about $80,000."
+  },
+  "279": {
+    "d": "Standardized exchange-traded contracts to buy or sell an asset at an agreed price on a future date, with clearinghouse guarantees.",
+    "e": "A farmer sells one corn futures contract at $4.50 per bushel for December delivery, locking in a price before the harvest."
+  },
+  "280": {
+    "d": "Contracts giving the buyer the right, but not the obligation, to buy or sell an asset at a set price by a set date.",
+    "e": "A buyer pays $2 per share for a call option letting her buy a stock at $100 by March, losing only the premium if it stays below."
+  },
+  "281": {
+    "d": "Contracts in which two parties exchange cash flows over time, most commonly fixed for floating interest rates or currencies.",
+    "e": "A company with a $10 million floating-rate loan swaps into fixed 5% payments with a bank to stabilize its interest costs."
+  },
+  "282": {
+    "d": "Customized private agreements between two parties to trade an asset or currency at a set price on a future date.",
+    "e": "A wheat miller signs a private forward contract to buy 5,000 bushels at $4.70 in six months, tailored to the mill's needs."
+  },
+  "283": {
+    "d": "The market where raw materials such as metals, oil, and crops, along with futures and options tied to them, are traded.",
+    "e": "A chocolate maker buys cocoa futures on the commodity market to lock in the cost of 1,000 tonnes of beans for next year."
+  },
+  "284": {
+    "d": "Markets for gold, silver, copper, and other metals, traded as physical bars and coins and as futures and options.",
+    "e": "A jeweler buys 10 kilograms of gold in the spot market, while a fund holds gold futures as a hedge against inflation."
+  },
+  "285": {
+    "d": "Markets for crude oil, natural gas, gasoline, and electricity, where producers, users, and traders buy, sell, and hedge.",
+    "e": "An airline buys jet fuel contracts and crude oil futures to protect its budget if oil rises from $80 to $100 a barrel."
+  },
+  "286": {
+    "d": "Markets for crops and livestock such as wheat, corn, coffee, soybeans, and cattle, including futures used by farmers and food firms.",
+    "e": "A coffee roaster buys arabica futures at $2.10 per pound to guard against a drought that could raise bean prices."
+  },
+  "287": {
+    "d": "Markets for investments that are not regularly traded on public exchanges, such as private equity, private credit, and venture capital.",
+    "e": "Pension funds commit $50 million to private equity and private credit funds, accepting years of illiquidity for higher expected returns."
+  },
+  "288": {
+    "d": "Ownership capital invested directly in companies that are not listed on stock exchanges, often to improve operations and later sell at a profit.",
+    "e": "A private equity fund buys a family-owned plumbing business for $20 million, expands it, and sells it five years later for $45 million."
+  },
+  "289": {
+    "d": "Loans made directly to companies by non-bank funds rather than through banks or public bond markets, usually with higher interest and stricter terms.",
+    "e": "A private credit fund lends $30 million to a growing software company at 11% interest, charging more than a bank loan because it takes more risk."
+  },
+  "290": {
+    "d": "Funding invested in young, fast-growing startups in exchange for ownership stakes, accepting high failure rates for possible large gains.",
+    "e": "A venture capital firm invests $2 million in a startup developing battery software, hoping the company grows and sells for a large multiple."
+  },
+  "291": {
+    "d": "The market where insurers sell policies that pool many people's risks and pay claims, while reinsurers and brokers operate alongside.",
+    "e": "A homeowner pays $1,200 a year for property insurance, and the insurer spreads that risk across thousands of policies and a reinsurer."
+  },
+  "292": {
+    "d": "Markets for digitally represented assets such as tokens and cryptocurrencies, traded on specialized platforms and through dealers.",
+    "e": "Traders buy and sell bitcoin and stablecoins 24 hours a day on crypto exchanges, with prices quoted around the clock in dollars."
+  },
+  "293": {
+    "d": "Digital units issued on a blockchain that can represent a payment, a utility, or a claim on an asset or project.",
+    "e": "A startup issues a token that lets holders vote on its spending, selling 1 million units to fund development of its network."
+  },
+  "294": {
+    "d": "Digital currencies and assets secured by cryptography and recorded on blockchains, such as bitcoin and ether, without a central issuer.",
+    "e": "An investor buys one bitcoin for $60,000 and stores it in a digital wallet, watching the price swing 10% in a single day."
+  },
+  "295": {
+    "d": "Organizations that operate the financial system, including banks, funds, insurers, exchanges, and intermediaries, by channeling money and providing services.",
+    "e": "A household's $40,000 savings pass through a commercial bank, an insurer, and a mutual fund, 3 institutions serving different needs."
+  },
+  "296": {
+    "d": "National institutions that conduct monetary policy, issue currency, supervise banks, and act as lender of last resort in crises.",
+    "e": "The Federal Reserve raises its policy rate from 4% to 4.5% to fight inflation while supervising banks and holding reserves for lenders."
+  },
+  "297": {
+    "d": "International institutions such as the IMF, World Bank, and regional development banks that finance countries and coordinate global financial policy.",
+    "e": "The International Monetary Fund lends $3 billion to a country facing a currency crisis in exchange for economic reforms."
+  },
+  "298": {
+    "d": "Banks, credit unions, and similar firms that accept deposits from savers and use that money to make loans.",
+    "e": "Households deposit $5 billion in a savings bank, which lends most of it as mortgages and business loans while keeping reserves."
+  },
+  "299": {
+    "d": "Financial institutions that take deposits, lend to households and businesses, and offer payments and savings services for profit.",
+    "e": "A local bank takes $50 million in checking deposits, issues mortgages and small-business loans, and earns the gap between interest received and paid."
+  },
+  "300": {
+    "d": "Member-owned cooperatives that accept deposits and make loans to their members, typically at lower fees and rates than banks.",
+    "e": "A teachers' credit union with 20,000 members makes car loans from their pooled savings and shares profits as higher deposit rates."
+  },
+  "301": {
+    "d": "Pooled investment vehicles that collect money from many investors and buy portfolios of securities, such as mutual funds and ETFs.",
+    "e": "A mutual fund gathers $200 million from 15,000 investors and uses it to buy shares of 80 large companies."
+  },
+  "302": {
+    "d": "Companies that manage long-term savings and risk, such as insurers that pay claims and pension funds that pay retirement benefits to members.",
+    "e": "A life insurer invests $1 billion of premiums in bonds to pay future claims, while a pension fund holds stocks and bonds for retiring employees."
+  },
+  "303": {
+    "d": "Firms such as brokers, investment banks, and dealers that connect buyers and sellers and earn fees or spreads for their services.",
+    "e": "A broker buys 500 shares of Toyota for a client on the Tokyo exchange, charging a small commission for matching the trade."
+  },
+  "304": {
+    "d": "The shared systems that make markets work, including payment networks, clearinghouses, exchanges, depositories, and settlement platforms.",
+    "e": "A central bank payment system moves $4 trillion between banks each day, settling trades behind the scenes."
+  },
+  "305": {
+    "d": "Firms that hold assets safely for investors and separate legal entities created to isolate assets or transactions for specific purposes.",
+    "e": "A custodian bank holds $40 billion of a pension fund's securities, while a special purpose vehicle owns a securitized pool of home loans."
+  },
+  "306": {
+    "d": "Contracts or claims representing money, ownership, debt, or risk exposure that can be bought, sold, or held.",
+    "e": "An investor holds 4 instruments: a share of stock, a government bond, a bank deposit, and an option contract."
+  },
+  "307": {
+    "d": "The most liquid financial assets, namely currency in hand and balances held at banks, usable immediately for payments or savings.",
+    "e": "A small shop keeps $2,000 in cash for daily change and $30,000 in a business checking account for paying suppliers."
+  },
+  "308": {
+    "d": "Obligations to repay borrowed money, usually with interest, including bank loans, bonds, and other credit agreements.",
+    "e": "A family takes a $200,000 mortgage from a bank, promising to repay it over 20 years with fixed monthly interest."
+  },
+  "309": {
+    "d": "Ownership claims in a company, represented by shares that entitle holders to profits and a stake in remaining assets.",
+    "e": "An investor buys 1,000 shares of a retailer, giving her a small ownership stake and a claim on its future dividends."
+  },
+  "310": {
+    "d": "Shares of a pooled investment fund, representing an investor's proportional claim on the fund's portfolio and its income.",
+    "e": "A saver buys 500 units of an index mutual fund at $20 each, entitling her to a slice of the fund's stock portfolio."
+  },
+  "311": {
+    "d": "Securities combining debt and equity features, such as convertible bonds or preferred shares, that can pay interest and offer ownership or conversion rights.",
+    "e": "A company issues a convertible bond paying 3% interest that can turn into shares, letting investors collect income while sharing gains."
+  },
+  "312": {
+    "d": "Bonds backed by pools of loans or receivables, such as mortgages or credit card balances, whose payments fund the bond.",
+    "e": "An investor buys a $100,000 mortgage-backed security receiving monthly payments from 500 home loans pooled together."
+  },
+  "313": {
+    "d": "Pre-packaged investments pairing a bond with derivatives to link returns to an index, currency, or other asset while offering some protection.",
+    "e": "A bank sells a 5-year note that returns the rise of the S&P 500 up to 10% and promises to repay principal if held to maturity."
+  },
+  "314": {
+    "d": "Contracts whose value depends on an underlying asset, rate, or index, including forwards, futures, options, and swaps.",
+    "e": "A company signs an interest rate swap and buys currency forwards to protect cash flows worth $50 million from rate and exchange moves."
+  },
+  "315": {
+    "d": "Private, customized agreements between two parties to exchange an asset or currency at an agreed price on a future date.",
+    "e": "An exporter agrees today to sell €4 million for dollars at 1.08 in 3 months, removing exchange-rate uncertainty from that contract."
+  },
+  "316": {
+    "d": "Standardized, exchange-traded contracts obliging both sides to trade an asset at a set price on a set future date.",
+    "e": "A fund buys 10 futures contracts on the S&P 500, gaining index exposure worth $2.5 million without owning the underlying shares."
+  },
+  "317": {
+    "d": "Contracts sold by a writer giving the buyer the right, but not the obligation, to buy or sell an asset at a fixed price.",
+    "e": "An investor pays $3 per share for a put option protecting 500 shares against a drop below $50 until June."
+  },
+  "318": {
+    "d": "Agreements between two parties to exchange cash flows at set intervals, often turning a floating rate into a fixed one.",
+    "e": "A borrower swaps payments on a $5 million floating-rate loan for fixed 4.5% payments with a dealer, locking in costs for 5 years."
+  },
+  "319": {
+    "d": "The payments an insurer makes to policyholders after an insured loss, representing the payout side of an insurance contract.",
+    "e": "After a storm damages a warehouse, the insurer pays a $200,000 claim, replacing the insured value of the damaged inventory."
+  },
+  "320": {
+    "d": "Activities that provide financial products to people and firms, including banking, payments, lending, investing, insurance, and custody.",
+    "e": "A household uses 5 services in a month: a checking account, a mortgage, a credit card, an insurance policy, and a brokerage account."
+  },
+  "321": {
+    "d": "The business of accepting deposits, making loans, and providing payment accounts, earning a margin between borrowing and lending rates.",
+    "e": "A bank pays 2% on customer savings accounts, lends that money as mortgages at 6%, and keeps the 4-point spread."
+  },
+  "322": {
+    "d": "The systems and services that move money between parties, including cards, wire transfers, mobile wallets, and digital payment networks.",
+    "e": "A woman pays a $12 café bill with her phone, and the payment network settles the transaction with the café's bank by morning."
+  },
+  "323": {
+    "d": "The business of extending credit to borrowers who repay over time with interest, done by banks, funds, and fintech firms.",
+    "e": "A lender approves a $15,000 personal loan for a new car, repaid in 48 monthly installments at 9% annual interest."
+  },
+  "324": {
+    "d": "Firms that advise companies on mergers and fundraising and underwrite share and bond sales for fees.",
+    "e": "An investment bank helps a retailer sell $400 million of bonds to institutional buyers, earning a fee for arranging the deal."
+  },
+  "325": {
+    "d": "Executing buy and sell orders for clients or a firm's own account, either on exchanges or in over-the-counter markets.",
+    "e": "A broker executes a client's order to sell 2,000 shares of Apple, earning $10 in commission for completing the trade."
+  },
+  "326": {
+    "d": "Managing investment portfolios and savings for institutions and wealthy individuals, in exchange for management fees.",
+    "e": "A wealth manager runs a $10 million portfolio for a retired surgeon, charging 0.8% a year and rebalancing it quarterly."
+  },
+  "327": {
+    "d": "The business of accepting premiums from policyholders and paying claims when insured losses occur, pooling many risks together.",
+    "e": "An insurer collects $600 annual premiums from 50,000 drivers, $30 million in all, and pays out claims when accidents happen."
+  },
+  "328": {
+    "d": "Post-trade services that confirm, net, and settle transactions, plus safekeeping of assets; clearinghouses stand between buyers and sellers.",
+    "e": "After a stock trade, a clearinghouse guarantees both sides meet and a custodian holds shares worth €200 million for the buying fund."
+  },
+  "329": {
+    "d": "Firms that assess creditworthiness and supply market data, such as credit ratings or price feeds, which investors rely on.",
+    "e": "Moody's lowers a company's credit rating from A to BBB, raising its borrowing costs by 2 points, while a data provider feeds bond prices to traders."
+  },
+  "330": {
+    "d": "Government authorities and standard-setting bodies that write and enforce rules for banks, markets, insurers, pensions, and related firms.",
+    "e": "A banking regulator requires lenders to hold capital equal to 8% of risk-weighted assets, limiting how much they can lend."
+  },
+  "331": {
+    "d": "International bodies that set common financial rules, such as accounting standards or bank capital requirements, across countries.",
+    "e": "Basel III capital rules, written by international bank supervisors, require banks worldwide to hold 8% or more loss-absorbing capital."
+  },
+  "332": {
+    "d": "Rules that govern banks' capital, liquidity, lending, and risk-taking, enforced by supervisors to prevent failures and protect depositors.",
+    "e": "A bank must hold liquid assets covering 30 days of outflows under liquidity rules, or face penalties from its supervisor."
+  },
+  "333": {
+    "d": "Oversight of stock exchanges, brokers, fund managers, and public companies, aimed at fair disclosure and protecting investors from fraud.",
+    "e": "A securities regulator forces a listed company to restate revenue and fines it $5 million for misleading investors in its prospectus."
+  },
+  "334": {
+    "d": "The U.S. Securities and Exchange Commission, which registers public companies and polices securities markets under federal law.",
+    "e": "The SEC sues a trader for insider dealing after she buys shares minutes before a $2 billion takeover is announced."
+  },
+  "335": {
+    "d": "India's Securities and Exchange Board, which regulates stock exchanges, mutual funds, brokers, and listed companies to protect investors.",
+    "e": "SEBI fines a mutual fund ₹50 lakh for front-running orders and orders it to strengthen its internal trading controls."
+  },
+  "336": {
+    "d": "Qatar's financial markets regulator, supervising the Qatar Stock Exchange, licensed brokers, and listed companies.",
+    "e": "The QFMA licenses a brokerage to trade on the Qatar Stock Exchange, then inspects 3 years of client records for compliance."
+  },
+  "337": {
+    "d": "Rules governing derivatives trading, requiring clearing, margin, and disclosure to reduce risk and prevent speculative excess.",
+    "e": "After the 2008 crisis, rules required standardized swaps to pass through clearinghouses and post margin to cover potential defaults."
+  },
+  "338": {
+    "d": "Rules governing insurers' capital, reserves, policy terms, and sales practices, designed to ensure they can pay future claims.",
+    "e": "An insurance regulator blocks a premium increase above 15% and reviews whether the insurer's reserves cover expected storm claims."
+  },
+  "339": {
+    "d": "Rules protecting retirement savers by setting funding standards, investment limits, and disclosure duties for pension plans and managers.",
+    "e": "A pension authority requires a plan to disclose its funding ratio and 0.5% fees, and limits how much it may invest in a single stock."
+  },
+  "340": {
+    "d": "Industry bodies given authority to write and enforce rules for their members, such as stock exchanges and broker associations.",
+    "e": "A stock exchange fines a brokerage $50,000 for failing to record client orders and reviews its trading systems."
+  },
+  "341": {
+    "d": "Central bank actions to manage interest rates, money, and credit so the economy grows steadily with low inflation.",
+    "e": "When inflation reaches 8%, the central bank raises its policy rate, making mortgages and business loans more expensive to slow demand."
+  },
+  "342": {
+    "d": "The objectives central banks pursue, typically low and stable inflation, maximum employment, and sustainable economic growth.",
+    "e": "A central bank aims to keep inflation near 2% while supporting employment, balancing both when prices rise faster than desired."
+  },
+  "343": {
+    "d": "Keeping inflation low and predictable over time so money holds its value and households and firms can plan.",
+    "e": "With inflation held near 2% for a decade, a bakery can set prices and wages without fearing sudden cost spikes."
+  },
+  "344": {
+    "d": "The goal of supporting sustainable economic expansion and high employment, so people can find work and incomes rise.",
+    "e": "When unemployment climbs to 6%, the central bank cuts rates to encourage hiring and bring the jobless rate back down."
+  },
+  "345": {
+    "d": "The instruments central banks use, including policy rates, open market operations, reserve ratios, and asset purchases, to influence money and credit.",
+    "e": "A central bank combines a 4.5% policy rate, reserve requirements, and bond purchases to steer lending conditions in the economy."
+  },
+  "346": {
+    "d": "The interest rate a central bank sets on overnight reserves or lends to banks, guiding borrowing costs across the economy.",
+    "e": "The central bank raises its policy rate from 3% to 4%, and banks quickly raise mortgage and credit-card rates in response."
+  },
+  "347": {
+    "d": "Central banks buying or selling government securities in the market to add or drain bank reserves and steer short-term rates.",
+    "e": "To lower rates, the central bank buys $20 billion of Treasury bills from banks, crediting their reserve accounts and adding cash."
+  },
+  "348": {
+    "d": "The share of deposits banks must hold as cash or at the central bank rather than lend out, set by regulators as a policy tool.",
+    "e": "When the central bank cuts the reserve requirement from 10% to 8%, a bank with $1 billion in deposits can lend $20 million more."
+  },
+  "349": {
+    "d": "Large-scale central bank purchases or sales of bonds to expand or shrink money and support markets when rates are near zero.",
+    "e": "After cutting rates to 0%, the Federal Reserve bought $4 trillion in bonds through quantitative easing to lower long-term borrowing costs."
+  },
+  "350": {
+    "d": "The total amount of money, cash plus bank deposits, circulating in an economy, tracked in measures like M1 and M2.",
+    "e": "A central bank reports that the money supply grew 4% in a year, a pace economists watch for signs of inflation or weakness."
+  },
+  "351": {
+    "d": "Branches of finance that apply financial ideas to specific areas such as cross-border trade, mathematics, psychology, technology, and social goals.",
+    "e": "A graduate program divides advanced study into 5 tracks: international, quantitative, behavioral, financial technology, and ethical finance."
+  },
+  "352": {
+    "d": "Finance across borders: exchange rates, international trade funding, cross-border capital flows, and the risks of dealing with different countries.",
+    "e": "A German carmaker borrowing €1 billion, exporting to the United States, and hedging dollar revenue faces international finance decisions daily."
+  },
+  "353": {
+    "d": "The price of one currency in terms of another, which shifts with trade, interest rates, and capital flows.",
+    "e": "If one euro buys $1.10 instead of $1.05, a U.S. tourist pays more dollars for the same Paris hotel room."
+  },
+  "354": {
+    "d": "Two currency regimes: fixed rates peg a currency to another, while floating rates let markets set the value daily.",
+    "e": "Hong Kong pegs its dollar to the U.S. dollar at about 7.8, while Japan lets the yen float freely against the dollar."
+  },
+  "355": {
+    "d": "Economic theories explaining exchange rates through purchasing power, interest-rate differences, or the expected future spot rate.",
+    "e": "If a laptop costs $1,000 in New York and €900 in Berlin, purchasing power parity suggests a change in the exchange rate."
+  },
+  "356": {
+    "d": "A record of all money flowing into and out of a country from trade, income, and capital transactions over a period.",
+    "e": "A country's balance of payments shows $50 billion of export earnings, offset by $45 billion spent on imports and overseas investment."
+  },
+  "357": {
+    "d": "The part of the balance of payments recording trade in goods and services, income from abroad, and transfers.",
+    "e": "A country with a current account deficit of 3% of GDP imports more goods and services than it exports."
+  },
+  "358": {
+    "d": "The balance of payments record of cross-border investment, loans, and asset purchases, showing net capital inflows or outflows.",
+    "e": "Foreign investors buying $20 billion of local shares and bonds create a capital account inflow, while local firms investing abroad cause outflows."
+  },
+  "359": {
+    "d": "Money moving across borders for investment, such as foreigners buying local shares or residents investing in foreign factories.",
+    "e": "After interest rates rise, $15 billion of foreign money flows into a country's bonds, strengthening its currency and lifting local stock prices."
+  },
+  "360": {
+    "d": "Financing that supports imports and exports, including letters of credit and working-capital loans that bridge from shipment to payment.",
+    "e": "A bank issues a letter of credit guaranteeing an importer's $2 million payment to a foreign supplier once shipping documents arrive."
+  },
+  "361": {
+    "d": "The chance that political instability, currency controls, or economic problems make a foreign investment or loan lose value.",
+    "e": "After a government seizes a mining project and limits foreign exchange, lenders write down $300 million in loans to that country."
+  },
+  "362": {
+    "d": "Using mathematics, statistics, computing, and financial models to price derivatives, measure risk, and design trading strategies.",
+    "e": "A quant team writes code that prices 100,000 option contracts each night by simulating future stock paths on a server."
+  },
+  "363": {
+    "d": "Mathematical methods that estimate a fair value for derivatives and other securities based on price, volatility, time, and rates.",
+    "e": "A trader checks an option's $4.20 market price against a pricing model that gives $4.50, suggesting the option looks cheap."
+  },
+  "364": {
+    "d": "A formula that prices European options from the stock price, strike, time, volatility, and interest rate, assuming continuous trading.",
+    "e": "A trader feeds a $100 stock, $100 strike, 6% rate, and 25% volatility into Black-Scholes to value a 1-year call."
+  },
+  "365": {
+    "d": "A flexible option-pricing method that builds a tree of possible price moves over many time steps to estimate value.",
+    "e": "A bank uses a 200-step binomial tree to price an American put that can be exercised early, something Black-Scholes cannot handle easily."
+  },
+  "366": {
+    "d": "A pricing and risk technique that simulates thousands of random price paths to estimate the value or loss distribution of an asset.",
+    "e": "An analyst runs 50,000 simulated paths for a stock and averages the discounted payoffs to value a path-dependent option."
+  },
+  "367": {
+    "d": "The mathematics of randomly changing quantities over time, providing the foundation for derivative pricing and continuous-time finance.",
+    "e": "Analysts use stochastic calculus to model 1,000 stock paths moving by Brownian motion and derive option prices."
+  },
+  "368": {
+    "d": "Statistical techniques for analyzing ordered sequences of data, such as daily stock returns, to forecast trends and volatility.",
+    "e": "A risk manager fits a time-series model to 10 years of daily oil prices to forecast next month's volatility."
+  },
+  "369": {
+    "d": "Computer algorithms that learn patterns from data to predict prices, classify risk, or detect fraud without explicit rules.",
+    "e": "A lender trains a model on 1 million past loans to predict which new borrowers will repay, improving approval decisions."
+  },
+  "370": {
+    "d": "The study of how trading itself works: order types, bid-ask spreads, and how exchange rules affect prices and liquidity.",
+    "e": "Researchers find that a 1-cent wider bid-ask spread on small stocks costs traders about $5 million a year."
+  },
+  "371": {
+    "d": "The study of how psychological biases and emotions lead investors to make predictable, sometimes irrational financial decisions.",
+    "e": "Investors chase a stock up 40% in a month, then sell in panic when it falls, demonstrating behavioral decisions studied by researchers."
+  },
+  "372": {
+    "d": "Systematic patterns of flawed thinking, such as loss aversion, overconfidence, or herding, that distort financial judgments.",
+    "e": "An executive keeps pouring money into a project after $5 million is spent, because of sunk-cost bias, even after the board shows it cannot succeed."
+  },
+  "373": {
+    "d": "The tendency to feel losses roughly twice as strongly as equivalent gains, making people reluctant to sell losing investments.",
+    "e": "An investor refuses to sell a stock down $500 because realizing the loss feels painful, even though it no longer fits the plan."
+  },
+  "374": {
+    "d": "The tendency to overestimate one's own knowledge or ability, leading to too much trading and concentrated bets.",
+    "e": "A trader certain she can beat the market trades 30 times a month, earning less after fees than an index fund."
+  },
+  "375": {
+    "d": "Following the crowd into or out of investments, assuming others know better and amplifying price swings.",
+    "e": "After several influencers post about one stock and it rises 25%, thousands copy the trade, pushing the price past its fair value."
+  },
+  "376": {
+    "d": "Predictable patterns in returns that standard market theory does not explain, such as value or momentum payoffs.",
+    "e": "Researchers document that shares of small companies have historically beaten large ones by about 3 percentage points a year, a pattern called the size anomaly."
+  },
+  "377": {
+    "d": "Rapid price rises driven by speculation and crowd belief, followed by sharp collapses when reality returns.",
+    "e": "Tulip bulbs in the 1630s and U.S. house prices in 2006 rose far above fundamentals before crashing and leaving investors with losses."
+  },
+  "378": {
+    "d": "Core ideas explaining how people value money over time, price risk, and build portfolios, forming the foundation of modern finance.",
+    "e": "Courses introduce 5 ideas, namely time value, risk and return, portfolio theory, market efficiency, and agency issues, that underlie much of finance."
+  },
+  "379": {
+    "d": "The idea that a dollar today is worth more than the same dollar later, because it can be invested and earn interest.",
+    "e": "At 5% annual interest, $1,000 today grows to $1,276 in 5 years, making the future sum worth less now."
+  },
+  "380": {
+    "d": "The principle that higher expected returns require accepting greater uncertainty, and that investors should be paid for bearing risk.",
+    "e": "A 10-year stock return near 9% compensates for swings that can lose 20% in a bad year, unlike a 4% government bond."
+  },
+  "381": {
+    "d": "How to combine assets in a portfolio to achieve the best expected return for a given level of risk through diversification.",
+    "e": "Mixing 60% stocks and 40% bonds lowers volatility because they do not move together, illustrating the core idea of portfolio theory."
+  },
+  "382": {
+    "d": "Asset pricing models that explain expected returns through sensitivity to market risk, or to several common risk factors.",
+    "e": "CAPM says a stock with beta 1.2 should return 12% when the risk-free rate is 3% and the market premium is 7.5%."
+  },
+  "383": {
+    "d": "The idea that prices quickly reflect available information, making it hard to beat the market consistently without special information or luck.",
+    "e": "When a company reports better earnings, its stock jumps 5% within seconds, supporting the view that markets absorb information quickly."
+  },
+  "384": {
+    "d": "Study of conflicts between owners and managers, where managers may pursue their own interests unless incentives and monitoring align them.",
+    "e": "A board links a CEO's pay to 3-year total shareholder return so her decisions serve the owners who control the company."
+  },
+  "385": {
+    "d": "Technology-enabled finance: mobile payments, online lending, robo-advisors, blockchain, digital currencies, and new ways to deliver financial services.",
+    "e": "A customer opens an online savings account and gets a robo-advisor portfolio in 10 minutes, all through a smartphone app."
+  },
+  "386": {
+    "d": "Electronic transfers of money through cards, phones, and online systems, faster and often cheaper than cash or checks.",
+    "e": "A street vendor accepts a $4 payment through a QR code, and the money reaches her bank account instantly."
+  },
+  "387": {
+    "d": "Personal and small-business loans originated and often approved online using automated data, without a traditional branch visit.",
+    "e": "An online lender approves a $3,000 loan in 5 minutes using the applicant's banking data, with repayment over 12 months."
+  },
+  "388": {
+    "d": "Automated investment services that build and manage portfolios using algorithms and questionnaires about goals and risk tolerance.",
+    "e": "A new graduate answers 10 risk questions online, and a robo-advisor invests $5,000 in a low-cost ETF portfolio automatically."
+  },
+  "389": {
+    "d": "A shared digital ledger that records transactions in linked blocks and is maintained by many computers, making records hard to alter.",
+    "e": "A shipment's ownership is recorded on a blockchain, so 20 trading partners can see the same record without a central keeper."
+  },
+  "390": {
+    "d": "Decentralized finance: lending, trading, and savings services run by smart contracts on blockchains rather than banks.",
+    "e": "A user deposits $10,000 of stablecoins into a DeFi lending pool and earns 6% interest set by the protocol's smart contracts."
+  },
+  "391": {
+    "d": "Converting an asset or right, such as a bond, fund, or building, into digital tokens on a blockchain that can be traded.",
+    "e": "A property company splits a $12 million building into 12,000 tokens, letting investors buy $1,000 slices and trade them."
+  },
+  "392": {
+    "d": "A digital form of a country's official currency issued and controlled by its central bank, not by a commercial bank.",
+    "e": "The central bank of a small economy pilots a digital dollar, letting 500 households pay each other instantly through wallets."
+  },
+  "393": {
+    "d": "Technology-based insurance businesses that use data, apps, and automation to sell policies, assess risk, and settle claims faster.",
+    "e": "A car insurer uses a phone app to track driving and charges a careful driver 20% less than a standard policy."
+  },
+  "394": {
+    "d": "Technology that helps financial firms comply with regulations, monitor risk, and report to supervisors more cheaply and accurately.",
+    "e": "A bank deploys software that scans 1 million transactions daily and flags suspicious transfers for human review within minutes."
+  },
+  "395": {
+    "d": "Financial approaches that include religious, ethical, environmental, and social considerations alongside return, such as Islamic finance and impact investing.",
+    "e": "A pension fund with $2 billion excludes tobacco stocks and funds solar projects, aligning its money with the values of its members."
+  },
+  "396": {
+    "d": "Banking and investing structured to follow Sharia principles, which prohibit interest and excessive uncertainty and require sharing of profit and loss.",
+    "e": "A bank buys a $500,000 house and sells it to a customer for a cost-plus profit paid in installments, avoiding a conventional interest-bearing loan."
+  },
+  "397": {
+    "d": "Sharia-compliant investment certificates that represent ownership in a tangible asset or project and pay investors a share of its income.",
+    "e": "A government issues $1 billion of sukuk tied to a highway project, paying a coupon from road tolls instead of interest."
+  },
+  "398": {
+    "d": "A cooperative insurance model based on shared risk and mutual contribution, where a pooled fund pays claims rather than a conventional insurer.",
+    "e": "A group of 200 families in Malaysia pays into a takaful fund, which pays a member's hospital bill and returns any surplus to participants."
+  },
+  "399": {
+    "d": "Financial activity that incorporates environmental, social, and governance goals, including green bonds, carbon markets, and responsible investment.",
+    "e": "A utility raises $500 million by selling green bonds and must report carbon reductions for the wind farms the money funds."
+  },
+  "400": {
+    "d": "Environmental, social, and governance factors used to assess a company's conduct and risks beyond its financial statements.",
+    "e": "An investor drops a company fined $50 million for pollution after reviewing its ESG score and safety record."
+  },
+  "401": {
+    "d": "Bonds whose proceeds are earmarked for environmental projects such as renewable energy, clean transit, or water systems.",
+    "e": "A city issues $100 million of green bonds to build a solar farm and publishes a report on the resulting carbon savings."
+  },
+  "402": {
+    "d": "Financial instruments and markets tied to carbon, including emissions allowances, credits, and offset trading used to price greenhouse gases.",
+    "e": "A cement maker buys 5,000 allowances at $60 each because it emitted more than its cap, paying a power plant that cut emissions faster."
+  },
+  "403": {
+    "d": "Small loans and financial services for low-income borrowers and businesses that lack access to traditional banks.",
+    "e": "A textile seller borrows $200 to buy a sewing machine and repays it over 6 months, doubling output and hiring a neighbor."
+  },
+  "404": {
+    "d": "Investing deliberately for measurable social or environmental benefit alongside financial return, often in housing, health, or education.",
+    "e": "A fund invests $5 million in a low-cost health clinic chain, tracking patients served as well as its 6% financial return."
+  },
+  "405": {
+    "d": "Public or concessional funding given to poorer countries for infrastructure, health, and growth, not usually repaid like commercial loans.",
+    "e": "A development bank lends a country $100 million at 1% interest to build rural roads, and a grant funds its hospitals."
+  }
+}

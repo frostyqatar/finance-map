@@ -1,0 +1,818 @@
+{
+  "0": {
+    "d": "The study and management of money: how people, businesses, and governments raise, spend, save, invest, and protect it, and the markets and institutions involved.",
+    "e": "A nurse saving $2,000 for a car, a bakery buying a $15,000 oven, and a city issuing bonds for a bridge are all financial decisions."
+  },
+  "1": {
+    "d": "How individuals and households earn, spend, save, borrow, insure, invest, and plan ahead to meet their goals and manage money day to day.",
+    "e": "Priya, a schoolteacher, sets aside 20% of each paycheck for rent, an emergency fund, and her daughter's college, then reviews her debts monthly."
+  },
+  "2": {
+    "d": "The personal finance area that tracks where money comes from, plans how it will be spent, and measures overall financial position by comparing what is owned with what is owed.",
+    "e": "Each month Daniel logs his $4,200 salary, sets limits for groceries and fuel, and checks that his net worth is rising toward his target."
+  },
+  "3": {
+    "d": "Money received regularly from work, investments, rent, or business activities that a household uses to cover spending and fund savings.",
+    "e": "Omar earns most of his income from his job as an electrician, plus a little from renting out a spare room."
+  },
+  "4": {
+    "d": "Earnings from working for an employer or from running your own business or freelance work, usually the main source of household money.",
+    "e": "Lena receives $3,800 a month as a dental hygienist, while her brother Tomas earns varying income from his weekend carpentry jobs."
+  },
+  "5": {
+    "d": "Money received for letting others use property you own or for lending money, such as bank interest on savings or bond interest payments.",
+    "e": "Mei collects $1,400 a month renting her basement apartment and earns about $60 a month in interest on her savings account."
+  },
+  "6": {
+    "d": "Regular cash payments a company makes to its shareholders out of profits, usually distributed quarterly or annually.",
+    "e": "A bank pays $0.50 per share each quarter, so an investor holding 200 shares receives $100 every three months."
+  },
+  "7": {
+    "d": "The ongoing process of planning how income will be divided among spending, saving, and debt payments, then comparing actual results with the plan.",
+    "e": "Nadia splits her $2,900 take-home pay into envelopes for rent, food, transport, and savings, then checks each week whether she stayed on track."
+  },
+  "8": {
+    "d": "A written breakdown of expected income and intended outgoings over a set period, used to guide day-to-day spending decisions.",
+    "e": "The Alvarez family lists $4,500 of monthly income and assigns every dollar to rent, food, fuel, savings, and a small vacation fund."
+  },
+  "9": {
+    "d": "The timing and size of money coming into and going out of a household, showing whether enough cash is available when bills fall due.",
+    "e": "Marta gets paid on the first of the month but her rent and credit card bills fall due at different dates, so she tracks weekly cash flow to avoid shortfalls."
+  },
+  "10": {
+    "d": "The difference between everything a person owns and everything they owe, measured at a point in time as a snapshot of financial position.",
+    "e": "With a $210,000 home, $25,000 in savings, and a $140,000 mortgage, Dev's net worth is $95,000 before smaller debts."
+  },
+  "11": {
+    "d": "Anything of value a person owns or is owed, such as cash, bank balances, investments, property, vehicles, and money owed to them.",
+    "e": "When applying for a loan, Amara lists her assets: $8,000 in the bank, a $14,000 car, and retirement savings worth $30,000."
+  },
+  "12": {
+    "d": "Money a person or company owes to others, such as loans, mortgages, credit card balances, unpaid bills, and taxes due.",
+    "e": "Ken has a $180,000 mortgage, a $9,000 car loan, and $2,300 on his credit card, all recorded as liabilities against his assets."
+  },
+  "13": {
+    "d": "Setting aside part of current income for future needs, emergencies, or goals, usually in safe, easily accessible places.",
+    "e": "Since her last raise, Amina automatically moves $250 from each paycheck into savings before she pays for anything discretionary."
+  },
+  "14": {
+    "d": "Money kept aside in a readily accessible account to cover unexpected costs such as job loss, medical bills, or urgent home repairs.",
+    "e": "After his car's transmission failed, Ben paid the $1,800 repair from his emergency fund instead of borrowing on a credit card."
+  },
+  "15": {
+    "d": "Putting money aside regularly toward a specific planned purchase or milestone, such as a car, a wedding, a down payment, or retirement.",
+    "e": "Rosa and her partner set up a separate account and deposit $600 every month toward the down payment on their first apartment."
+  },
+  "16": {
+    "d": "Saving for goals to be reached within roughly one to three years, usually kept in safe, liquid accounts where the money is not exposed to market swings.",
+    "e": "Leo saves $300 a month in a high-yield savings account so he can pay for a $7,000 used car in two years."
+  },
+  "17": {
+    "d": "Saving for goals many years or decades away, such as retirement or a child's education, where the money can be invested and left to grow.",
+    "e": "Grace invests $400 each month in a retirement fund she will not touch for 30 years, accepting short-term ups and downs for long-term growth."
+  },
+  "18": {
+    "d": "Money placed with a bank or similar institution, including savings accounts, fixed deposits, and recurring deposits, which the bank uses to lend.",
+    "e": "Aisha keeps $3,000 in a savings account for easy access and $10,000 in a one-year fixed deposit that pays 5% interest."
+  },
+  "19": {
+    "d": "A basic bank account for holding money that can be deposited or withdrawn freely, usually paying modest interest and often insured up to a limit.",
+    "e": "Tom keeps his rent and grocery money in a savings account linked to his debit card, earning about 2% interest each year."
+  },
+  "20": {
+    "d": "A deposit locked with a bank for a fixed term at a fixed interest rate, with the lump sum and interest repaid at maturity.",
+    "e": "Vikram puts $5,000 into a two-year fixed deposit paying 6.5% a year and receives roughly $5,671 at maturity."
+  },
+  "21": {
+    "d": "A savings scheme where a fixed amount is deposited every month for a set period, usually earning a fixed interest rate similar to a fixed deposit.",
+    "e": "Sana deposits $150 every month into a three-year recurring deposit, gradually building a lump sum plus interest for a future expense."
+  },
+  "22": {
+    "d": "Using money provided by a lender now and repaying it over time, usually with interest, through loans, credit cards, or other credit facilities.",
+    "e": "To replace a failing furnace, the Carter family borrows $9,000 from their credit union and repays it over four years at 7% interest."
+  },
+  "23": {
+    "d": "Borrowing backed by an asset the lender can claim if the borrower defaults, such as a home, car, gold, or property.",
+    "e": "Because his car secures the loan, Marcus qualifies for a 5.9% auto loan, whereas an unsecured loan would cost him more."
+  },
+  "24": {
+    "d": "Large secured loans used to buy a house or vehicle, where the property itself is pledged as collateral until the debt is repaid.",
+    "e": "The Okafors borrow $320,000 on a 25-year mortgage at 4.2% to buy their first house, while their bank finances their $28,000 SUV separately."
+  },
+  "25": {
+    "d": "Secured borrowing raised against the value of gold jewellery or real estate already owned, rather than against the asset being purchased.",
+    "e": "A dentist pledges her family's gold jewellery to a bank and receives 4 lakh rupees at 9% interest to renovate her clinic."
+  },
+  "26": {
+    "d": "Borrowing not backed by any pledged asset, so lenders rely mainly on the borrower's income and credit history and typically charge higher interest.",
+    "e": "With no collateral to offer, a translator takes an unsecured personal loan of $6,000 at 13% to cover moving costs."
+  },
+  "27": {
+    "d": "Unsecured lump-sum loans repaid in fixed monthly instalments over one to five years, often used for weddings, medical bills, or home repairs.",
+    "e": "Ravi borrows a $4,000 personal loan at 12% over three years to pay for his sister's wedding, repaying about $133 a month."
+  },
+  "28": {
+    "d": "Revolving credit lines that let cardholders buy now and repay later, ideally in full each month to avoid high interest on unpaid balances.",
+    "e": "If Keiko carries a $1,200 balance on a card charging 22% annual interest and pays only the minimum, the debt can linger for years."
+  },
+  "29": {
+    "d": "Borrowing to pay for tuition, fees, and living costs at college or university, often repaid after graduation and sometimes subsidized by the government.",
+    "e": "Daniel takes a $30,000 student loan at 5% to study engineering and begins repaying it six months after graduating."
+  },
+  "30": {
+    "d": "A number calculated from a person's borrowing and repayment history that lenders use to judge how likely they are to repay new debt.",
+    "e": "Paying every bill on time for a year helped Maya's FICO score rise from 640 to 720, lowering the rate offered on her car loan."
+  },
+  "31": {
+    "d": "The process of paying back borrowed money, usually through scheduled instalments of principal and interest, sometimes accelerated to reduce total interest.",
+    "e": "Using the snowball method, Jonah clears his $350 store card first, then rolls that payment into his $2,000 car loan."
+  },
+  "32": {
+    "d": "Personal finance steps that shield a household from sudden large losses, mainly by buying suitable insurance and guarding against fraud and scams.",
+    "e": "After a storm damaged her roof, Zara's home insurance covered $12,000 of repairs, leaving her to pay only the $500 deductible."
+  },
+  "33": {
+    "d": "A contract where a person pays regular premiums to an insurer, which agrees to cover specified losses or expenses in return.",
+    "e": "Noor pays $95 a month for a family health plan; when her son breaks his arm, the insurer covers most of the hospital bill."
+  },
+  "34": {
+    "d": "Coverage that pays a sum to named beneficiaries if the insured person dies, providing income replacement for dependants and covering final expenses or debts.",
+    "e": "A $500,000 20-year term policy costs Michael $35 a month and would pay his wife that amount if he died during the term."
+  },
+  "35": {
+    "d": "Coverage that shares the cost of medical care, such as doctor visits, hospital stays, medicines, and surgery, often in exchange for a monthly premium.",
+    "e": "When Mr. Lee needed appendix surgery costing $18,000, his health insurance paid all but a $300 copayment."
+  },
+  "36": {
+    "d": "Coverage that replaces part of a person's income if illness or injury prevents them from working for a period of time.",
+    "e": "After a back injury kept the warehouse supervisor off work for six months, his disability policy paid 60% of his usual monthly salary."
+  },
+  "37": {
+    "d": "Coverage that pays to repair or replace homes, belongings, and vehicles after events like fire, theft, storms, or road accidents.",
+    "e": "Hail dented every panel of Tomas's pickup, and his comprehensive motor policy paid the $3,200 repair bill minus a $250 excess."
+  },
+  "38": {
+    "d": "Coverage that pays others when the insured person accidentally causes injury or property damage, including legal costs and compensation awards.",
+    "e": "A guest slipped on Elena's icy porch and broke her wrist; Elena's homeowners liability cover paid her medical bills and settlement."
+  },
+  "39": {
+    "d": "Steps and services that prevent, detect, and limit losses from scams, identity theft, and unauthorized use of accounts, cards, or personal data.",
+    "e": "A fake delivery text asked Sam to confirm a card number; he reported it to his bank, which froze the card before any money was stolen."
+  },
+  "40": {
+    "d": "Putting personal savings to work in assets such as stocks, bonds, funds, or property to seek growth or income over time, accepting some risk.",
+    "e": "After building her emergency fund, a physiotherapist starts investing $300 a month in a diversified index fund for goals ten years away."
+  },
+  "41": {
+    "d": "An assessment of how much investment risk a person can afford and is emotionally comfortable taking, considering goals, time horizon, income, and experience.",
+    "e": "Because she plans to retire in 35 years and stays calm during market drops, Aisha accepts a growth-heavy portfolio; her cautious father prefers mostly bonds."
+  },
+  "42": {
+    "d": "Deciding what share of a personal portfolio goes into each asset class, such as stocks, bonds, cash, and gold, to balance risk and return.",
+    "e": "A 30-year-old chooses 80% stocks, 15% bonds, and 5% cash for her retirement account; as she nears 60, she shifts steadily toward bonds."
+  },
+  "43": {
+    "d": "The types of investments an individual can buy, including stocks, bonds, mutual funds, exchange-traded funds, gold, and real estate.",
+    "e": "With her first $5,000 bonus, Hana compares buying a few shares, a low-cost index ETF, a bank gold plan, and a small rental unit."
+  },
+  "44": {
+    "d": "Stocks give buyers part-ownership of a company with potential dividends and price growth, while bonds are loans paying interest until the issuer repays the principal.",
+    "e": "A $10,000 bond paying 4% returns $400 a year, while the same amount in company stock pays whatever dividends the board declares and rises or falls in value."
+  },
+  "45": {
+    "d": "Pooled investment vehicles that collect money from many investors and buy a diversified portfolio managed by a professional fund manager, priced once daily.",
+    "e": "A large-cap equity mutual fund pools savings from thousands of people to hold shares in 60 companies, charging an annual expense ratio of 0.8%."
+  },
+  "46": {
+    "d": "Baskets of securities, often tracking an index, that trade on a stock exchange like a single share and usually carry low fees.",
+    "e": "An S&P 500 ETF lets a high-school teacher buy a slice of 500 large US companies by purchasing one share during normal trading hours."
+  },
+  "47": {
+    "d": "Investing in physical gold such as bars, coins, or jewellery, or in gold-backed funds and certificates, typically to hedge against inflation and currency weakness.",
+    "e": "Rahul buys 20 grams of 24-karat gold coins at 6,000 rupees per gram, spending 120,000 rupees on a store of value he can hold."
+  },
+  "48": {
+    "d": "Buying property such as a house, apartment, or land to rent out or sell later at a higher price, using mostly borrowed money.",
+    "e": "The Nguyens buy a two-bedroom apartment for $240,000, rent it out for $1,500 a month, and hope its value grows over the next decade."
+  },
+  "49": {
+    "d": "A periodic check of investments to confirm they still match the owner's goals, risk tolerance, and target mix, and to decide whether to rebalance or replace holdings.",
+    "e": "Once a year, Clara reviews her portfolio: her stock share has drifted from 60% to 72%, so she considers selling some stocks to restore her target."
+  },
+  "50": {
+    "d": "Preparing years ahead for retirement income, tax bills, and the orderly transfer of wealth to family or causes after death.",
+    "e": "At 45, David maps out when he can retire, how to reduce future taxes on his investments, and how his estate will pass to his two children."
+  },
+  "51": {
+    "d": "Preparing financially for life after work, when earned income stops and savings, pensions, and investment income must cover living expenses.",
+    "e": "Rita contributes to a workplace pension from age 25 and plans for her retirement income to replace about 70% of her final salary."
+  },
+  "52": {
+    "d": "A regular income paid in retirement, usually from an employer plan or government scheme funded during working years by contributions from employer and employee.",
+    "e": "After 30 years as a bus driver, Mr. Haddad retires with a pension paying $2,400 a month for life."
+  },
+  "53": {
+    "d": "A retirement savings scheme, often run by a government or employer, where part of each salary and a matching employer share are set aside until retirement.",
+    "e": "Each month 12% of Anil's salary goes into his government provident fund, matched by his employer, building a tax-free retirement pot."
+  },
+  "54": {
+    "d": "A financial contract that turns a lump sum into a steady stream of income, either starting immediately or at a future date, often for life.",
+    "e": "At 65, Helen uses $200,000 of her savings to buy an annuity that guarantees her $1,100 every month for as long as she lives."
+  },
+  "55": {
+    "d": "Arranging income, investments, and spending in legal ways that reduce the tax owed, using deductions, exemptions, timing, and tax-friendly accounts.",
+    "e": "By contributing $6,000 to a tax-advantaged retirement account and delaying a share sale into the next tax year, Meera lowers her annual tax bill."
+  },
+  "56": {
+    "d": "Amounts or expenses that can be subtracted from taxable income before tax is calculated, lowering the tax a person owes.",
+    "e": "Olivia donates $2,000 to a registered charity and claims it as a deduction, reducing her taxable income for the year by that amount."
+  },
+  "57": {
+    "d": "The profit made when selling an asset such as shares, property, or gold for more than its purchase price, which is often taxed at special rates.",
+    "e": "Selling shares bought for $5,000 and later sold for $8,000 creates a $3,000 capital gain, which may be taxed or sheltered in a retirement account."
+  },
+  "58": {
+    "d": "Organizing how a person's assets will be managed and distributed during illness, incapacity, and after death, aiming to reduce taxes and family disputes.",
+    "e": "After his 70th birthday, Mr. Osei updated his will, set up a trust for his grandchildren, and named his daughter as beneficiary on his retirement accounts."
+  },
+  "59": {
+    "d": "A legal document stating how a person wants their property distributed after death and who should manage their affairs.",
+    "e": "In her will, Dorothy leaves her house to her nephew and her savings to a local animal shelter, naming her solicitor as executor."
+  },
+  "60": {
+    "d": "A legal arrangement in which a person transfers assets to a trustee who manages them for the benefit of chosen beneficiaries, often reducing inheritance taxes or delays.",
+    "e": "The Fernandes family places their beach house in a trust for their children, so it can pass to them without lengthy probate proceedings."
+  },
+  "61": {
+    "d": "Naming a person to receive money in accounts such as bank deposits, insurance policies, or retirement funds when the account holder dies.",
+    "e": "On his life insurance form, Arjun names his wife as nominee so she can claim the payout quickly without going to court."
+  },
+  "62": {
+    "d": "How a company raises money, chooses between debt and equity, decides which projects to fund, manages daily cash, and returns profits to owners.",
+    "e": "A regional bakery chain weighs opening 12 new stores, borrows for a delivery-van fleet, and decides whether to pay dividends or keep profits for expansion."
+  },
+  "63": {
+    "d": "The process of evaluating major long-term projects and investments, such as new plants, equipment, or acquisitions, to judge whether their expected returns justify the cost.",
+    "e": "Before buying a $400,000 automated packing line, a dairy cooperative estimates the extra cash it will earn each year for ten years."
+  },
+  "64": {
+    "d": "The main techniques used to compare a project's expected cash inflows with its cost and decide whether it creates value.",
+    "e": "A clothing maker runs net present value, internal rate of return, payback, and profitability index calculations on the same $250,000 sewing-machine upgrade."
+  },
+  "65": {
+    "d": "A capital budgeting measure that converts all of a project's expected future cash flows into today's money and subtracts the initial cost.",
+    "e": "A bakery spends $50,000 on an oven expected to generate $20,000 a year for four years; at a 10% discount rate, the NPV is about $13,400."
+  },
+  "66": {
+    "d": "The discount rate at which a project's future cash flows exactly equal its initial cost, giving its expected annual percentage return for comparison with a hurdle rate.",
+    "e": "Spending $10,000 on a machine that returns $3,000 a year for five years produces an IRR of about 15%, above the firm's 10% hurdle rate."
+  },
+  "67": {
+    "d": "The length of time it takes for a project's cumulative cash inflows to recover its initial investment, ignoring the time value of money after that point.",
+    "e": "A $30,000 delivery van that generates $10,000 a year in net cash savings has a simple payback period of three years."
+  },
+  "68": {
+    "d": "A project's present value of future cash flows divided by its initial cost, useful for ranking projects when investment funds are limited.",
+    "e": "Project A costs $100,000 and has a present value of inflows of $120,000, giving a profitability index of 1.2, just ahead of Project B at 1.1."
+  },
+  "69": {
+    "d": "The value of flexibility built into a project, such as the option to delay, expand, abandon, or switch uses when market conditions change.",
+    "e": "A mining company pays to keep an idle site ready so it can reopen without new permits if copper prices climb above $11,000 a tonne."
+  },
+  "70": {
+    "d": "The chance that a proposed project's actual cash flows will differ from forecasts because demand, costs, delays, or other assumptions turn out differently than expected.",
+    "e": "A hotel developer planning a 120-room resort worries that room rates, construction costs, and tourist arrivals could all miss her forecasts."
+  },
+  "71": {
+    "d": "Testing how a project's results change when one key assumption at a time is varied, to see which inputs matter most for the decision.",
+    "e": "The hotel's net present value stays positive if room rates fall 10%, but turns negative if construction costs rise just 8% above budget."
+  },
+  "72": {
+    "d": "Evaluating a project under several complete, internally consistent sets of assumptions, such as best-case, worst-case, and base-case, to understand plausible outcomes.",
+    "e": "A cinema chain tests a new multiplex under three scenarios: a strong economy with 15% attendance growth, a normal year, and a recession with falling ticket sales."
+  },
+  "73": {
+    "d": "The minimum return a company must earn on its investments to satisfy the lenders and shareholders who provide its funding.",
+    "e": "A software company with mostly equity financing sets a 12% hurdle rate for new products because that is what its investors expect."
+  },
+  "74": {
+    "d": "A company's average cost of funding, calculated by weighting the after-tax cost of debt and the cost of equity by their proportions in the capital mix.",
+    "e": "With 40% debt costing 6% after tax and 60% equity costing 12%, the company's WACC is 0.4 x 6% + 0.6 x 12% = 9.6%."
+  },
+  "75": {
+    "d": "The return shareholders expect to earn on their investment in a company, reflecting dividends, expected growth, and the risk of holding its shares.",
+    "e": "Investors use the capital asset pricing model to estimate a utility's cost of equity at 9%, so the firm must earn at least that on equity-funded projects."
+  },
+  "76": {
+    "d": "The effective interest rate a company pays on its borrowed money, reduced by the tax savings from deductible interest payments.",
+    "e": "If a firm borrows at 7% and faces a 25% tax rate, its after-tax cost of debt is about 5.25%, since interest is tax-deductible."
+  },
+  "77": {
+    "d": "The overall mix of debt, equity, and hybrid securities a company uses to finance its assets and operations, reflecting choices about risk and control.",
+    "e": "A property developer funds a $50 million office tower with $20 million of equity and $30 million of bank debt, a 40/60 mix."
+  },
+  "78": {
+    "d": "Raising money by selling ownership stakes in a company to investors, who share in its profits and losses and usually gain voting rights.",
+    "e": "A coffee-chain founder sells 25% of her company to an investor for $500,000, keeping 75% ownership and using the cash to open four new cafes."
+  },
+  "79": {
+    "d": "Outside investors who provide early-stage equity to young companies, ranging from individual angels funding very new firms to venture capital funds backing high-growth businesses.",
+    "e": "A former software executive invests $50,000 in a friend's meal-kit startup as an angel, while a venture fund later leads a $4 million round."
+  },
+  "80": {
+    "d": "A company's first sale of shares to the public on a stock exchange, raising new capital and creating a market where existing shareholders can sell.",
+    "e": "A regional pizza chain lists 20% of its shares on the stock exchange for $15 each, raising $60 million to repay debt and open new stores."
+  },
+  "81": {
+    "d": "An offer allowing existing shareholders to buy additional new shares, usually at a discount, in proportion to what they already own.",
+    "e": "A utility needs $200 million, so it offers each holder of four shares the right to buy one more at a 15% discount to the market price."
+  },
+  "82": {
+    "d": "Raising money by borrowing from banks, investors, or markets, with a promise to pay interest and repay the principal on agreed dates.",
+    "e": "To build a second warehouse, a logistics firm takes a $3 million term loan from its bank and agrees to repay it over seven years."
+  },
+  "83": {
+    "d": "Borrowing from banks or other lenders, usually as term loans or revolving credit facilities, with negotiated interest rates, repayment schedules, and covenants.",
+    "e": "A family-owned furniture maker borrows $800,000 from a regional bank for eight years at 6.5% to expand its factory."
+  },
+  "84": {
+    "d": "Raising money by selling debt securities to investors, where the company promises periodic interest coupons and repayment of the face value at maturity.",
+    "e": "A telecom company issues $100 million of 10-year bonds paying a 5% annual coupon to investors to fund its network upgrade."
+  },
+  "85": {
+    "d": "Short-term unsecured debt issued by large companies to cover temporary cash needs such as inventory or payroll, usually maturing in a few weeks or months.",
+    "e": "A large grocery chain sells $50 million of 90-day commercial paper at a 4.5% discount to fund its holiday stock purchases."
+  },
+  "86": {
+    "d": "Securities that combine features of both debt and equity, such as convertible bonds or preference shares, offering investors a blend of income and ownership upside.",
+    "e": "A biotech firm raises $100 million by issuing convertible bonds that pay 3% interest but can become shares if its stock rises above $40."
+  },
+  "87": {
+    "d": "The use of fixed costs or borrowed money to magnify a company's profits and losses, increasing returns when things go well and risks when they do not.",
+    "e": "A property company that funds half a $100 million project with debt doubles its gains or losses on the equity it put in when the finished building's value changes."
+  },
+  "88": {
+    "d": "The effect of fixed operating costs, such as rent and salaries, on profits: once sales cover those costs, each extra sale adds a large share to operating profit.",
+    "e": "A hotel paying $50,000 a month in fixed costs keeps most of each extra $200 room night, since the room costs little to service."
+  },
+  "89": {
+    "d": "Using borrowed money to increase the size of investments or assets, which magnifies returns on owners' equity but also magnifies losses and default risk.",
+    "e": "With $25,000 of her own money and a $75,000 loan, Leila buys a $100,000 shop; if its value rises 10%, her equity gain is 40%."
+  },
+  "90": {
+    "d": "The short-term assets and liabilities a business uses in daily operations, and the management of cash, inventory, receivables, and payables so obligations are met.",
+    "e": "A bicycle shop holds $60,000 of stock, is owed $15,000 by customers, and owes suppliers $25,000, leaving net working capital of $50,000."
+  },
+  "91": {
+    "d": "Money a company keeps available in tills, bank accounts, and short-term deposits to pay wages, suppliers, rent, and unexpected bills as they arise.",
+    "e": "The deli keeps $15,000 in its operating account to cover two weeks of wages, deliveries, and rent before weekend sales arrive."
+  },
+  "92": {
+    "d": "The stock of raw materials, work in progress, and finished goods a company holds for sale, tying up cash until products are sold.",
+    "e": "A furniture store holds $180,000 of unsold sofas and tables; too much stock ties up cash, while too little risks losing customers."
+  },
+  "93": {
+    "d": "Money customers owe a business for goods or services already delivered but not yet paid for, usually recorded as invoices with agreed payment terms.",
+    "e": "A printing company invoices a client $12,000 with 30-day terms; until the client pays, that amount sits in receivables."
+  },
+  "94": {
+    "d": "Money a business owes to suppliers and service providers for goods or services received but not yet paid for, often on agreed credit terms.",
+    "e": "A florist receives $4,000 of roses on 45-day terms, so the unpaid amount stays in payables while she creates and sells bouquets."
+  },
+  "95": {
+    "d": "Borrowing for day-to-day needs lasting under a year, such as a working-capital line, trade credit, or short-term notes, to bridge timing gaps.",
+    "e": "A construction supplier draws $100,000 on its revolving credit line for four months to buy timber before a major customer settles its invoice."
+  },
+  "96": {
+    "d": "A company's decisions about how much of its earnings to return to shareholders through dividends or buybacks and how much to keep for reinvestment.",
+    "e": "A mature appliance maker earning $40 million a year chooses to pay $20 million in dividends, spend $5 million on buybacks, and retain the rest."
+  },
+  "97": {
+    "d": "A payment made by a company to its shareholders in cash, usually out of profits and often distributed on a regular quarterly schedule.",
+    "e": "A utility declares a quarterly cash dividend of $0.60 per share, so an investor with 500 shares receives a $300 payment."
+  },
+  "98": {
+    "d": "A payout where a company gives extra shares to existing shareholders instead of cash, increasing their share count while everyone's ownership percentage stays the same.",
+    "e": "A bank declares a 10% stock dividend, so a shareholder with 100 shares receives 10 more; the share price typically adjusts downward to reflect the extra shares."
+  },
+  "99": {
+    "d": "A company purchasing its own shares in the market, returning cash to selling shareholders and reducing the number of shares outstanding, which boosts earnings per share.",
+    "e": "A software firm spends $150 million repurchasing 3 million of its own shares, so remaining shareholders own a slightly larger slice of the company."
+  },
+  "100": {
+    "d": "Profits a company keeps and reinvests in the business, or holds for future needs, rather than distributing them to shareholders as dividends.",
+    "e": "A family-owned hardware chain earns $2 million in profit, pays no dividend, and uses its retained earnings to open three new stores."
+  },
+  "101": {
+    "d": "Corporate finance work that estimates what a business or asset is worth and evaluates transactions such as mergers, buyouts, spin-offs, and financial restructuring.",
+    "e": "Before buying a rival delivery company, a logistics group values the target, negotiates a price, and checks how the combined firm would be financed."
+  },
+  "102": {
+    "d": "The process of estimating the economic worth of a company, business unit, or asset, drawing on forecasts of cash flows, earnings, or the value of its holdings.",
+    "e": "To value a small chain of dental clinics, an investor projects its yearly profits, compares it with recent clinic sales, and adds the value of its equipment."
+  },
+  "103": {
+    "d": "A valuation method that projects a business's future cash flows and discounts them back to today's value, because money received later is worth less.",
+    "e": "If a business is forecast to generate $2 million in cash every year forever and the discount rate is 10%, a simple DCF values it at $20 million."
+  },
+  "104": {
+    "d": "A relative valuation approach that estimates a company's value by applying the price-to-earnings or similar ratio of comparable public companies or recent deals.",
+    "e": "If similar retailers trade at 12 times earnings and the target bakery earns $1.5 million, its estimated value is about $18 million."
+  },
+  "105": {
+    "d": "A way to value a company by adding up the fair market value of its assets and subtracting its liabilities, giving a net asset value.",
+    "e": "A shipping firm owns three vessels worth $12 million each and has $15 million in loans, so an asset-based valuation puts its net worth at $21 million."
+  },
+  "106": {
+    "d": "Transactions that change who owns or controls a company or its parts, including acquisitions, buyouts, joint ventures, spin-offs, and restructurings.",
+    "e": "A grocery group buys a rival chain for $4 billion, later sells its fuel stations to a separate operator, and forms a joint venture for online deliveries."
+  },
+  "107": {
+    "d": "Transactions where one company buys another, or two companies combine, to gain scale, markets, technology, or customers, usually paying in cash, shares, or both.",
+    "e": "A national hotel group pays $850 million in cash and shares to acquire a boutique resort operator with 15 properties and a loyal customer base."
+  },
+  "108": {
+    "d": "An acquisition where a buyer, often a private equity firm, pays for most of the purchase price with borrowed money secured by the target company's assets and cash flows.",
+    "e": "A private equity fund buys a dental supplies distributor for $500 million, putting in $150 million of equity and borrowing the other $350 million against the business."
+  },
+  "109": {
+    "d": "A business arrangement where two or more companies create and share control of a new entity to pursue a particular project or market.",
+    "e": "An automaker and an electronics firm form a 50-50 joint venture to build electric-car batteries, sharing the $2 billion cost and the profits."
+  },
+  "110": {
+    "d": "Separating part of a company into an independent business and giving its shares to the parent's existing shareholders, so it can be valued and run separately.",
+    "e": "A conglomerate separates its medical-equipment division into a new listed company, giving each existing shareholder 1 new share for every 4 they hold."
+  },
+  "111": {
+    "d": "Major changes to a company's finances, operations, or ownership when it faces distress or wants to improve performance, such as renegotiating debt or selling divisions.",
+    "e": "Facing falling sales, a department store chain closes 40 stores, sells its credit-card business, and asks lenders to stretch out repayment of its $1 billion debt."
+  },
+  "112": {
+    "d": "Renegotiating the terms of a struggling borrower's debt with lenders, such as extending maturities, lowering interest rates, or reducing the amount owed, to avoid default.",
+    "e": "A struggling airline persuades bondholders to swap $1 billion of debt for new bonds with later due dates and a lower coupon."
+  },
+  "113": {
+    "d": "A formal legal process in which a person or company unable to pay debts seeks court protection, allowing assets to be reorganized or sold and debts settled.",
+    "e": "When a 60-store fashion retailer could not pay its suppliers, it filed for Chapter 11 bankruptcy and kept trading while it closed unprofitable stores and renegotiated leases."
+  },
+  "114": {
+    "d": "The corporate finance functions that plan budgets, analyze results, manage cash and liquidity, arrange funding, hedge financial risks, and uphold financial governance.",
+    "e": "At a mid-sized manufacturer, the controller prepares the annual budget, while the treasurer rolls over a credit facility and hedges next year's fuel costs."
+  },
+  "115": {
+    "d": "Financial planning and analysis: the team that builds budgets and forecasts, sets targets, and compares actual results with plans to guide management decisions.",
+    "e": "Each autumn, a retail chain's FP&A team forecasts holiday sales store by store and updates the budget as it prepares to order seasonal stock."
+  },
+  "116": {
+    "d": "A forward-looking estimate of a company's future revenue, costs, cash flows, or financial position under expected conditions, updated as circumstances change.",
+    "e": "Using last year's $45 million revenue and a planned 8% price rise, a logistics firm forecasts $48.6 million for next year."
+  },
+  "117": {
+    "d": "A detailed plan of expected income, costs, and cash needs for a set period, usually a year, used to allocate resources and measure performance.",
+    "e": "A marketing director gets a $1.2 million annual budget covering staff salaries, advertising, software, and events, and must justify any overspending."
+  },
+  "118": {
+    "d": "The corporate finance practice of examining financial statements and operating data to understand profitability, liquidity, efficiency, and performance against plans.",
+    "e": "The finance team compares the third quarter's gross margin and inventory turnover with last year's figures to explain why profits slipped."
+  },
+  "119": {
+    "d": "Calculated comparisons of figures from a company's financial statements, such as profit margin, debt-to-equity, or current ratio, used to assess performance and financial health.",
+    "e": "A cafe with $200,000 in current assets and $100,000 in current liabilities has a current ratio of 2.0, meaning it can cover short-term bills twice over."
+  },
+  "120": {
+    "d": "The tracking and reporting of cash generated and used by a business across operations, investing, and financing, to show actual cash movement during a period.",
+    "e": "A profitable bakery pays $40,000 for a new oven and lengthens credit to a big customer, so its cash flow turns negative despite strong sales."
+  },
+  "121": {
+    "d": "The corporate function responsible for managing day-to-day cash, bank relationships, short-term investments, borrowing facilities, and liquidity so the business can always pay its bills.",
+    "e": "A wholesaler's treasurer spreads $20 million of idle cash across three banks and arranges a credit line for the seasonal build-up of stock."
+  },
+  "122": {
+    "d": "The ease and speed with which a business can turn assets into cash or draw on available funding to meet obligations on time without significant losses.",
+    "e": "A restaurant keeps enough cash and an unused overdraft to cover 6 weeks of rent and wages if banquet bookings suddenly drop."
+  },
+  "123": {
+    "d": "Arranging and managing the sources of money a company needs for its operations and growth, including bank facilities, bonds, equity, and internal cash.",
+    "e": "Before building a second factory, a tea company's treasurer secures a $10 million bank term loan and a $2 million overdraft facility."
+  },
+  "124": {
+    "d": "Using financial contracts or offsetting transactions to reduce a company's exposure to specific risks, such as currency swings, interest-rate moves, or commodity price changes.",
+    "e": "An importer that must pay a European supplier in euros in three months buys euros forward today, locking in the exchange rate and removing its currency risk."
+  },
+  "125": {
+    "d": "Hedging techniques that protect a company from adverse movements in foreign exchange rates, such as forwards and options, or in interest rates, such as swaps and caps.",
+    "e": "A manufacturer with a $5 million floating-rate loan swaps it into a fixed 5.5% rate, so its interest cost no longer rises when the central bank lifts rates."
+  },
+  "126": {
+    "d": "Hedging techniques that protect a company from changes in the prices of raw materials, energy, or crops, usually with futures, forwards, or options.",
+    "e": "An airline locks in the price of 1 million barrels of jet fuel for the coming year using futures, so a sudden oil-price spike will not wreck its budget."
+  },
+  "127": {
+    "d": "The systems, rules, and oversight that ensure a company is directed and controlled responsibly, including its board, audits, ethics, and accountability to shareholders and stakeholders.",
+    "e": "Each year, a listed company's audit committee meets 4 times with external auditors and questions the finance director before results are published."
+  },
+  "128": {
+    "d": "How governments collect revenue through taxes and other sources, spend public money on services and investment, manage budgets, and borrow to fund gaps.",
+    "e": "A city government collects $40 million in property and sales taxes, pays teachers and police, repairs roads, and borrows to build a new water-treatment plant."
+  },
+  "129": {
+    "d": "All the money a government receives to fund public services, including direct and indirect taxes and non-tax income such as fees, fines, and dividends from state-owned firms.",
+    "e": "Last year, a mid-sized country raised 60% of its revenue from taxes on income and sales, plus 15% from fees, fines, and state oil dividends."
+  },
+  "130": {
+    "d": "Taxes paid directly to the government by the person or organization that bears them, usually based on income, profits, or property ownership.",
+    "e": "A salaried accountant earning $70,000 and a family-owned shop making $200,000 in profit both pay direct taxes, through income tax and corporate tax respectively."
+  },
+  "131": {
+    "d": "A direct tax on the money a person earns from wages, business, rent, interest, or other sources, often at graduated rates that rise with income.",
+    "e": "Earning $60,000, a teacher pays 10% on her first $20,000 of taxable income, 15% on the next $30,000, and 25% on the rest."
+  },
+  "132": {
+    "d": "A direct tax on a company's profits, usually charged as a percentage of taxable income after allowable expenses and deductions.",
+    "e": "A construction company earns $2 million in taxable profit and, at a 21% corporate tax rate, pays $420,000 to the government."
+  },
+  "133": {
+    "d": "A recurring direct tax based on the value of land, homes, and commercial buildings, typically collected by local governments to pay for schools, roads, and services.",
+    "e": "A house assessed at $300,000 is taxed at 1.2% a year, so its owner pays $3,600 in property tax to the county."
+  },
+  "134": {
+    "d": "Taxes charged on goods, services, or transactions and collected by sellers or importers, who pass the cost on to buyers through higher prices.",
+    "e": "A family spends $200 at the till on groceries and fuel, paying indirect taxes embedded in those prices rather than a separate bill from the government."
+  },
+  "135": {
+    "d": "Broad consumption taxes added to the price of most goods and services, collected by businesses at each stage of sale and ultimately paid by consumers.",
+    "e": "A laptop priced at $1,000 before tax costs a shopper $1,150 in a country with a 15% value-added tax, with the seller remitting the $150."
+  },
+  "136": {
+    "d": "Taxes levied on imported or exported goods, usually calculated as a percentage of their value and collected when the shipment crosses the border.",
+    "e": "A car dealer importing a vehicle worth $30,000 pays an 8% customs duty of $2,400 before the car can be cleared and sold."
+  },
+  "137": {
+    "d": "A targeted indirect tax on specific goods such as fuel, alcohol, tobacco, or sugary drinks, often charged per unit to raise revenue and discourage consumption of harmful products.",
+    "e": "A pack of cigarettes carries $1.80 in federal excise tax on top of sales tax, making smokers pay more per pack than the base price suggests."
+  },
+  "138": {
+    "d": "Government income that does not come from taxes, including charges for public services, fines, profits from state-owned enterprises, and proceeds from selling public assets.",
+    "e": "A national government receives $4 billion a year from passport fees, park entry charges, spectrum licence sales, and profits paid by its state electricity utility."
+  },
+  "139": {
+    "d": "Money a government collects for specific services, licences, permits, or use of public facilities, and as penalties for breaking laws or regulations.",
+    "e": "Drivers pay $45 to renew a licence and $2 a day for metered parking, while a speeding ticket adds a $180 fine to city revenue."
+  },
+  "140": {
+    "d": "Payments made by state-owned companies, such as utilities, banks, or oil firms, out of their profits to the government as shareholder.",
+    "e": "A state-owned electricity utility earns $300 million in profit and pays $120 million as a dividend to the finance ministry."
+  },
+  "141": {
+    "d": "Income the government earns by selling state-owned land, buildings, companies, or other assets, either through outright privatizations or one-off disposals.",
+    "e": "To fund new rail lines without raising taxes, a government sells a 30-year lease on its ports for $2.5 billion and an unused airfield for $90 million."
+  },
+  "142": {
+    "d": "The use of public money by government for running public services, building and maintaining assets, and making transfer payments to households and organizations.",
+    "e": "In one month, a state government spends $50 million on teachers' salaries, road resurfacing, child benefits, and interest to bondholders."
+  },
+  "143": {
+    "d": "Recurring government spending on day-to-day operations such as salaries, goods, and services, plus interest on debt, which does not create new long-term assets.",
+    "e": "Each year, a city spends $120 million on police and fire salaries, office supplies, and utility bills for public buildings."
+  },
+  "144": {
+    "d": "The wages, pensions, and benefits paid to public employees such as teachers, nurses, police officers, civil servants, and military personnel.",
+    "e": "A county's education budget includes $85 million to pay 1,200 teachers, with most of the money going to monthly salaries and pension contributions."
+  },
+  "145": {
+    "d": "Payments a government makes to owners of public debt, including interest on bonds and loans, which is a recurring revenue expense rather than capital investment.",
+    "e": "On $500 billion of government debt at an average interest rate of 3%, the treasury pays $15 billion a year to bondholders."
+  },
+  "146": {
+    "d": "Payments or discounts given by government to producers or consumers to lower prices, support incomes, or encourage activities such as farming, clean energy, or public transport.",
+    "e": "A water utility receives a $40 million annual subsidy to keep household bills low, and a solar installer gets $500 back for each rooftop panel it fits."
+  },
+  "147": {
+    "d": "Government investment in long-lived assets such as roads, schools, hospitals, equipment, and defence facilities, which builds capacity and creates future benefits.",
+    "e": "A state allocates $300 million to build six new schools and a 40-kilometre highway, expecting them to serve residents for decades."
+  },
+  "148": {
+    "d": "Public capital projects that provide essential networks and facilities, such as roads, bridges, railways, water systems, power grids, and ports.",
+    "e": "A port authority spends $450 million to deepen its shipping channel and add two cranes, allowing larger container ships to dock."
+  },
+  "149": {
+    "d": "Government capital spending on military equipment and facilities, such as ships, aircraft, vehicles, bases, and weapons systems, usually intended to serve for many years.",
+    "e": "The navy orders two new frigates for $1.4 billion and budgets $200 million to upgrade a coastal airbase over five years."
+  },
+  "150": {
+    "d": "Payments that move money from government to households, businesses, or other levels of government without buying goods or services in return, aimed at supporting income or specific needs.",
+    "e": "A federal government pays out $300 billion in transfers each year through unemployment cheques, family allowances, and grants to states for healthcare."
+  },
+  "151": {
+    "d": "Government payments and benefits designed to support low-income households, older people, people with disabilities, and the unemployed so they can meet basic needs.",
+    "e": "A single mother earning $1,500 a month receives $220 in monthly child benefit and help with her rent from the welfare system."
+  },
+  "152": {
+    "d": "Transfer payments from government to households, businesses, universities, or local governments for a specific purpose, such as education, research, disaster relief, or infrastructure, usually with conditions attached.",
+    "e": "A town receives a $3 million disaster grant to rebuild its flood-damaged bridge, and a university gets $800,000 toward a clean-energy research lab."
+  },
+  "153": {
+    "d": "A government's annual plan for how much it will raise in revenue, how much it will spend, and the resulting surplus or deficit.",
+    "e": "The finance minister presents a $1.6 trillion budget that raises taxes on fuel, expands childcare funding, and forecasts a $90 billion deficit."
+  },
+  "154": {
+    "d": "The relationship between a government's total revenue and its total spending over a period, which determines whether it runs a surplus, a deficit, or stays balanced.",
+    "e": "If a country spends $1.2 trillion while collecting $1.1 trillion in revenue, its budget balance is a deficit of $100 billion."
+  },
+  "155": {
+    "d": "The amount by which a government's revenue exceeds its spending during a period, which can be saved, used to repay debt, or spent later.",
+    "e": "An oil-exporting country earns $85 billion from oil and taxes but spends $70 billion, leaving a $15 billion budget surplus."
+  },
+  "156": {
+    "d": "A situation where government spending equals revenue over a period, with neither a deficit nor a surplus, so spending is fully covered by current income.",
+    "e": "A city of 900,000 people collects $1.4 billion in taxes and fees and spends exactly $1.4 billion on services, balancing its budget."
+  },
+  "157": {
+    "d": "The shortfall that occurs when a government spends more than it collects in revenue during a period, usually covered by borrowing through bonds or loans.",
+    "e": "A government that raises $900 billion in taxes but spends $980 billion runs an $80 billion deficit, borrowing the difference from bond investors."
+  },
+  "158": {
+    "d": "The stages a government budget goes through each cycle: planning, legislative approval, execution, and independent audit after the money has been spent.",
+    "e": "From spring workshops with each ministry to the auditor's report two years later, the budget process spans planning, approval, execution, and audit."
+  },
+  "159": {
+    "d": "The stage where the finance ministry and spending ministries prepare budget proposals, estimate revenues and costs, and set priorities and spending limits for the coming year.",
+    "e": "In March, each government department in a state submits a costed spending plan, and the treasury negotiates ceilings over six weeks."
+  },
+  "160": {
+    "d": "The stage where the proposed budget is debated, amended, and voted on by the legislature, which authorizes the government to spend and tax.",
+    "e": "Parliament debates a country's spending plans for six weeks, amendments are added for rural clinics, and the budget passes by 214 votes to 180."
+  },
+  "161": {
+    "d": "The stage where government ministries and agencies actually collect revenue and spend approved funds, following laws, procurement rules, and cash limits.",
+    "e": "Once approved, a transport ministry releases funds to contractors monthly, records all payments, and stops payments if spending runs ahead of the approved plan."
+  },
+  "162": {
+    "d": "An independent review by a government audit office or external auditor that checks whether public money was spent lawfully, accurately, and as intended.",
+    "e": "A national audit office finds that a road agency paid a contractor $2 million without documented work, and its report prompts a parliamentary inquiry."
+  },
+  "163": {
+    "d": "The total money a government owes to lenders such as citizens, banks, foreign investors, and international institutions, accumulated from past borrowing to cover deficits or fund projects.",
+    "e": "After ten years of annual deficits, a country's public debt reaches $1.2 trillion, about half its annual economic output."
+  },
+  "164": {
+    "d": "Government borrowing raised from lenders within the country, usually by issuing bonds and treasury bills to local banks, pension funds, insurers, and citizens.",
+    "e": "A finance ministry sells 25-year government bonds worth $10 billion to domestic pension funds and banks to finance its deficit."
+  },
+  "165": {
+    "d": "Long-dated government securities issued to domestic investors, generally paying a fixed rate of interest every year and returning the face value on maturity.",
+    "e": "A treasury sells 10-year bonds with a 4% annual coupon, paying $40 a year to the local bank that buys each $1,000 bond."
+  },
+  "166": {
+    "d": "Short-term government securities with maturities of one year or less that pay no regular interest, instead sold at a discount and redeemed at face value.",
+    "e": "A bank buys a 91-day treasury bill for $98,700 and receives $100,000 from the government when it matures, earning $1,300."
+  },
+  "167": {
+    "d": "Government borrowing owed to lenders outside the country, including foreign banks, foreign bondholders, and international institutions, usually in a foreign currency.",
+    "e": "A developing country borrows $2 billion from foreign banks and overseas investors to build a port, agreeing to repay in US dollars over 15 years."
+  },
+  "168": {
+    "d": "Loans a government owes to international institutions owned by many countries, such as the World Bank, IMF, or regional development banks, usually on concessional terms for development projects.",
+    "e": "Kenya borrows $250 million from the World Bank at below-market interest to upgrade rural clinics and repay the loan over 30 years."
+  },
+  "169": {
+    "d": "Bonds a government issues in another country's market and currency, such as offshore US dollar bonds or yen bonds, bought mainly by foreign investors.",
+    "e": "A finance ministry issues $1.5 billion of 10-year dollar bonds in New York, paying foreign investors a 5.5% yield to attract demand."
+  },
+  "170": {
+    "d": "Whether a government can keep servicing its debt, paying interest and principal on time, without debt growing faster than its economy or revenue.",
+    "e": "Economists judge a country's debt sustainable because its debt equals 55% of GDP and its annual interest bill uses only 8% of tax revenue."
+  },
+  "171": {
+    "d": "A situation where a government fails to pay interest or principal on its debt on time, or negotiates a restructuring with creditors, damaging its access to future borrowing.",
+    "e": "When falling oil revenues left it unable to pay, a government suspended payments on its dollar bonds and spent almost two years negotiating a haircut with creditors."
+  },
+  "172": {
+    "d": "The use of government taxation and spending decisions to influence the overall economy, including demand, employment, inflation, and the pace of growth.",
+    "e": "During a recession, a government cuts sales taxes and spends $40 billion on road-building, aiming to support jobs and boost demand."
+  },
+  "173": {
+    "d": "A fiscal policy stance that raises government spending or cuts taxes to inject demand into the economy, often used during recessions or slowdowns to support growth and employment.",
+    "e": "To counter rising unemployment, a government sends every household a $500 rebate and hires 20,000 extra construction workers for public projects."
+  },
+  "174": {
+    "d": "A fiscal policy stance that cuts government spending or raises taxes to reduce demand, cool inflation, or bring an overheating economy back toward balance.",
+    "e": "When inflation hit 9%, the finance minister froze public-sector hiring and raised the sales tax by 2 percentage points to curb spending."
+  },
+  "175": {
+    "d": "Features of the tax and benefit system that automatically boost government spending or cut taxes when the economy slows, and do the reverse when it booms.",
+    "e": "When a factory lays off 400 workers, unemployment benefits and the fall in their income tax bills automatically support demand without parliament passing a new law."
+  },
+  "176": {
+    "d": "Long-term limits or targets on government borrowing, spending, or debt written into law to keep public finances disciplined and reassure investors.",
+    "e": "A law requires the government to keep its deficit below 3% of GDP each year, so the finance ministry must find savings when revenue falls short."
+  },
+  "177": {
+    "d": "How public finances are split among central, state, and local governments, how public funds are saved and invested, and how governments partner with or sell to the private sector.",
+    "e": "In a federal system, 3 tiers of government divide tax powers, while an oil fund saves surplus revenue for future generations."
+  },
+  "178": {
+    "d": "The different tiers of government, central, state or provincial, and local, each with its own tax powers, spending responsibilities, and budgets.",
+    "e": "In India, the central government handles defence and railways, states run schools and police, and city councils maintain local roads and water."
+  },
+  "179": {
+    "d": "The national government, which manages defence, foreign affairs, currency, and major national services, usually raising most of its money from income and corporate taxes.",
+    "e": "The federal government collects roughly two-thirds of all taxes, funds the military and national pensions, and sends grants to state governments."
+  },
+  "180": {
+    "d": "A regional tier of government within a country, responsible for areas such as education, healthcare, policing, and regional roads, funded by its own taxes and central transfers.",
+    "e": "The state of Queensland runs public hospitals and schools, earns revenue from mining royalties and payroll taxes, and receives federal funding for health."
+  },
+  "181": {
+    "d": "The lowest tier of government, such as city, town, or county councils, which delivers local services like streets, water, waste collection, and parks, mainly funded by property taxes and fees.",
+    "e": "A city council pays for street cleaning, libraries, and a new playground using property taxes and a $30 annual rubbish-collection fee on every household."
+  },
+  "182": {
+    "d": "Pools of money owned by the state and set aside for a specific public purpose, such as saving resource revenue for the future or paying pensions and social benefits.",
+    "e": "Governments hold trillions in public funds: Norway's oil fund for future generations, pension reserves for retired teachers, and unemployment trust accounts."
+  },
+  "183": {
+    "d": "A state-owned investment fund that holds a country's surplus savings, often from oil, gas, or export earnings, to support future generations or stabilize the economy.",
+    "e": "Norway's Government Pension Fund Global receives oil and gas revenue and invests it abroad, growing to support the country's pensions and future spending."
+  },
+  "184": {
+    "d": "A government program that collects payroll taxes and pays retirement, disability, and survivor benefits, and sometimes healthcare or unemployment support, to eligible citizens.",
+    "e": "A retired bus driver collects $1,900 a month from Social Security, funded by payroll taxes paid by today's workers."
+  },
+  "185": {
+    "d": "A long-term contract where government and a private company share the cost, risk, and operation of a public project, such as a highway, hospital, or water plant.",
+    "e": "A city signs a 25-year public-private partnership with a consortium that builds and operates a new toll road, recovering its costs from partial toll revenue and government payments."
+  },
+  "186": {
+    "d": "The transfer of a state-owned company, asset, or service to private ownership, usually by selling shares to investors or assets to a private buyer.",
+    "e": "The government sells its 51% stake in the national airline to a private consortium and lists the remaining shares on the stock exchange."
+  },
+  "187": {
+    "d": "The branch covering how investors and traders analyze assets, combine them into portfolios, choose strategies, execute trades, and manage the risks they take.",
+    "e": "A pension fund analyst studies 40 company reports a month, allocates money across stocks and bonds, and monitors risk, while a day trader buys shares in minutes."
+  },
+  "188": {
+    "d": "Broad categories of investments that behave similarly and share common sources of risk and return, such as equities, bonds, cash, property, commodities, and alternatives.",
+    "e": "Investors often compare stocks, government bonds, cash, gold, and property when deciding how to divide a $500,000 retirement portfolio."
+  },
+  "189": {
+    "d": "Ownership stakes in companies, held as shares that can rise or fall in price and may pay dividends, representing a claim on residual profits.",
+    "e": "Buying 100 shares in a listed supermarket chain at $40 gives an investor a small ownership stake worth $4,000."
+  },
+  "190": {
+    "d": "Investments that pay regular interest or coupons and return principal at maturity, such as government and corporate bonds, treasury bills, and certificates of deposit.",
+    "e": "A retiree places $100,000 in a five-year government bond paying 3.5%, receiving $3,500 in interest each year before the principal is returned."
+  },
+  "191": {
+    "d": "Short-term, highly liquid instruments such as bank deposits, money market funds, and treasury bills, used to hold funds safely and meet near-term needs.",
+    "e": "An engineer keeps $15,000 in a money market fund yielding about 4%, ready to pay next year's college tuition without market risk."
+  },
+  "192": {
+    "d": "Exposure to foreign exchange rates by holding foreign currency deposits or buying one currency against another, seeking profit from exchange-rate moves.",
+    "e": "A London investor converts $20,000 into euros when the rate is 1.10 dollars per euro, hoping the euro strengthens to 1.20."
+  },
+  "193": {
+    "d": "Physical goods traded in bulk, such as oil, natural gas, gold, copper, wheat, and coffee, usually through futures contracts whose prices swing with supply and demand.",
+    "e": "A farmer sells a futures contract to deliver 5,000 bushels of corn at $4.50 a bushel in December, locking in $22,500 regardless of the harvest price."
+  },
+  "194": {
+    "d": "Property investments such as residential, commercial, or industrial buildings and land, which generate rental income and can rise in value over time.",
+    "e": "A pension fund buys a 20,000-square-metre shopping centre, collecting rent from 45 retailers and hoping the property's value grows over 15 years."
+  },
+  "195": {
+    "d": "Investments outside traditional stocks, bonds, and cash, such as hedge funds, private equity, private credit, venture capital, real assets, and collectibles.",
+    "e": "A university endowment puts 20% of its $2 billion portfolio into alternatives, including private equity funds, hedge funds, and farmland."
+  },
+  "196": {
+    "d": "Pooled investment funds, often structured as partnerships for wealthy investors and institutions, that may use leverage, short selling, and derivatives to pursue varied strategies.",
+    "e": "A hedge fund with $1 billion in assets shorts overvalued retail stocks and buys peers it considers undervalued, charging investors a 2% management fee."
+  },
+  "197": {
+    "d": "Investments in companies that are not publicly listed, usually through funds that buy significant stakes or whole businesses, improve them, and sell later at a profit.",
+    "e": "A private equity fund buys a family-owned chain of 12 dental labs, upgrades its equipment, merges it with a rival, and sells the combined group five years later."
+  },
+  "198": {
+    "d": "Loans made to companies by private funds or non-bank lenders rather than public bond markets or traditional banks, often tailored to middle-sized firms.",
+    "e": "A private credit fund lends $40 million to a regional gym chain at 11% interest, with repayment terms tailored to the company's cash flow."
+  },
+  "199": {
+    "d": "Equity investment in young, high-growth startups that are considered too risky for most lenders, made through funds that spread bets across many companies.",
+    "e": "A venture capital fund invests $3 million in a startup developing lab-grown leather, expecting one or two of its 30 portfolio companies to deliver huge returns."
+  },
+  "200": {
+    "d": "Assets that exist in digital form and are recorded on blockchains or similar ledgers, including cryptocurrencies, stablecoins, and tokens representing claims or utility.",
+    "e": "An investor buys two bitcoin at a quoted price of $60,000 each and stores them, alongside a stablecoin pegged to the dollar, in a digital wallet."
+  },
+  "201": {
+    "d": "The methods investors and traders use to study markets, securities, and economies using prices, financial data, statistics, and models to support decisions.",
+    "e": "Before buying a retailer's shares, an analyst reads its annual report, charts its price trend, and tests past trading signals on historical data."
+  },
+  "202": {
+    "d": "Evaluating an investment's underlying value by studying a company's financial statements, management, industry conditions, and the wider economy to judge whether the price is justified.",
+    "e": "To assess a supermarket chain, a fund manager reviews its profit margins, debt, store growth, and grocery industry trends before deciding whether its shares are cheap."
+  },
+  "203": {
+    "d": "The company-level part of fundamental analysis: examining a firm's revenues, profits, cash flow, debt, management, and competitive position to estimate its value.",
+    "e": "An analyst notices that a software company's revenue grew 25% while its free cash flow fell, because it spent heavily on sales staff, and questions whether growth is profitable."
+  }
+}
