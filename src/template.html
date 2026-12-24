@@ -64,29 +64,17 @@ svg{display:block}
 .skip-link:focus{top:8px}
 
 .app{display:flex;flex-direction:column;min-height:100svh}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 
 /* ---------- shell: blue-grey frame + white sheet (framed-sheet) ---------- */
-.topbar{
-  height:48px;flex:none;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-  padding:0 18px;
-  background:var(--ground);
-}
-.brand{display:flex;align-items:center;gap:8px;min-width:0;font-size:14px;font-weight:600;letter-spacing:-.005em;color:var(--text);white-space:nowrap}
-.brand .mark{width:20px;height:20px;flex:none;color:var(--accent)}
-.scope{font-size:12px;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-
 .sheet{
   flex:1;min-width:0;
-  margin:0 8px 8px;
+  margin:8px;
   padding:14px 24px 24px;
   background:var(--surface);
   border:1px solid var(--border);
   border-radius:var(--radius-sheet);
 }
-.intro{display:flex;align-items:baseline;justify-content:space-between;gap:10px 24px;margin-bottom:10px}
-.intro h1{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.018em;white-space:nowrap}
-.dek{font-size:13px;line-height:1.45;color:var(--muted);text-align:right}
 .noscript{margin:0 0 14px;padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius-control);color:var(--muted);font-size:13px}
 
 /* ---------- the map: six lanes, every division, group and concept ---------- */
@@ -271,16 +259,9 @@ svg{display:block}
 .example-text{font-size:14px;line-height:1.56;color:var(--text)}
 
 /* ---------- responsive shell ---------- */
-@media (max-width:900px){
-  .intro{flex-direction:column;align-items:flex-start;gap:4px}
-  .dek{text-align:left}
-}
 @media (max-width:719px){
   html.sheet-open,html.sheet-open body{overflow:hidden}
-  .topbar{padding:0 16px}
   .sheet{margin:0;border-left:0;border-right:0;border-bottom:0;border-radius:0;padding:14px 16px 30px}
-  .intro h1{font-size:21px}
-  .dek{font-size:13px}
   .popover[data-side="sheet"]{
     left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));top:auto;
     width:auto;max-width:none;max-height:min(74svh,640px);
@@ -295,11 +276,6 @@ svg{display:block}
   .pop-title{padding-right:38px;font-size:21px}
   .crumb{padding:6px 4px;font-size:12.5px}
 }
-@media (max-width:374px){
-  .scope{font-size:11.5px}
-  .brand{font-size:13.5px}
-  .intro h1{font-size:20px}
-}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
 }
@@ -308,25 +284,8 @@ svg{display:block}
 <body>
 <a class="skip-link" href="#map">Skip to the map</a>
 <div class="app">
-  <header class="topbar">
-    <div class="brand">
-      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 4.2v5.6M5.2 14.6v4M12 14.6v4M18.8 14.6v4M5.2 14.6h13.6"/>
-        <circle cx="12" cy="3.4" r="1.5" fill="currentColor" stroke="none"/>
-        <circle cx="5.2" cy="19.4" r="1.6" fill="currentColor" stroke="none"/>
-        <circle cx="12" cy="19.4" r="1.6" fill="currentColor" stroke="none"/>
-        <circle cx="18.8" cy="19.4" r="1.6" fill="currentColor" stroke="none"/>
-      </svg>
-      <span>Finance Map</span>
-    </div>
-    <span class="scope" id="scope">406 concepts · 6 divisions</span>
-  </header>
-
   <main class="sheet">
-    <div class="intro">
-      <h1>Finance, mapped</h1>
-      <p class="dek">Click any concept for a plain-English explainer and a worked example.</p>
-    </div>
+    <h1 class="sr-only">Finance Map</h1>
     <noscript><p class="noscript">The map needs JavaScript to open explainers and examples.</p></noscript>
     <section class="map" id="map" data-layout="wide" aria-label="Finance concept map" tabindex="-1">
       <div class="root-row">
@@ -688,7 +647,6 @@ if ('ResizeObserver' in window) {
 }
 
 /* ---------- start ---------- */
-document.getElementById('scope').textContent = `${totalConcepts} concepts · ${divisions.length} divisions`;
 ensureLayout(true);
 if (document.fonts && document.fonts.ready) {
   document.fonts.ready.then(() => {

@@ -122,8 +122,10 @@ const base = await page.eval(`(() => {
     lanes: document.querySelectorAll('.lane').length, heads: document.querySelectorAll('.lane-head').length,
     groups: document.querySelectorAll('.group-title').length, concepts: document.querySelectorAll('.concept').length,
     subsCount: document.querySelectorAll('.subs').length,
-    scope: document.getElementById('scope').textContent,
-    h1: document.querySelectorAll('h1').length, inputs: document.querySelectorAll('input, select, textarea').length, nav: document.querySelectorAll('nav, [role="tablist"]').length,
+    h1: document.querySelectorAll('h1').length, hiddenH1: (() => { const h = document.querySelector('h1'); if (!h) return false; const r = h.getBoundingClientRect(); return r.width <= 1 && r.height <= 1; })(),
+    chromeEls: document.querySelectorAll('header, .topbar, .intro, .dek, #scope').length,
+    rootTop: Math.round(document.querySelector('.root-node').getBoundingClientRect().top),
+    inputs: document.querySelectorAll('input, select, textarea').length, nav: document.querySelectorAll('nav, [role="tablist"]').length,
     layout: document.getElementById('map').dataset.layout, overflow: document.documentElement.scrollWidth > innerWidth,
     fontLoaded: [...document.fonts].some(f => f.family.includes('IBM Plex Sans') && f.status === 'loaded'),
     lineSvg: { w: document.getElementById('mapLines').getAttribute('width'), h: document.getElementById('mapLines').getAttribute('height'), kids: document.getElementById('mapLines').childElementCount },
@@ -140,7 +142,8 @@ check('depth counts in the map match the tree (175/177/7/4)', base.byDepth['3'] 
 check('every sub-concept sits in the sub-section of its own parent', base.misplaced.length === 0 && base.shallowInSubs.length === 0 && base.subsCount === 68, `${base.subsCount} sub-sections; misplaced ${base.misplaced.slice(0, 5).join(',')}`);
 check('every lane contains exactly its full subtree', base.laneNodes.every(l => l.buttons === l.expected), base.laneNodes.map(l => `${l.id}:${l.buttons}/${l.expected}`).join(' '));
 check('wide layout: 6 lanes / 36 groups / 363 concepts', base.lanes === 6 && base.heads === 6 && base.groups === 36 && base.concepts === 363, `${base.lanes}/${base.groups}/${base.concepts}`);
-check('one h1, no nav tabs or in-page nav, no search inputs', base.h1 === 1 && base.inputs === 0 && base.nav === 0);
+check('the page is just the map: no topbar, title, dek or scope chrome', base.chromeEls === 0 && base.rootTop < 50 && base.hiddenH1, `chromeEls=${base.chromeEls}, root pill top=${base.rootTop}px`);
+check('one screen-reader h1, no nav tabs or in-page nav, no search inputs', base.h1 === 1 && base.inputs === 0 && base.nav === 0);
 check('IBM Plex Sans loaded', base.fontLoaded);
 check('no horizontal overflow at 1440', !base.overflow, `page height ${base.pageH}px`);
 check('svg connectors drawn at wide', base.lineSvg.kids > 0 && Number(base.lineSvg.w) > 1000, JSON.stringify(base.lineSvg));
@@ -189,7 +192,7 @@ check('selection and accent route clear after close', s.activeId === null && s.a
 
 /* ---------- 5. outside click closes ---------- */
 await clickExpr(incomeExpr);
-await clickAt(720, 26);
+await clickAt(30, 14);
 s = await state();
 check('clicking outside closes the popover', s.hidden && s.activeId === null);
 
